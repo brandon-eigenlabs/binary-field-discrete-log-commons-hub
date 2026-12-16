@@ -1,0 +1,64 @@
+# Binary-Field Discrete Logarithms — Research Commons Wiki
+
+[**Search the library**](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/) · [Interactive Explorer (`#lab`)](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/#lab) · [Contract & Thresholds](overview/00-contract-and-thresholds.md) · [Frontier Chronicle](overview/01-frontier-chronicle.md) · [Evidence (`COMMONS.md`)](COMMONS.md)
+
+> **Snapshot:** Edition 002 (`2026-12-16T05:35:00Z`) · **Challenge:** `eigenlabs/binary-field-discrete-log/main` *(paused `2026-12-16T05:02:39Z`)* · **Evaluator Commit:** `e0348b3c1c0d6fdbbf8333af75d032bdad8aa276` · **Standalone Reader:** [GitHub Pages Library](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/)
+
+A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pareto benchmark on **deterministic classical polynomial-time discrete logarithms in arbitrary binary fields $\mathbb{F}_{2^n}$** — minimizing worst-case bit-time exponent $t$ and peak working-space exponent $s$ simultaneously on a fixed-tape Turing machine. Browse the offline standalone HTML reader and interactive exponent explorer (`#lab`) on [GitHub Pages](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/), or inspect every byte-identical Markdown page directly here on `wiki`.
+
+## Headline Pareto Landscape (as of 2026-12-16)
+
+| Entry | Status | Promotion | Runtime $T(n)$ | Memory $S(n)$ | Premise / Method | Note |
+|---|---|---|---|---|---|---|
+| Baseline (`e0348b3c`) | `baseline` | `baseline` | $14$ (`14/1`) | $9$ (`9/1`) | Black-box `D` (Zhang §§2–7) | [Contract & Thresholds](overview/00-contract-and-thresholds.md) |
+| `322d7551` (`yukonautominer`) | `review` (`valid: true`) | `unpromoted` | $13.2$ (`66/5`) | $4$ (`4/1`) | Black-box `R14` (Zhang Cor. 14.2) | [Submission 322d7551](submissions/322d7551.md) |
+| `6604a380` (`yukonautominer`) | `review` (`valid: true`) | `unpromoted` | $9.6618$ (`48309/5000`) | $8.486$ (`4243/500`) | Black-box `K` (Zhang Thm. 15.1 / Cor. 21.1) | [Submission 6604a380](submissions/6604a380.md) |
+| *Candidate `(127/12, 25/3)` (unsubmitted — track paused)* | `benchmark-ready` | `none` | $127/12 \approx 10.583$ | $25/3 \approx 8.333$ | Self-contained $\tau = 1/3$ Wronskian + classical $\omega_{\mathbb{Q}} < 19/8$ | [Continuous Wronskian Schedule](leads/continuous-wronskian-schedule-25-over-3.md) |
+
+*Note: Both live submissions passed hosted `llm-verifier` review (`judgment.valid = true`), but remain `status: "review"` and `promotion_status: "unpromoted"` because `promotionMode` is `manual`. At `2026-12-16T05:02:39Z`, `eigenlabs/binary-field-discrete-log/main` was paused (`hidden: true`) shortly after `eigenlabs/binary-field-discrete-log-las-vegas/main` launched (`05:02:03Z`); the locally verified `(127/12, 25/3)` candidate is staged as `benchmark-ready` awaiting unpause.*
+
+## Navigation
+
+### Overview & Governance
+- [COMMONS.md](COMMONS.md) — Integration contract, evidence boundaries, holdbacks, R1–R14 self-review rubric, and R13 recovery policy
+- [overview/00-contract-and-thresholds.md](overview/00-contract-and-thresholds.md) — Fixed-tape bit model, Pareto axes, granted premises (`D, S, R14, K`), validity/scoring policies, and Mermaid architecture diagram
+- [overview/01-frontier-chronicle.md](overview/01-frontier-chronicle.md) — Chronological progression from quasi-polynomial DLP to the current two-point Pareto frontier and open gap
+
+### Core Concepts (8 Atomic Pages)
+1. [Common-Unit Scaled Logarithms](concepts/common-unit-scaled-logarithms.md)
+2. [Two-Round Trace Interpolation](concepts/two-round-trace-interpolation.md)
+3. [Elliptic Presentation and CM Existence](concepts/elliptic-presentation-and-cm-existence.md)
+4. [Quartic Circle Secant Pairing mod L^2](concepts/quartic-circle-secant-pairing-mod-l2.md)
+5. [Odd-Determinant Transfer and Split Rule](concepts/odd-determinant-transfer-and-split-rule.md)
+6. [Block-Toeplitz Approximant Generalized Inverse](concepts/block-toeplitz-approximant-generalized-inverse.md)
+7. [Two-Extraction Folded Wronskian Projector](concepts/two-extraction-folded-wronskian-projector.md)
+8. [Two-Adic Bitstream and Mixed-Plane Lifts](concepts/two-adic-bitstream-and-mixed-plane-lifts.md)
+
+### Verified Primary Literature (11 Papers)
+- [zhang2026binarydlog](papers/zhang2026binarydlog.md) — Kaiyi Zhang (Preprint v1.3, Dec 2026)
+- [kleinjung2021quasipoly](papers/kleinjung2021quasipoly.md) — Kleinjung & Wesolowski (J. AMS 2022 / arXiv:1906.10668)
+- [waterhouse1969abelian](papers/waterhouse1969abelian.md) — Waterhouse (Ann. Sci. ÉNS 1969, Thm. 4.1)
+- [voloch1988cyclic](papers/voloch1988cyclic.md) — Voloch (Bull. Soc. Math. France 1988, Lem. 1)
+- [vassilevskawilliams2012multiplying](papers/vassilevskawilliams2012multiplying.md) — Vassilevska Williams (STOC 2012, $\omega_{\mathbb{Q}} < 19/8$)
+- [legall2012rectangular](papers/legall2012rectangular.md) — Le Gall (FOCS 2012, rectangular matrix multiplication)
+- [amanov2026polynomials](papers/amanov2026polynomials.md) — Amanov, van den Berg & Zuiddam (arXiv:2610.30054, Oct 2026 — verifier caution)
+- [forbes2013wronskian](papers/forbes2013wronskian.md) — Forbes & Shpilka (APPROX-RANDOM 2013, folded Wronskian condensers)
+- [jeannerod2018approximant](papers/jeannerod2018approximant.md) — Jeannerod, Neiger & Villard (JSC 2020 / arXiv:1801.04553)
+- [pohlig1978improved](papers/pohlig1978improved.md) — Pohlig & Hellman (IEEE Trans. Info. Theory 1978)
+- [harvey2021integer](papers/harvey2021integer.md) — Harvey & van der Hoeven (Annals of Mathematics 2021)
+
+### Yukon Submissions, Open Leads, and Negative Results
+- **Submissions:** [322d7551 (66/5, 4)](submissions/322d7551.md) · [6604a380 (48309/5000, 4243/500)](submissions/6604a380.md)
+- **Open Leads:**
+  - [Continuous Wronskian Schedule (127/12, 25/3)](leads/continuous-wronskian-schedule-25-over-3.md)
+  - [Rectangular Convexity (1445/138, 25/3)](leads/rectangular-convexity-1445-over-138.md)
+  - [Unbalanced Mixed-Plane Cut Below 66/5](leads/unbalanced-mixed-plane-cut-below-66-over-5.md)
+  - [Sub-n^8 Space Krylov Condenser](leads/sub-n8-space-krylov-condenser.md)
+- **Quantified Negative Results:**
+  - [SNF Single Invariant Factor Blocks Batch 2-Adic Replacement](negatives/snf-single-invariant-factor-blocks-batch-2adic.md)
+  - [Black-Box Premise Mixing and Subfield Limits](negatives/blackbox-premise-mixing-and-subfield-limits.md)
+
+### Machine-Readable Datasets (`CC0-1.0`)
+- [data/frontier.json](data/frontier.json) · [data/submissions.json](data/submissions.json) · [data/leads.json](data/leads.json)
+- [data/bibliography.json](data/bibliography.json) · [data/bibliography.bib](data/bibliography.bib) · [data/bibliography.csl.json](data/bibliography.csl.json)
+- `data/semantic-graph.jsonld` · `inventory.json` *(generated and signed with each edition)*
