@@ -1,0 +1,278 @@
+[
+  {
+    "id": "zhang2026binarydlog",
+    "type": "manuscript",
+    "title": "A deterministic polynomial-time algorithm for discrete logarithms in binary fields",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Kaiyi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "version": "1.3",
+    "URL": "https://github.com/kzoacn/math/blob/50ed6776ed8af0c3823a7fe0f94edb66f8f244a2/preprints/A-deterministic-polynomial-time-algorithm-for-discrete-logarithms-in-binary-fields-December-14-2026/paper.pdf"
+  },
+  {
+    "id": "kleinjung2021quasipoly",
+    "type": "article-journal",
+    "title": "Discrete logarithms in quasi-polynomial time in finite fields of fixed characteristic",
+    "author": [
+      {
+        "family": "Kleinjung",
+        "given": "Thorsten"
+      },
+      {
+        "family": "Wesolowski",
+        "given": "Benjamin"
+      }
+    ],
+    "container-title": "Journal of the American Mathematical Society",
+    "volume": "35",
+    "issue": "2",
+    "page": "581-624",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1090/jams/985"
+  },
+  {
+    "id": "waterhouse1969abelian",
+    "type": "article-journal",
+    "title": "Abelian varieties over finite fields",
+    "author": [
+      {
+        "family": "Waterhouse",
+        "given": "William C."
+      }
+    ],
+    "container-title": "Annales scientifiques de l'Ecole Normale Superieure",
+    "volume": "2",
+    "issue": "4",
+    "page": "521-560",
+    "issued": {
+      "date-parts": [
+        [
+          1969
+        ]
+      ]
+    },
+    "DOI": "10.24033/asens.1183"
+  },
+  {
+    "id": "voloch1988cyclic",
+    "type": "article-journal",
+    "title": "A note on elliptic curves over finite fields",
+    "author": [
+      {
+        "family": "Voloch",
+        "given": "Jose Felipe"
+      }
+    ],
+    "container-title": "Bulletin de la Societe Mathematique de France",
+    "volume": "116",
+    "issue": "4",
+    "page": "455-458",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "DOI": "10.24033/bsmf.2107"
+  },
+  {
+    "id": "vassilevskawilliams2012multiplying",
+    "type": "paper-conference",
+    "title": "Multiplying matrices faster than Coppersmith-Winograd",
+    "author": [
+      {
+        "family": "Vassilevska Williams",
+        "given": "Virginia"
+      }
+    ],
+    "container-title": "Proceedings of the 44th Annual ACM Symposium on Theory of Computing (STOC 2012)",
+    "page": "887-898",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1145/2213977.2214056"
+  },
+  {
+    "id": "legall2012rectangular",
+    "type": "paper-conference",
+    "title": "Faster algorithms for rectangular matrix multiplication",
+    "author": [
+      {
+        "family": "Le Gall",
+        "given": "Francois"
+      }
+    ],
+    "container-title": "Proceedings of the 53rd Annual IEEE Symposium on Foundations of Computer Science (FOCS 2012)",
+    "page": "514-523",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1109/FOCS.2012.80"
+  },
+  {
+    "id": "amanov2026polynomials",
+    "type": "article",
+    "title": "Multiplying matrices via polynomials: exposition and barriers",
+    "author": [
+      {
+        "family": "Amanov",
+        "given": "Alimzhan"
+      },
+      {
+        "family": "van den Berg",
+        "given": "Maxim"
+      },
+      {
+        "family": "Zuiddam",
+        "given": "Jeroen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          21
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2610.30054"
+  },
+  {
+    "id": "forbes2013wronskian",
+    "type": "paper-conference",
+    "title": "Explicit Noether normalization for simultaneous conjugation via polynomial identity testing",
+    "author": [
+      {
+        "family": "Forbes",
+        "given": "Michael A."
+      },
+      {
+        "family": "Shpilka",
+        "given": "Amir"
+      }
+    ],
+    "container-title": "Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques (APPROX-RANDOM 2013)",
+    "volume": "8096",
+    "page": "527-542",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.1007/978-3-642-40328-6_37"
+  },
+  {
+    "id": "jeannerod2018approximant",
+    "type": "article-journal",
+    "title": "Fast computation of approximant bases in canonical form",
+    "author": [
+      {
+        "family": "Jeannerod",
+        "given": "Claude-Pierre"
+      },
+      {
+        "family": "Neiger",
+        "given": "Vincent"
+      },
+      {
+        "family": "Villard",
+        "given": "Gilles"
+      }
+    ],
+    "container-title": "Journal of Symbolic Computation",
+    "volume": "98",
+    "page": "192-224",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.jsc.2019.07.011"
+  },
+  {
+    "id": "pohlig1978improved",
+    "type": "article-journal",
+    "title": "An improved algorithm for computing logarithms over GF(p) and its cryptographic significance",
+    "author": [
+      {
+        "family": "Pohlig",
+        "given": "Stephen C."
+      },
+      {
+        "family": "Hellman",
+        "given": "Martin E."
+      }
+    ],
+    "container-title": "IEEE Transactions on Information Theory",
+    "volume": "24",
+    "issue": "1",
+    "page": "106-110",
+    "issued": {
+      "date-parts": [
+        [
+          1978
+        ]
+      ]
+    },
+    "DOI": "10.1109/TIT.1978.1055817"
+  },
+  {
+    "id": "harvey2021integer",
+    "type": "article-journal",
+    "title": "Integer multiplication in time O(n log n)",
+    "author": [
+      {
+        "family": "Harvey",
+        "given": "David"
+      },
+      {
+        "family": "van der Hoeven",
+        "given": "Joris"
+      }
+    ],
+    "container-title": "Annals of Mathematics",
+    "volume": "193",
+    "issue": "2",
+    "page": "563-617",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.4007/annals.2021.193.2.4"
+  }
+]
