@@ -19,7 +19,7 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:958432f0f41a12ce6c798664bc33ee07f41b96c20791c9106a419a321a245b94",
+      "@id": "urn:rc:sha256:4e0eed021d45042cf22ddd9f8f865a469f494518d1224263eac0dfb4f4952955",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
@@ -29,7 +29,7 @@
       "rc:role": "guide"
     },
     {
-      "@id": "urn:rc:sha256:0e6c4c22082338a2696b448526ab724398b9d77082ba3b96a317db6c7f0709df",
+      "@id": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Block-Toeplitz Shifted Approximant Basis and Generalized Inverse W0 G W0 = W0",
@@ -56,7 +56,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         }
       ],
       "rc:role": "concept",
@@ -180,7 +180,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:0e6c4c22082338a2696b448526ab724398b9d77082ba3b96a317db6c7f0709df"
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -188,7 +188,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         }
       ],
       "rc:role": "concept",
@@ -293,11 +293,11 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:0e6c4c22082338a2696b448526ab724398b9d77082ba3b96a317db6c7f0709df"
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -386,7 +386,7 @@
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:146d7d4b43240054dc934f75437032369cda08a041903a50311f72b5f9381e75",
+      "@id": "urn:rc:sha256:2cd8423f84ed10294e616e75dcc0649b209a423690d92559cbb49b93f9138b68",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
@@ -396,7 +396,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:13a5aaac0fe245e4be83933a93863c0320fb7c2f58c1feb22fd1ffda76799a2e",
+      "@id": "urn:rc:sha256:6e6cd472a7115bb4d5fa49e532ee5c7b4b6366abf44f5e76ff15eadb3e66031b",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "leads.json",
@@ -406,7 +406,7 @@
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:67dbbed20d76988330d65e053365c9b0048bc0b74dcf498ee3fc39bcc995e203",
+      "@id": "urn:rc:sha256:5901529a4cd9f808175238d7da4a34c8ce43b4493ff7c24b23d67c345e14f57a",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "submissions.json",
@@ -416,7 +416,7 @@
       "rc:role": "lineage-data"
     },
     {
-      "@id": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8",
+      "@id": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Lead: Continuous Power-of-Two Wronskian Schedule Achieving (127/12, 25/3)",
@@ -438,7 +438,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:0e6c4c22082338a2696b448526ab724398b9d77082ba3b96a317db6c7f0709df"
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
@@ -450,7 +450,7 @@
         }
       ],
       "rc:role": "lead",
-      "rc:status": "active-lead",
+      "rc:status": "benchmark-ready",
       "yukon:cites": [
         {
           "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
@@ -488,7 +488,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
@@ -540,7 +540,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:0f97d30e517acee23554b1356e6746a9cd1319912442e3ae029125d7add52759"
+          "target": "urn:rc:sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f"
         }
       ],
       "rc:role": "lead",
@@ -618,7 +618,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         }
       ],
       "rc:role": "negative-result",
@@ -687,7 +687,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         }
       ],
       "rc:role": "overview",
@@ -708,7 +708,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:0f97d30e517acee23554b1356e6746a9cd1319912442e3ae029125d7add52759",
+      "@id": "urn:rc:sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
@@ -730,7 +730,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -821,7 +821,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -842,7 +842,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:0e6c4c22082338a2696b448526ab724398b9d77082ba3b96a317db6c7f0709df"
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
@@ -850,7 +850,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         }
       ],
       "rc:role": "paper-note",
@@ -872,11 +872,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:0e6c4c22082338a2696b448526ab724398b9d77082ba3b96a317db6c7f0709df"
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         }
       ],
       "rc:role": "paper-note",
@@ -906,7 +906,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:0f97d30e517acee23554b1356e6746a9cd1319912442e3ae029125d7add52759"
+          "target": "urn:rc:sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f"
         }
       ],
       "rc:role": "paper-note",
@@ -986,11 +986,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:0e6c4c22082338a2696b448526ab724398b9d77082ba3b96a317db6c7f0709df"
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -1075,7 +1075,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -1184,7 +1184,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8"
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         }
       ],
       "rc:role": "submission-note",
@@ -1208,10 +1208,10 @@
       ]
     }
   ],
-  "captured_at": "2026-12-16T04:46:07Z",
+  "captured_at": "2026-12-16T05:35:00Z",
   "challenge": "eigenlabs/binary-field-discrete-log",
   "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-001"
+  "tag": "edition-002"
 }

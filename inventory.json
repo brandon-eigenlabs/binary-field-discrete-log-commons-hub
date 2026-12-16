@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T04:46:07Z",
+  "captured_at": "2026-12-16T05:35:00Z",
   "challenge": "eigenlabs/binary-field-discrete-log",
   "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
   "files": [
@@ -14,22 +14,24 @@
       "type": "report"
     },
     {
-      "content": "sha256:958432f0f41a12ce6c798664bc33ee07f41b96c20791c9106a419a321a245b94",
+      "content": "sha256:4e0eed021d45042cf22ddd9f8f865a469f494518d1224263eac0dfb4f4952955",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 5867,
+      "size": 6924,
+      "supersedes": "sha256:958432f0f41a12ce6c798664bc33ee07f41b96c20791c9106a419a321a245b94",
       "title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
       "type": "synthesis"
     },
     {
-      "content": "sha256:0e6c4c22082338a2696b448526ab724398b9d77082ba3b96a317db6c7f0709df",
+      "content": "sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "concepts/block-toeplitz-approximant-generalized-inverse.md",
       "role": "concept",
-      "size": 5628,
+      "size": 6815,
+      "supersedes": "sha256:0e6c4c22082338a2696b448526ab724398b9d77082ba3b96a317db6c7f0709df",
       "title": "Block-Toeplitz Shifted Approximant Basis and Generalized Inverse W0 G W0 = W0",
       "type": "synthesis"
     },
@@ -134,52 +136,57 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:146d7d4b43240054dc934f75437032369cda08a041903a50311f72b5f9381e75",
+      "content": "sha256:2cd8423f84ed10294e616e75dcc0649b209a423690d92559cbb49b93f9138b68",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
       "size": 3696,
+      "supersedes": "sha256:146d7d4b43240054dc934f75437032369cda08a041903a50311f72b5f9381e75",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:13a5aaac0fe245e4be83933a93863c0320fb7c2f58c1feb22fd1ffda76799a2e",
+      "content": "sha256:6e6cd472a7115bb4d5fa49e532ee5c7b4b6366abf44f5e76ff15eadb3e66031b",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 8082,
+      "size": 8549,
+      "supersedes": "sha256:13a5aaac0fe245e4be83933a93863c0320fb7c2f58c1feb22fd1ffda76799a2e",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:d70a9dd0cfaf3a9c230f668e2e59e19bc8d05478f85e1dcf9799dfe6fd5967af",
+      "content": "sha256:04b6021a84e63036b3831df0a45898e070cbc3e05db6ba4a48b58eb072d5ff4f",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 50160,
-      "title": "eigenlabs/binary-field-discrete-log Semantic Graph (edition-001)",
+      "size": 50164,
+      "supersedes": "sha256:d70a9dd0cfaf3a9c230f668e2e59e19bc8d05478f85e1dcf9799dfe6fd5967af",
+      "title": "eigenlabs/binary-field-discrete-log Semantic Graph (edition-002)",
       "type": "dataset"
     },
     {
-      "content": "sha256:67dbbed20d76988330d65e053365c9b0048bc0b74dcf498ee3fc39bcc995e203",
+      "content": "sha256:5901529a4cd9f808175238d7da4a34c8ce43b4493ff7c24b23d67c345e14f57a",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
       "size": 6121,
+      "supersedes": "sha256:67dbbed20d76988330d65e053365c9b0048bc0b74dcf498ee3fc39bcc995e203",
       "title": "submissions.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8",
+      "content": "sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/continuous-wronskian-schedule-25-over-3.md",
       "role": "lead",
-      "size": 7054,
+      "size": 9820,
+      "supersedes": "sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8",
       "title": "Lead: Continuous Power-of-Two Wronskian Schedule Achieving (127/12, 25/3)",
       "type": "synthesis"
     },
@@ -244,12 +251,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:0f97d30e517acee23554b1356e6746a9cd1319912442e3ae029125d7add52759",
+      "content": "sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 6842,
+      "size": 7589,
+      "supersedes": "sha256:0f97d30e517acee23554b1356e6746a9cd1319912442e3ae029125d7add52759",
       "title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
       "type": "synthesis"
     },
@@ -384,8 +392,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
+  "prev_edition": "d1007a4ef7d341a0e5c5aa7fc3f52dcd544de6cc932b335967a11d8270a5f1cb",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-001"
+  "tag": "edition-002"
 }

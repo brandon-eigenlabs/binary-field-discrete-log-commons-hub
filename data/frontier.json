@@ -6,7 +6,7 @@
   "evaluator_commit": "e0348b3c1c0d6fdbbf8333af75d032bdad8aa276",
   "toolchain": "llm-verifier@d36b758e87801cb8c8c014d03f8564e29db702af (gpt-6-astra, binary-dlog-validity-v1 / binary-dlog-scoring-v1)",
   "mode": "pareto",
-  "captured_at": "2026-12-16T04:46:07Z",
+  "captured_at": "2026-12-16T05:35:00Z",
   "licence": "CC0-1.0",
   "tracks": [
     {

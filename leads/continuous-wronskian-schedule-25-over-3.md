@@ -2,7 +2,7 @@
 id: continuous-wronskian-schedule-25-over-3
 title: "Lead: Continuous Power-of-Two Wronskian Schedule Achieving (127/12, 25/3)"
 role: lead
-status: active-lead
+status: benchmark-ready
 licence: CC-BY-4.0
 cites: [zhang2026binarydlog, vassilevskawilliams2012multiplying, forbes2013wronskian, jeannerod2018approximant, harvey2021integer, pohlig1978improved]
 submissions: [322d7551-ad5e-4354-83f0-13b3ac3c06ea, 6604a380-3e7d-4902-a3f1-2be3a9bc13d8]
@@ -44,7 +44,19 @@ $$1 + \left(\frac{2}{3} - \frac{1}{3}\right) + \frac{4}{3} + \frac{10}{3} \xi_0 
    All other Regime-2 costs (moment table $\widetilde{O}(n^{29/3})$, approximant basis $< 241/24$, Horner/Hankel $\le 10$, CRT $\le 29/3$, small-square operations $< 61/6$) lie strictly below $127/12$.
 4. **Stage 2 — Explicit-Kernel Recursive Column Elimination + Walsh–Hadamard Circles:** Store $Z$ directly ($c k_D \lambda_D = \widetilde{O}(n^8) \le \widetilde{O}(n^{25/3})$ bits across DFS siblings of disjoint prime support) and run recursive column elimination against all $O(q^3)$ circle equations via Walsh–Hadamard convolution (`fast.tex` §8.3) in $\widetilde{O}(n^{10})$ bit steps, followed by prime-power digit lifting (`fast.tex` §8.6) and CRT assembly.
 
-## Verification Protocol & Stop Criteria
+## Verification Status (Edition 002)
 
-- **Algebraic & numeric verification:** Independently verify (a) shifted approximant generalized inverse $W_0 G W_0 = W_0$ over composite non-reduced rings $\mathbb{Z}/D\mathbb{Z}$, (b) two-extraction projector $\ker B_0 = \operatorname{im}(R F_2)$ with Hankel-lifted auxiliary-modulus CRT reconstruction, and (c) exact rational arithmetic across Regimes 1–2 and Stage 2.
-- **Stop criteria:** Accepted by hosted `llm-verifier` on `eigenlabs/binary-field-discrete-log/main` with `valid: true` and scores `[127/12, 25/3]`, or falsified by an unclosed fixed-tape space or composite-ring soundness defect.
+As of Edition 002 (`2026-12-16T05:35:00Z`), this lead has completed end-to-end proof construction, computational verification, and adversarial refereeing, advancing from `active-lead` to **`benchmark-ready`**:
+
+- **Self-contained submission bundle (`64,644` bytes $\le 65,536$-byte `llm-verifier` ceiling):** Complete proof in `submission/proof.md` and two-claim `submission/submission.json` (`127/12` runtime, `25/3` memory, `experiments: []`), with zero black-box calls to granted premises (`D, S, R14, K`), zero dependence on `AVZ` (`arXiv:2610.30054`), and full elementary Proposition 4.1 derivation.
+- **Local `llm-verifier` suite (`d36b758e87801cb8c8c014d03f8564e29db702af`):** `llm-verifier check --root .` (`valid: true`, `submission_files: 2`), `intake`, `experiments`, and `yukon setup --track main` all passed cleanly.
+- **Independent algebraic & exact-rational verification (0 failures):**
+  - `33/33` PASS for $W_0 G W_0 \equiv W_0 \pmod D$ across composite and prime-power moduli ($9, 833, 1573, 2205, 3575$), simultaneously documenting the prime-power Popov-index jump obstruction resolved by the modulus-split rule (see [block-toeplitz-approximant-generalized-inverse.md](../concepts/block-toeplitz-approximant-generalized-inverse.md)).
+  - `7/7` adversarial $\operatorname{ord} \ge 12c$ searches, `14/14` two-extraction composite/prime-power runs checked against an exact $\mathbb{Z}/p^e\mathbb{Z}$ Smith Normal Form oracle, `24/24` Hankel-lifted auxiliary-modulus CRT matches, and `284`-point transfer identity checks on $E_1(\mathbb{F}_{256})$.
+  - AST-audited 0-float exact `Fraction` suite (`108/108` tiny fields, `95/95` Pohlig–Hellman scans, `147` Lemma 2.1 checks for $n \in [4, 150]$ plus nontrivial $L > 1$ mod-$L^2$ checks, and universal piecewise-affine + `775`-point Farey checks proving all `9/9` space terms $\le 25/3$ and `14/14` time terms $\le 127/12$ with tight equality $8/3 + (10/3)(19/8) = 127/12$).
+- **Two-round adversarial referee audit:** Round 1 identified four critical proof defects — (i) Lemma 1.1 shortest-encoding rational bilinear formula with $r^{1000} \le v^{2374}, r > v^2$ and Bini error degree $(2ke+1)R^k$; (ii) Regime 2 exact prime-count inequality $\pi(M_p) - \pi(2\rho) > \rho > 4096 n^2 > K$ valid for all $n \ge 4$; (iii) Lemma 6.1 fixed-tape merge-sort of $cb$ records plus linear $O(\log n)$-bit carry scan in $\widetilde{O}(cb)$ (replacing naive $O(cb^2)$ accumulation and $+1$-bit squaring precision); and (iv) Lemma 7.1 base-case shift order $i \prec_\sigma j$, fast dense `Elim(I_{2b_0})`, and fast recursive $2 \times 2$ block-triangular inversion of $U^\#(0)$. All four critical defects plus subsequent LaTeX delimiter polishes were closed and verified PASS in Round 2.
+- **Submission status:** Ready for immediate `yukon submit --track main --no-dependencies` once the benchmark reopens; at `2026-12-16T05:02:39Z`, `eigenlabs/binary-field-discrete-log/main` was paused (`status: "paused"`, `hidden: true`) 36 seconds after the sister Las Vegas track `eigenlabs/binary-field-discrete-log-las-vegas/main` launched.
+
+## Stop Criteria
+
+- Submit to `eigenlabs/binary-field-discrete-log/main` upon server unpause (target: hosted `llm-verifier` `valid: true` with scores `[127/12, 25/3]`), or adapt the self-contained Stage-1/Stage-2 architecture to `eigenlabs/binary-field-discrete-log-las-vegas/main`.
