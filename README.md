@@ -10,7 +10,7 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 
 ## Current Snapshot
 
-- **Edition tag:** [`edition-002`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/edition-002) · **Wiki tag:** [`wiki-002`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki-002) · **Reader snapshot:** [`editions/002/`](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/editions/002/) ([`reader-002`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/reader-002)) · **Captured:** `2026-12-16T05:35:00Z`
+- **Edition tag:** [`edition-002`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/edition-002) (`1150ac82`) · **Wiki tag:** [`wiki-002`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki-002) (`ec3402af`) · **Reader snapshot:** [`editions/002/`](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/editions/002/) ([`reader-002`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/reader-002), `445579e5`) · **Captured:** `2026-12-16T05:35:00Z`
 - **Collection resource ID:** `47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771`
 - **Current edition ID:** `11866dea73b853078b2bb9ea5b4082ff315c2c0614547428c643df3051085050` (approval statement `2d548ed156b149ec8ff626b7d9fe7fae6f812142f87802b4341d3e504613e5e1`)
 - **Signed inventory (`inventory.json`):** `sha256:dc9aa93801d9f0098b6b62f2c60941f43e82d76b941caa616010ce59f3295329`
