@@ -1,0 +1,1426 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "rc": "https://w3id.org/research-commons/vocab#",
+    "schema": "https://schema.org/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "yukon": "https://w3id.org/research-commons/yukon/rel/"
+  },
+  "@graph": [
+    {
+      "@id": "urn:rc:sha256:7a2b72a076a1a49e6728bf3a0bc2c0798cff878f3a354d8b5881cea5932d788a",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "COMMONS.md: Binary-Field Discrete Logarithms (`eigenlabs/binary-field-discrete-log/main`)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "COMMONS.md",
+      "rc:role": "contract"
+    },
+    {
+      "@id": "urn:rc:sha256:4a1098c36203814da838b2c2d810bcfeb4fbeea62bfcc43c3bf88a07fbb5966d",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "README.md",
+      "rc:role": "guide"
+    },
+    {
+      "@id": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Block-Toeplitz Shifted Approximant Basis and Generalized Inverse W0 G W0 = W0",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/block-toeplitz-approximant-generalized-inverse.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1ed362ae158036b2fee9d5badb4663c89d5ff43a3181cddc660a0d790cdeadd5"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:b9a5ff4fb933ae3d6783b9ebe09a70184fe3c8d536f72c8e163c76d0686a5803",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Common-Unit Scaled Logarithms, Smooth Splitting, and Exact Order Assembly",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        },
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/common-unit-scaled-logarithms.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:8e9865152afbb44e74ed8795251247e288ce4cfad4bae5317ae433101e281bbc"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:13bb6755ed8b8c7184d16fe6081de4d0d520018067d2df733f902a41dd8e180f",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Ordinary Elliptic Presentations, Frobenius Translation Fibers, and Elementary CM Existence",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/elliptic-presentation-and-cm-existence.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:bf34084810f040066b6f56dcf3db0d0c94a6806cac1e7914613655602ef09d7b"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:8a406c8fff9fef03fda97a608f7ad4156bb67211485e27d71ab02228dd4908ab"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        },
+        {
+          "@id": "urn:rc:sha256:bf34084810f040066b6f56dcf3db0d0c94a6806cac1e7914613655602ef09d7b"
+        },
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Folded Polynomial-Indicator Compression and Two-Pass 2-Adic Las Vegas Lifting",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/folded-polynomial-indicator-and-2adic-las-vegas.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:8a406c8fff9fef03fda97a608f7ad4156bb67211485e27d71ab02228dd4908ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:68db9fa37930ee1d58c5e032a0f80322947a8af431aad16e379d7d8df3d8945c"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Odd-Determinant Transfer Matrix C0, Walsh-Hadamard Circles, and the Modulus-Split Rule",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/odd-determinant-transfer-and-split-rule.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:8a406c8fff9fef03fda97a608f7ad4156bb67211485e27d71ab02228dd4908ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1ed362ae158036b2fee9d5badb4663c89d5ff43a3181cddc660a0d790cdeadd5"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:8a406c8fff9fef03fda97a608f7ad4156bb67211485e27d71ab02228dd4908ab",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Elliptic Quartic Plane Sections and Modulo L^2 Secant Error Pairing",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/quartic-circle-secant-pairing-mod-l2.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:13bb6755ed8b8c7184d16fe6081de4d0d520018067d2df733f902a41dd8e180f"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:8e9865152afbb44e74ed8795251247e288ce4cfad4bae5317ae433101e281bbc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:bf34084810f040066b6f56dcf3db0d0c94a6806cac1e7914613655602ef09d7b"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:68db9fa37930ee1d58c5e032a0f80322947a8af431aad16e379d7d8df3d8945c",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "2-Adic Bitstream Elimination, Teichmuller Lifts, and Mixed-Plane Products",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/two-adic-bitstream-and-mixed-plane-lifts.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:9e9575168755a443145a4e0f3bdb34b245f92ee022d5f87bd667fd4b96402653"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:7742c116aa6e409ba62c85c3b11d07801ad94b964f69f10dc5b203d5c8b8dc3e"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:1ed362ae158036b2fee9d5badb4663c89d5ff43a3181cddc660a0d790cdeadd5",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Two-Extraction Folded Wronskian Projector and Auxiliary-Modulus Hankel Evaluation",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/two-extraction-folded-wronskian-projector.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d141a266656fc6b23a8f8332a31dc29aa08e6b0f2c2434a925bb23cb3ad42822"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:2aac1ae8572eab0faaa435930dea54d480583a65bf7a8f355f4a0aab884313e4"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:d141a266656fc6b23a8f8332a31dc29aa08e6b0f2c2434a925bb23cb3ad42822"
+        },
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "@id": "urn:rc:sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:8e9865152afbb44e74ed8795251247e288ce4cfad4bae5317ae433101e281bbc",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Two-Round Trace-Subset Polynomial Interpolation and Multiplicative Generation",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/two-round-trace-interpolation.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:b9a5ff4fb933ae3d6783b9ebe09a70184fe3c8d536f72c8e163c76d0686a5803"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:13bb6755ed8b8c7184d16fe6081de4d0d520018067d2df733f902a41dd8e180f"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:8a406c8fff9fef03fda97a608f7ad4156bb67211485e27d71ab02228dd4908ab"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:6f28797ea4fa1a401441fdda45e36d0f0ce3edea2856c0b141753dc50004c3ab",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "bibliography.bib",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "application/x-bibtex",
+      "rc:path": "data/bibliography.bib",
+      "rc:role": "bibliography"
+    },
+    {
+      "@id": "urn:rc:sha256:a6487c92ff046ef6917f11aad9f03d7ab351bb1d0b7198c138dbe5f1355ce364",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "bibliography.csl.json",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "application/vnd.citationstyles.csl+json",
+      "rc:path": "data/bibliography.csl.json",
+      "rc:role": "bibliography"
+    },
+    {
+      "@id": "urn:rc:sha256:a8445c7a033382f64ce872aeab5e057100366c90b7a7f8931d1bfd0cd51ecada",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "bibliography.json",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/bibliography.json",
+      "rc:role": "bibliography"
+    },
+    {
+      "@id": "urn:rc:sha256:9098f6026a9d467d0a09e8047aa5f7a07ae5824f5bcd1ecdd10c08dfed8fa455",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "frontier.json",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/frontier.json",
+      "rc:role": "frontier-data"
+    },
+    {
+      "@id": "urn:rc:sha256:c04d05e4ce52b587ad8695a4e6660159e718ce7b242b7526c7099ee62719d4c9",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "leads.json",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/leads.json",
+      "rc:role": "leads-data"
+    },
+    {
+      "@id": "urn:rc:sha256:1d68e0b98720a6bb2bc9a319430f89898114916956f88476acbf9cffdbee8bab",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "submissions.json",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/submissions.json",
+      "rc:role": "lineage-data"
+    },
+    {
+      "@id": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Lead: Continuous Power-of-Two Wronskian Schedule Achieving (127/12, 25/3)",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        },
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/continuous-wronskian-schedule-25-over-3.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:1ed362ae158036b2fee9d5badb4663c89d5ff43a3181cddc660a0d790cdeadd5"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:2aac1ae8572eab0faaa435930dea54d480583a65bf7a8f355f4a0aab884313e4"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "benchmark-ready",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "@id": "urn:rc:sha256:d141a266656fc6b23a8f8332a31dc29aa08e6b0f2c2434a925bb23cb3ad42822"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Lead: Las Vegas Track (8, 4) Live Validation, Archived Unconditional Proof, and Paths Beyond (8, 4)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/las-vegas-self-contained-8-4-and-beyond.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "active-lead",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:2aac1ae8572eab0faaa435930dea54d480583a65bf7a8f355f4a0aab884313e4",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Lead: Tightening Runtime at S = 25/3 to (1445/138, 25/3) via Rectangular Convexity",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/rectangular-convexity-1445-over-138.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "proof-obligation",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "@id": "urn:rc:sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f"
+        },
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Lead: Breaking the S = 8 Working-Space Barrier via Matrix-Free Krylov Condensers",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        },
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/sub-n8-space-krylov-condenser.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:1ed362ae158036b2fee9d5badb4663c89d5ff43a3181cddc660a0d790cdeadd5"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:7742c116aa6e409ba62c85c3b11d07801ad94b964f69f10dc5b203d5c8b8dc3e"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:b00ca1a8a2aa7b571ef0eb017357c48f4e86517d8214e99360dedd741803e846"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "active-lead",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:d141a266656fc6b23a8f8332a31dc29aa08e6b0f2c2434a925bb23cb3ad42822"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:9e9575168755a443145a4e0f3bdb34b245f92ee022d5f87bd667fd4b96402653",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Lead: Unbalanced Mixed-Plane Cut Lowering Selected-Row Runtime Below 66/5 at S = 4",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/unbalanced-mixed-plane-cut-below-66-over-5.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:68db9fa37930ee1d58c5e032a0f80322947a8af431aad16e379d7d8df3d8945c"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "proof-obligation",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:477c912cfa0eb72df531eb4f0aa521009b5c4e7309e7cd66bd06edb620ed41b6",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Negative Result: Black-Box Premise Mixing and Prime-Degree Subfield Obstructions",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        },
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/blackbox-premise-mixing-and-subfield-limits.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Negative Result: Four Structural Barriers Blocking T < 8 or S < 4 in the Las Vegas Elliptic-Transfer Framework",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/las-vegas-8-4-barriers-n4-n2-tisp.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:13bb6755ed8b8c7184d16fe6081de4d0d520018067d2df733f902a41dd8e180f"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        },
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:7742c116aa6e409ba62c85c3b11d07801ad94b964f69f10dc5b203d5c8b8dc3e",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Negative Result: Single Smith Invariant Factor Blocks Naive p-Column Batch 2-Adic Replacement",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/snf-single-invariant-factor-blocks-batch-2adic.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
+          "target": "urn:rc:sha256:68db9fa37930ee1d58c5e032a0f80322947a8af431aad16e379d7d8df3d8945c"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Benchmark Contract, Fixed-Tape Bit Model, Granted Premises, and Pareto Thresholds",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        },
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/00-contract-and-thresholds.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:b9a5ff4fb933ae3d6783b9ebe09a70184fe3c8d536f72c8e163c76d0686a5803"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:477c912cfa0eb72df531eb4f0aa521009b5c4e7309e7cd66bd06edb620ed41b6"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:b00ca1a8a2aa7b571ef0eb017357c48f4e86517d8214e99360dedd741803e846",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        },
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/01-frontier-chronicle.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:bf34084810f040066b6f56dcf3db0d0c94a6806cac1e7914613655602ef09d7b"
+        },
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "@id": "urn:rc:sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f"
+        },
+        {
+          "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Unconditional Self-Contained Fixed-Tape Las Vegas Proof of (8, 4)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/02-unconditional-las-vegas-8-4-proof.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Amanov, van den Berg & Zuiddam (2026) — Multiplying matrices via polynomials: exposition and barriers",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        },
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/amanov2026polynomials.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:68db9fa37930ee1d58c5e032a0f80322947a8af431aad16e379d7d8df3d8945c"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:9e9575168755a443145a4e0f3bdb34b245f92ee022d5f87bd667fd4b96402653"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "@id": "urn:rc:sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:d141a266656fc6b23a8f8332a31dc29aa08e6b0f2c2434a925bb23cb3ad42822",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Forbes & Shpilka (2013) — Explicit Noether normalization and folded Wronskian rank condensers",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/forbes2013wronskian.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:1ed362ae158036b2fee9d5badb4663c89d5ff43a3181cddc660a0d790cdeadd5"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified"
+    },
+    {
+      "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Harvey & van der Hoeven (2021) — Integer multiplication in time O(n log n)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/harvey2021integer.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:68db9fa37930ee1d58c5e032a0f80322947a8af431aad16e379d7d8df3d8945c"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified"
+    },
+    {
+      "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Jeannerod, Neiger & Villard (2020) — Fast computation of approximant bases in canonical form",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/jeannerod2018approximant.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:bf34084810f040066b6f56dcf3db0d0c94a6806cac1e7914613655602ef09d7b",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Kleinjung & Wesolowski (2022) — Discrete logarithms in quasi-polynomial time in finite fields of fixed characteristic",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/kleinjung2021quasipoly.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:13bb6755ed8b8c7184d16fe6081de4d0d520018067d2df733f902a41dd8e180f"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:8a406c8fff9fef03fda97a608f7ad4156bb67211485e27d71ab02228dd4908ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:b00ca1a8a2aa7b571ef0eb017357c48f4e86517d8214e99360dedd741803e846"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Le Gall (2012) — Faster algorithms for rectangular matrix multiplication",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/legall2012rectangular.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:2aac1ae8572eab0faaa435930dea54d480583a65bf7a8f355f4a0aab884313e4"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Pohlig & Hellman (1978) — An improved algorithm for computing logarithms over GF(p)",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        },
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/pohlig1978improved.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:b9a5ff4fb933ae3d6783b9ebe09a70184fe3c8d536f72c8e163c76d0686a5803"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified"
+    },
+    {
+      "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Vassilevska Williams (2012) — Multiplying matrices faster than Coppersmith-Winograd",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/vassilevskawilliams2012multiplying.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:2aac1ae8572eab0faaa435930dea54d480583a65bf7a8f355f4a0aab884313e4"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Voloch (1988) — A note on elliptic curves over finite fields",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/voloch1988cyclic.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:13bb6755ed8b8c7184d16fe6081de4d0d520018067d2df733f902a41dd8e180f"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Waterhouse (1969) — Abelian varieties over finite fields",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/waterhouse1969abelian.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:13bb6755ed8b8c7184d16fe6081de4d0d520018067d2df733f902a41dd8e180f"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified"
+    },
+    {
+      "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Zhang (2026) — A deterministic polynomial-time algorithm for discrete logarithms in binary fields (v1.3)",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        },
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/zhang2026binarydlog.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:9e9575168755a443145a4e0f3bdb34b245f92ee022d5f87bd667fd4b96402653"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:bf34084810f040066b6f56dcf3db0d0c94a6806cac1e7914613655602ef09d7b"
+        },
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "@id": "urn:rc:sha256:d141a266656fc6b23a8f8332a31dc29aa08e6b0f2c2434a925bb23cb3ad42822"
+        },
+        {
+          "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Submission 322d7551 — Selected-Row Black-Box Reduction (66/5, 4)",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/322d7551.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:b9a5ff4fb933ae3d6783b9ebe09a70184fe3c8d536f72c8e163c76d0686a5803"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:68db9fa37930ee1d58c5e032a0f80322947a8af431aad16e379d7d8df3d8945c"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:9e9575168755a443145a4e0f3bdb34b245f92ee022d5f87bd667fd4b96402653"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Submission 6604a380 — Kernel Black-Box Reduction (48309/5000, 4243/500)",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/6604a380.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:b9a5ff4fb933ae3d6783b9ebe09a70184fe3c8d536f72c8e163c76d0686a5803"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:1ed362ae158036b2fee9d5badb4663c89d5ff43a3181cddc660a0d790cdeadd5"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        },
+        {
+          "@id": "urn:rc:sha256:d141a266656fc6b23a8f8332a31dc29aa08e6b0f2c2434a925bb23cb3ad42822"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T07:32:00Z",
+  "challenge": "eigenlabs/binary-field-discrete-log",
+  "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
+  "licence": "CC0-1.0",
+  "schema": "yukon-commons-semantic-graph/1",
+  "tag": "edition-003"
+}

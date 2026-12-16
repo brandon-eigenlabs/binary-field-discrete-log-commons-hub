@@ -1,0 +1,437 @@
+{
+  "captured_at": "2026-12-16T07:32:00Z",
+  "challenge": "eigenlabs/binary-field-discrete-log",
+  "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
+  "files": [
+    {
+      "content": "sha256:7a2b72a076a1a49e6728bf3a0bc2c0798cff878f3a354d8b5881cea5932d788a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "COMMONS.md",
+      "role": "contract",
+      "size": 10441,
+      "title": "COMMONS.md: Binary-Field Discrete Logarithms (`eigenlabs/binary-field-discrete-log/main`)",
+      "type": "report"
+    },
+    {
+      "content": "sha256:4a1098c36203814da838b2c2d810bcfeb4fbeea62bfcc43c3bf88a07fbb5966d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "README.md",
+      "role": "guide",
+      "size": 8576,
+      "supersedes": "sha256:4e0eed021d45042cf22ddd9f8f865a469f494518d1224263eac0dfb4f4952955",
+      "title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/block-toeplitz-approximant-generalized-inverse.md",
+      "role": "concept",
+      "size": 6815,
+      "title": "Block-Toeplitz Shifted Approximant Basis and Generalized Inverse W0 G W0 = W0",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b9a5ff4fb933ae3d6783b9ebe09a70184fe3c8d536f72c8e163c76d0686a5803",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/common-unit-scaled-logarithms.md",
+      "role": "concept",
+      "size": 4787,
+      "title": "Common-Unit Scaled Logarithms, Smooth Splitting, and Exact Order Assembly",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:13bb6755ed8b8c7184d16fe6081de4d0d520018067d2df733f902a41dd8e180f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/elliptic-presentation-and-cm-existence.md",
+      "role": "concept",
+      "size": 4736,
+      "title": "Ordinary Elliptic Presentations, Frobenius Translation Fibers, and Elementary CM Existence",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/folded-polynomial-indicator-and-2adic-las-vegas.md",
+      "role": "concept",
+      "size": 9772,
+      "title": "Folded Polynomial-Indicator Compression and Two-Pass 2-Adic Las Vegas Lifting",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/odd-determinant-transfer-and-split-rule.md",
+      "role": "concept",
+      "size": 5096,
+      "title": "Odd-Determinant Transfer Matrix C0, Walsh-Hadamard Circles, and the Modulus-Split Rule",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8a406c8fff9fef03fda97a608f7ad4156bb67211485e27d71ab02228dd4908ab",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/quartic-circle-secant-pairing-mod-l2.md",
+      "role": "concept",
+      "size": 4635,
+      "title": "Elliptic Quartic Plane Sections and Modulo L^2 Secant Error Pairing",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:68db9fa37930ee1d58c5e032a0f80322947a8af431aad16e379d7d8df3d8945c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/two-adic-bitstream-and-mixed-plane-lifts.md",
+      "role": "concept",
+      "size": 5401,
+      "title": "2-Adic Bitstream Elimination, Teichmuller Lifts, and Mixed-Plane Products",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1ed362ae158036b2fee9d5badb4663c89d5ff43a3181cddc660a0d790cdeadd5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/two-extraction-folded-wronskian-projector.md",
+      "role": "concept",
+      "size": 5540,
+      "title": "Two-Extraction Folded Wronskian Projector and Auxiliary-Modulus Hankel Evaluation",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8e9865152afbb44e74ed8795251247e288ce4cfad4bae5317ae433101e281bbc",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/two-round-trace-interpolation.md",
+      "role": "concept",
+      "size": 4270,
+      "title": "Two-Round Trace-Subset Polynomial Interpolation and Multiplicative Generation",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6f28797ea4fa1a401441fdda45e36d0f0ce3edea2856c0b141753dc50004c3ab",
+      "licence": "CC0-1.0",
+      "media_type": "application/x-bibtex",
+      "path": "data/bibliography.bib",
+      "role": "bibliography",
+      "size": 4176,
+      "title": "bibliography.bib",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:a6487c92ff046ef6917f11aad9f03d7ab351bb1d0b7198c138dbe5f1355ce364",
+      "licence": "CC0-1.0",
+      "media_type": "application/vnd.citationstyles.csl+json",
+      "path": "data/bibliography.csl.json",
+      "role": "bibliography",
+      "size": 6191,
+      "title": "bibliography.csl.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:a8445c7a033382f64ce872aeab5e057100366c90b7a7f8931d1bfd0cd51ecada",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/bibliography.json",
+      "role": "bibliography",
+      "size": 19254,
+      "title": "bibliography.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:9098f6026a9d467d0a09e8047aa5f7a07ae5824f5bcd1ecdd10c08dfed8fa455",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/frontier.json",
+      "role": "frontier-data",
+      "size": 3696,
+      "supersedes": "sha256:2cd8423f84ed10294e616e75dcc0649b209a423690d92559cbb49b93f9138b68",
+      "title": "frontier.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:c04d05e4ce52b587ad8695a4e6660159e718ce7b242b7526c7099ee62719d4c9",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/leads.json",
+      "role": "leads-data",
+      "size": 11359,
+      "supersedes": "sha256:6e6cd472a7115bb4d5fa49e532ee5c7b4b6366abf44f5e76ff15eadb3e66031b",
+      "title": "leads.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:e08b3eb335e2ce122eca5b4e99ad42b3c197b0a3222edff9e10ff6f3e2f93298",
+      "licence": "CC0-1.0",
+      "media_type": "application/ld+json",
+      "path": "data/semantic-graph.jsonld",
+      "role": "semantic-graph",
+      "size": 59147,
+      "supersedes": "sha256:04b6021a84e63036b3831df0a45898e070cbc3e05db6ba4a48b58eb072d5ff4f",
+      "title": "eigenlabs/binary-field-discrete-log Semantic Graph (edition-003)",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:1d68e0b98720a6bb2bc9a319430f89898114916956f88476acbf9cffdbee8bab",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/submissions.json",
+      "role": "lineage-data",
+      "size": 6121,
+      "supersedes": "sha256:5901529a4cd9f808175238d7da4a34c8ce43b4493ff7c24b23d67c345e14f57a",
+      "title": "submissions.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/continuous-wronskian-schedule-25-over-3.md",
+      "role": "lead",
+      "size": 9820,
+      "title": "Lead: Continuous Power-of-Two Wronskian Schedule Achieving (127/12, 25/3)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/las-vegas-self-contained-8-4-and-beyond.md",
+      "role": "lead",
+      "size": 6506,
+      "title": "Lead: Las Vegas Track (8, 4) Live Validation, Archived Unconditional Proof, and Paths Beyond (8, 4)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2aac1ae8572eab0faaa435930dea54d480583a65bf7a8f355f4a0aab884313e4",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/rectangular-convexity-1445-over-138.md",
+      "role": "lead",
+      "size": 3873,
+      "title": "Lead: Tightening Runtime at S = 25/3 to (1445/138, 25/3) via Rectangular Convexity",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/sub-n8-space-krylov-condenser.md",
+      "role": "lead",
+      "size": 4089,
+      "title": "Lead: Breaking the S = 8 Working-Space Barrier via Matrix-Free Krylov Condensers",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9e9575168755a443145a4e0f3bdb34b245f92ee022d5f87bd667fd4b96402653",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/unbalanced-mixed-plane-cut-below-66-over-5.md",
+      "role": "lead",
+      "size": 3880,
+      "title": "Lead: Unbalanced Mixed-Plane Cut Lowering Selected-Row Runtime Below 66/5 at S = 4",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:477c912cfa0eb72df531eb4f0aa521009b5c4e7309e7cd66bd06edb620ed41b6",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/blackbox-premise-mixing-and-subfield-limits.md",
+      "role": "negative-result",
+      "size": 4327,
+      "title": "Negative Result: Black-Box Premise Mixing and Prime-Degree Subfield Obstructions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/las-vegas-8-4-barriers-n4-n2-tisp.md",
+      "role": "negative-result",
+      "size": 7443,
+      "title": "Negative Result: Four Structural Barriers Blocking T < 8 or S < 4 in the Las Vegas Elliptic-Transfer Framework",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:7742c116aa6e409ba62c85c3b11d07801ad94b964f69f10dc5b203d5c8b8dc3e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/snf-single-invariant-factor-blocks-batch-2adic.md",
+      "role": "negative-result",
+      "size": 3973,
+      "title": "Negative Result: Single Smith Invariant Factor Blocks Naive p-Column Batch 2-Adic Replacement",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/00-contract-and-thresholds.md",
+      "role": "overview",
+      "size": 8399,
+      "title": "Benchmark Contract, Fixed-Tape Bit Model, Granted Premises, and Pareto Thresholds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b00ca1a8a2aa7b571ef0eb017357c48f4e86517d8214e99360dedd741803e846",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/01-frontier-chronicle.md",
+      "role": "overview",
+      "size": 10839,
+      "supersedes": "sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f",
+      "title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/02-unconditional-las-vegas-8-4-proof.md",
+      "role": "overview",
+      "size": 64300,
+      "title": "Unconditional Self-Contained Fixed-Tape Las Vegas Proof of (8, 4)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/amanov2026polynomials.md",
+      "role": "paper-note",
+      "size": 3254,
+      "title": "Amanov, van den Berg & Zuiddam (2026) — Multiplying matrices via polynomials: exposition and barriers",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d141a266656fc6b23a8f8332a31dc29aa08e6b0f2c2434a925bb23cb3ad42822",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/forbes2013wronskian.md",
+      "role": "paper-note",
+      "size": 2553,
+      "title": "Forbes & Shpilka (2013) — Explicit Noether normalization and folded Wronskian rank condensers",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/harvey2021integer.md",
+      "role": "paper-note",
+      "size": 1865,
+      "title": "Harvey & van der Hoeven (2021) — Integer multiplication in time O(n log n)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/jeannerod2018approximant.md",
+      "role": "paper-note",
+      "size": 2167,
+      "title": "Jeannerod, Neiger & Villard (2020) — Fast computation of approximant bases in canonical form",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bf34084810f040066b6f56dcf3db0d0c94a6806cac1e7914613655602ef09d7b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/kleinjung2021quasipoly.md",
+      "role": "paper-note",
+      "size": 2367,
+      "title": "Kleinjung & Wesolowski (2022) — Discrete logarithms in quasi-polynomial time in finite fields of fixed characteristic",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/legall2012rectangular.md",
+      "role": "paper-note",
+      "size": 2859,
+      "title": "Le Gall (2012) — Faster algorithms for rectangular matrix multiplication",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/pohlig1978improved.md",
+      "role": "paper-note",
+      "size": 2093,
+      "title": "Pohlig & Hellman (1978) — An improved algorithm for computing logarithms over GF(p)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/vassilevskawilliams2012multiplying.md",
+      "role": "paper-note",
+      "size": 2593,
+      "title": "Vassilevska Williams (2012) — Multiplying matrices faster than Coppersmith-Winograd",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/voloch1988cyclic.md",
+      "role": "paper-note",
+      "size": 1923,
+      "title": "Voloch (1988) — A note on elliptic curves over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/waterhouse1969abelian.md",
+      "role": "paper-note",
+      "size": 1954,
+      "title": "Waterhouse (1969) — Abelian varieties over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/zhang2026binarydlog.md",
+      "role": "paper-note",
+      "size": 4562,
+      "title": "Zhang (2026) — A deterministic polynomial-time algorithm for discrete logarithms in binary fields (v1.3)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/322d7551.md",
+      "role": "submission-note",
+      "size": 4053,
+      "title": "Submission 322d7551 — Selected-Row Black-Box Reduction (66/5, 4)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/6604a380.md",
+      "role": "submission-note",
+      "size": 4001,
+      "title": "Submission 6604a380 — Kernel Black-Box Reduction (48309/5000, 4243/500)",
+      "type": "synthesis"
+    }
+  ],
+  "prev_edition": "11866dea73b853078b2bb9ea5b4082ff315c2c0614547428c643df3051085050",
+  "schema": "yukon-commons-inventory/1",
+  "self_role": "inventory",
+  "tag": "edition-003"
+}
