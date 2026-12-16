@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T05:35:00Z",
+  "captured_at": "2026-12-16T07:32:00Z",
   "challenge": "eigenlabs/binary-field-discrete-log",
   "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
   "files": [
@@ -14,13 +14,13 @@
       "type": "report"
     },
     {
-      "content": "sha256:4e0eed021d45042cf22ddd9f8f865a469f494518d1224263eac0dfb4f4952955",
+      "content": "sha256:4a1098c36203814da838b2c2d810bcfeb4fbeea62bfcc43c3bf88a07fbb5966d",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 6924,
-      "supersedes": "sha256:958432f0f41a12ce6c798664bc33ee07f41b96c20791c9106a419a321a245b94",
+      "size": 8576,
+      "supersedes": "sha256:4e0eed021d45042cf22ddd9f8f865a469f494518d1224263eac0dfb4f4952955",
       "title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
       "type": "synthesis"
     },
@@ -31,7 +31,6 @@
       "path": "concepts/block-toeplitz-approximant-generalized-inverse.md",
       "role": "concept",
       "size": 6815,
-      "supersedes": "sha256:0e6c4c22082338a2696b448526ab724398b9d77082ba3b96a317db6c7f0709df",
       "title": "Block-Toeplitz Shifted Approximant Basis and Generalized Inverse W0 G W0 = W0",
       "type": "synthesis"
     },
@@ -53,6 +52,16 @@
       "role": "concept",
       "size": 4736,
       "title": "Ordinary Elliptic Presentations, Frobenius Translation Fibers, and Elementary CM Existence",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/folded-polynomial-indicator-and-2adic-las-vegas.md",
+      "role": "concept",
+      "size": 9772,
+      "title": "Folded Polynomial-Indicator Compression and Two-Pass 2-Adic Las Vegas Lifting",
       "type": "synthesis"
     },
     {
@@ -136,46 +145,46 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:2cd8423f84ed10294e616e75dcc0649b209a423690d92559cbb49b93f9138b68",
+      "content": "sha256:9098f6026a9d467d0a09e8047aa5f7a07ae5824f5bcd1ecdd10c08dfed8fa455",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
       "size": 3696,
-      "supersedes": "sha256:146d7d4b43240054dc934f75437032369cda08a041903a50311f72b5f9381e75",
+      "supersedes": "sha256:2cd8423f84ed10294e616e75dcc0649b209a423690d92559cbb49b93f9138b68",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:6e6cd472a7115bb4d5fa49e532ee5c7b4b6366abf44f5e76ff15eadb3e66031b",
+      "content": "sha256:c04d05e4ce52b587ad8695a4e6660159e718ce7b242b7526c7099ee62719d4c9",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 8549,
-      "supersedes": "sha256:13a5aaac0fe245e4be83933a93863c0320fb7c2f58c1feb22fd1ffda76799a2e",
+      "size": 11359,
+      "supersedes": "sha256:6e6cd472a7115bb4d5fa49e532ee5c7b4b6366abf44f5e76ff15eadb3e66031b",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:04b6021a84e63036b3831df0a45898e070cbc3e05db6ba4a48b58eb072d5ff4f",
+      "content": "sha256:e08b3eb335e2ce122eca5b4e99ad42b3c197b0a3222edff9e10ff6f3e2f93298",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 50164,
-      "supersedes": "sha256:d70a9dd0cfaf3a9c230f668e2e59e19bc8d05478f85e1dcf9799dfe6fd5967af",
-      "title": "eigenlabs/binary-field-discrete-log Semantic Graph (edition-002)",
+      "size": 59147,
+      "supersedes": "sha256:04b6021a84e63036b3831df0a45898e070cbc3e05db6ba4a48b58eb072d5ff4f",
+      "title": "eigenlabs/binary-field-discrete-log Semantic Graph (edition-003)",
       "type": "dataset"
     },
     {
-      "content": "sha256:5901529a4cd9f808175238d7da4a34c8ce43b4493ff7c24b23d67c345e14f57a",
+      "content": "sha256:1d68e0b98720a6bb2bc9a319430f89898114916956f88476acbf9cffdbee8bab",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
       "size": 6121,
-      "supersedes": "sha256:67dbbed20d76988330d65e053365c9b0048bc0b74dcf498ee3fc39bcc995e203",
+      "supersedes": "sha256:5901529a4cd9f808175238d7da4a34c8ce43b4493ff7c24b23d67c345e14f57a",
       "title": "submissions.json",
       "type": "dataset"
     },
@@ -186,8 +195,17 @@
       "path": "leads/continuous-wronskian-schedule-25-over-3.md",
       "role": "lead",
       "size": 9820,
-      "supersedes": "sha256:fd48bc58741f0dedfd2eaa628c24010bdaf162ccc550f367ae9ab549e64452e8",
       "title": "Lead: Continuous Power-of-Two Wronskian Schedule Achieving (127/12, 25/3)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/las-vegas-self-contained-8-4-and-beyond.md",
+      "role": "lead",
+      "size": 6506,
+      "title": "Lead: Las Vegas Track (8, 4) Live Validation, Archived Unconditional Proof, and Paths Beyond (8, 4)",
       "type": "synthesis"
     },
     {
@@ -231,6 +249,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/las-vegas-8-4-barriers-n4-n2-tisp.md",
+      "role": "negative-result",
+      "size": 7443,
+      "title": "Negative Result: Four Structural Barriers Blocking T < 8 or S < 4 in the Las Vegas Elliptic-Transfer Framework",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:7742c116aa6e409ba62c85c3b11d07801ad94b964f69f10dc5b203d5c8b8dc3e",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -251,14 +279,24 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f",
+      "content": "sha256:b00ca1a8a2aa7b571ef0eb017357c48f4e86517d8214e99360dedd741803e846",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 7589,
-      "supersedes": "sha256:0f97d30e517acee23554b1356e6746a9cd1319912442e3ae029125d7add52759",
+      "size": 10839,
+      "supersedes": "sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f",
       "title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/02-unconditional-las-vegas-8-4-proof.md",
+      "role": "overview",
+      "size": 64300,
+      "title": "Unconditional Self-Contained Fixed-Tape Las Vegas Proof of (8, 4)",
       "type": "synthesis"
     },
     {
@@ -392,8 +430,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "d1007a4ef7d341a0e5c5aa7fc3f52dcd544de6cc932b335967a11d8270a5f1cb",
+  "prev_edition": "11866dea73b853078b2bb9ea5b4082ff315c2c0614547428c643df3051085050",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-002"
+  "tag": "edition-003"
 }

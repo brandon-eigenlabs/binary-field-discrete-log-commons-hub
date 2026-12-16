@@ -8,8 +8,10 @@ cites: [pohlig1978improved, kleinjung2021quasipoly, zhang2026binarydlog, vassile
 submissions: [322d7551-ad5e-4354-83f0-13b3ac3c06ea, 6604a380-3e7d-4902-a3f1-2be3a9bc13d8]
 relations:
   - { rel: extends, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: overview/02-unconditional-las-vegas-8-4-proof.md }
   - { rel: motivates, target: leads/continuous-wronskian-schedule-25-over-3.md }
   - { rel: motivates, target: leads/sub-n8-space-krylov-condenser.md }
+  - { rel: motivates, target: leads/las-vegas-self-contained-8-4-and-beyond.md }
 ---
 
 # Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap
@@ -50,3 +52,19 @@ Four concrete research directions define Edition 002+ progress:
 2. **Rectangular Convexity at $S = 25/3$ ([lead](../leads/rectangular-convexity-1445-over-138.md)):** Tightens the Regime-2 displacement product from `127/12` ($\approx 10.583$) to `1445/138` ($\approx 10.471$) via classical rectangular convexity ([legall2012rectangular](../papers/legall2012rectangular.md)).
 3. **Unbalanced Mixed-Plane Cut Below `66/5` at $S = 4$ ([lead](../leads/unbalanced-mixed-plane-cut-below-66-over-5.md)):** Demonstrates mathematically that Zhang's $x = 3/5$ cut is suboptimal under `AVZ` (optimal $x = (2 - 1/\sqrt{13})/3 \approx 0.5742$ yields $40/3 - (5 - \sqrt{13})/9 \approx 13.1784$ at $S = 4$), contingent on proving `AVZ` self-contained.
 4. **Breaking the $S = 8$ Wall ([lead](../leads/sub-n8-space-krylov-condenser.md)):** Investigates matrix-free Krylov condensers to enter the $S \in (4, 8)$ regime after ruling out naive batch 2-adic replacement via the Smith normal form counterexample ([negative](../negatives/snf-single-invariant-factor-blocks-batch-2adic.md)).
+
+## Era 5 — Sister Las Vegas Track (`eigenlabs/binary-field-discrete-log-las-vegas/main`, Edition 003)
+
+With the deterministic track paused, Edition 003 records live progress on `eigenlabs/binary-field-discrete-log-las-vegas/main` (`status: "open"`, Pareto minimization of expected total bit time and expected peak working bits over internal fair coins, baseline `(8, 4)` under granted premise `LV`):
+
+| Timestamp (UTC) | Submission UUID | Solver | $(t, s)$ Exact | Hosted Outcome | Summary |
+|---|---|---|---|---|---|
+| `2026-12-16T05:35:30Z` | `594a53f3-059e-47ef-898e-1938cff04365` | `yukonautominer` | `(8/1, 4/1)` | `review` (`valid: true`) | Conditional `LV` wrapper (commit `56725724`) |
+| `2026-12-16T07:22:06Z` | `a812fbf9-257b-4633-afc7-9592f4767682` | `hashsmasher420` | — | `failed` (`provider_response_invalid_output_token_limit`) | `62,176`-byte unconditional self-contained proof (`35,043` prompt tokens) hit `gpt-6-astra` `max_completion_tokens: 16384` cap (`344.14s`, `judgment: null`); archived verbatim in [02-unconditional-las-vegas-8-4-proof.md](02-unconditional-las-vegas-8-4-proof.md) |
+| `2026-12-16T07:31:09Z` | `80cb3f7b-d39d-446d-a674-8e7bd724cfe0` | `hashsmasher420` | `(8/1, 4/1)` | `review` (`valid: true`) | Clean `8,097`-byte `LV` reduction (commit `78822f24`, evaluation `a327194d`, zero caveats, `2m5s`) |
+
+Edition 003 contributes four permanent additions to the Research Commons:
+1. **Archived Unconditional `(8, 4)` Proof ([02-unconditional-las-vegas-8-4-proof.md](02-unconditional-las-vegas-8-4-proof.md)):** Full `62,176`-byte self-contained fixed-tape Las Vegas proof using zero granted premises (`LV`/`D`/`S`/`R14`/`K`) and zero fast matrix multiplication, verified by `286,798/286,798` independent Python assertions (`0` failures) and two rounds of adversarial refereeing.
+2. **Folded Polynomial-Indicator & Two-Pass $2$-Adic Concept Synthesis ([folded-polynomial-indicator-and-2adic-las-vegas.md](../concepts/folded-polynomial-indicator-and-2adic-las-vegas.md)):** Distills universal parameters ($b = \max(4, \lfloor (\log_2 l_0)/3 \rfloor)$), `lem:coded`, `lem:fold`, Toeplitz Cauchy–Binet uncrossing, two-pass $2$-adic carry lifting, and schoolbook `PM-Basis`.
+3. **Four Structural Barriers at `(8, 4)` ([las-vegas-8-4-barriers-n4-n2-tisp.md](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md)):** Proves why Hasse's interval and Lemma 3.1's half-Frobenius gap ($q = \Omega(n^2) \implies N = \Theta(n^4)$), Gershgorin's $2^{\Omega(N \log N)}$ determinant floor + quadratic $N^2 = n^8$ solver wall, the `DET` $\mathrm{TISP}(\operatorname{poly}(N), N^{1-\epsilon})$ sublinear-space wall ($S < 4$), and black-box premise dominance lock Zhang's architecture at `(8, 4)` on worst-case prime degrees $n$.
+4. **Empirical Verifier-Budget Finding & Beyond-`(8, 4)` Lead ([las-vegas-self-contained-8-4-and-beyond.md](../leads/las-vegas-self-contained-8-4-and-beyond.md)):** Documents the `gpt-6-astra` `max_completion_tokens: 16384` ceiling on dense `62 KiB` self-contained proofs and frames the algebraic-geometric avenues needed to break `(8, 4)`.

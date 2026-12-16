@@ -19,7 +19,7 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:4e0eed021d45042cf22ddd9f8f865a469f494518d1224263eac0dfb4f4952955",
+      "@id": "urn:rc:sha256:4a1098c36203814da838b2c2d810bcfeb4fbeea62bfcc43c3bf88a07fbb5966d",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
@@ -157,6 +157,67 @@
         },
         {
           "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Folded Polynomial-Indicator Compression and Two-Pass 2-Adic Las Vegas Lifting",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/folded-polynomial-indicator-and-2adic-las-vegas.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:8a406c8fff9fef03fda97a608f7ad4156bb67211485e27d71ab02228dd4908ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:68db9fa37930ee1d58c5e032a0f80322947a8af431aad16e379d7d8df3d8945c"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
         }
       ]
     },
@@ -386,7 +447,7 @@
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:2cd8423f84ed10294e616e75dcc0649b209a423690d92559cbb49b93f9138b68",
+      "@id": "urn:rc:sha256:9098f6026a9d467d0a09e8047aa5f7a07ae5824f5bcd1ecdd10c08dfed8fa455",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
@@ -396,7 +457,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:6e6cd472a7115bb4d5fa49e532ee5c7b4b6366abf44f5e76ff15eadb3e66031b",
+      "@id": "urn:rc:sha256:c04d05e4ce52b587ad8695a4e6660159e718ce7b242b7526c7099ee62719d4c9",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "leads.json",
@@ -406,7 +467,7 @@
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:5901529a4cd9f808175238d7da4a34c8ce43b4493ff7c24b23d67c345e14f57a",
+      "@id": "urn:rc:sha256:1d68e0b98720a6bb2bc9a319430f89898114916956f88476acbf9cffdbee8bab",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "submissions.json",
@@ -469,6 +530,55 @@
         },
         {
           "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Lead: Las Vegas Track (8, 4) Live Validation, Archived Unconditional Proof, and Paths Beyond (8, 4)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/las-vegas-self-contained-8-4-and-beyond.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "active-lead",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
         }
       ]
     },
@@ -540,7 +650,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f"
+          "target": "urn:rc:sha256:b00ca1a8a2aa7b571ef0eb017357c48f4e86517d8214e99360dedd741803e846"
         }
       ],
       "rc:role": "lead",
@@ -630,6 +740,52 @@
       ]
     },
     {
+      "@id": "urn:rc:sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Negative Result: Four Structural Barriers Blocking T < 8 or S < 4 in the Las Vegas Elliptic-Transfer Framework",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/las-vegas-8-4-barriers-n4-n2-tisp.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:13bb6755ed8b8c7184d16fe6081de4d0d520018067d2df733f902a41dd8e180f"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        },
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        }
+      ]
+    },
+    {
       "@id": "urn:rc:sha256:7742c116aa6e409ba62c85c3b11d07801ad94b964f69f10dc5b203d5c8b8dc3e",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
@@ -708,7 +864,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f",
+      "@id": "urn:rc:sha256:b00ca1a8a2aa7b571ef0eb017357c48f4e86517d8214e99360dedd741803e846",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
@@ -729,12 +885,20 @@
           "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
         },
         {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb"
+        },
+        {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
           "target": "urn:rc:sha256:1567896c897ecd08f39ef05dac64dcf049de01effc13084935648b69a103ba65"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
           "target": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc"
         }
       ],
       "rc:role": "overview",
@@ -757,6 +921,51 @@
         },
         {
           "@id": "urn:rc:sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Unconditional Self-Contained Fixed-Tape Las Vegas Proof of (8, 4)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/02-unconditional-las-vegas-8-4-proof.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
         }
       ]
     },
@@ -906,7 +1115,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f"
+          "target": "urn:rc:sha256:b00ca1a8a2aa7b571ef0eb017357c48f4e86517d8214e99360dedd741803e846"
         }
       ],
       "rc:role": "paper-note",
@@ -1208,10 +1417,10 @@
       ]
     }
   ],
-  "captured_at": "2026-12-16T05:35:00Z",
+  "captured_at": "2026-12-16T07:32:00Z",
   "challenge": "eigenlabs/binary-field-discrete-log",
   "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-002"
+  "tag": "edition-003"
 }

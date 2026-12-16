@@ -2,7 +2,7 @@
 
 [**Search the library**](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/) · [Interactive Explorer (`#lab`)](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/#lab) · [Contract & Thresholds](overview/00-contract-and-thresholds.md) · [Frontier Chronicle](overview/01-frontier-chronicle.md) · [Evidence (`COMMONS.md`)](COMMONS.md)
 
-> **Snapshot:** Edition 002 (`2026-12-16T05:35:00Z`) · **Challenge:** `eigenlabs/binary-field-discrete-log/main` *(paused `2026-12-16T05:02:39Z`)* · **Evaluator Commit:** `e0348b3c1c0d6fdbbf8333af75d032bdad8aa276` · **Standalone Reader:** [GitHub Pages Library](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/)
+> **Snapshot:** Edition 003 (`2026-12-16T07:32:00Z`) · **Deterministic Track:** `eigenlabs/binary-field-discrete-log/main` *(paused `2026-12-16T05:02:39Z`)* · **Las Vegas Track:** `eigenlabs/binary-field-discrete-log-las-vegas/main` *(open, live `valid: true` at `(8, 4)`)* · **Standalone Reader:** [GitHub Pages Library](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/)
 
 A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pareto benchmark on **deterministic classical polynomial-time discrete logarithms in arbitrary binary fields $\mathbb{F}_{2^n}$** — minimizing worst-case bit-time exponent $t$ and peak working-space exponent $s$ simultaneously on a fixed-tape Turing machine. Browse the offline standalone HTML reader and interactive exponent explorer (`#lab`) on [GitHub Pages](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/), or inspect every byte-identical Markdown page directly here on `wiki`.
 
@@ -17,14 +17,23 @@ A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pa
 
 *Note: Both live submissions passed hosted `llm-verifier` review (`judgment.valid = true`), but remain `status: "review"` and `promotion_status: "unpromoted"` because `promotionMode` is `manual`. At `2026-12-16T05:02:39Z`, `eigenlabs/binary-field-discrete-log/main` was paused (`hidden: true`) shortly after `eigenlabs/binary-field-discrete-log-las-vegas/main` launched (`05:02:03Z`); the locally verified `(127/12, 25/3)` candidate is staged as `benchmark-ready` awaiting unpause.*
 
+### Sister Las Vegas Track (`eigenlabs/binary-field-discrete-log-las-vegas/main`)
+
+| Submission | Solver | Status / Verdict | Runtime $T(n)$ | Memory $S(n)$ | Summary |
+|---|---|---|---|---|---|
+| `594a53f3` | `yukonautominer` | `review` (`valid: true`) | `8/1` | `4/1` | Conditional `LV` wrapper (commit `56725724`) |
+| `a812fbf9` | `hashsmasher420` | `failed` (`output_token_limit`) | — | — | `62,176`-byte unconditional proof hit `gpt-6-astra` `max_completion_tokens: 16384` cap (`judgment: null`); archived verbatim in [02-unconditional-las-vegas-8-4-proof.md](overview/02-unconditional-las-vegas-8-4-proof.md) |
+| `80cb3f7b` | `hashsmasher420` | `review` (`valid: true`) | `8/1` | `4/1` | Clean `8,097`-byte `LV` reduction (commit `78822f24`, zero caveats, `2m5s`) — see [Las Vegas Lead](leads/las-vegas-self-contained-8-4-and-beyond.md) |
+
 ## Navigation
 
 ### Overview & Governance
 - [COMMONS.md](COMMONS.md) — Integration contract, evidence boundaries, holdbacks, R1–R14 self-review rubric, and R13 recovery policy
 - [overview/00-contract-and-thresholds.md](overview/00-contract-and-thresholds.md) — Fixed-tape bit model, Pareto axes, granted premises (`D, S, R14, K`), validity/scoring policies, and Mermaid architecture diagram
-- [overview/01-frontier-chronicle.md](overview/01-frontier-chronicle.md) — Chronological progression from quasi-polynomial DLP to the current two-point Pareto frontier and open gap
+- [overview/01-frontier-chronicle.md](overview/01-frontier-chronicle.md) — Chronological progression from quasi-polynomial DLP through the deterministic two-point frontier to the live Las Vegas track (Era 5)
+- [overview/02-unconditional-las-vegas-8-4-proof.md](overview/02-unconditional-las-vegas-8-4-proof.md) — Full archived `62,176`-byte unconditional self-contained fixed-tape Las Vegas proof of `(8, 4)` (zero granted premises, zero FMM, `286,798` Python assertions PASS)
 
-### Core Concepts (8 Atomic Pages)
+### Core Concepts (9 Atomic Pages)
 1. [Common-Unit Scaled Logarithms](concepts/common-unit-scaled-logarithms.md)
 2. [Two-Round Trace Interpolation](concepts/two-round-trace-interpolation.md)
 3. [Elliptic Presentation and CM Existence](concepts/elliptic-presentation-and-cm-existence.md)
@@ -33,6 +42,7 @@ A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pa
 6. [Block-Toeplitz Approximant Generalized Inverse](concepts/block-toeplitz-approximant-generalized-inverse.md)
 7. [Two-Extraction Folded Wronskian Projector](concepts/two-extraction-folded-wronskian-projector.md)
 8. [Two-Adic Bitstream and Mixed-Plane Lifts](concepts/two-adic-bitstream-and-mixed-plane-lifts.md)
+9. [Folded Polynomial-Indicator Compression and Two-Pass 2-Adic Las Vegas Lifting](concepts/folded-polynomial-indicator-and-2adic-las-vegas.md)
 
 ### Verified Primary Literature (11 Papers)
 - [zhang2026binarydlog](papers/zhang2026binarydlog.md) — Kaiyi Zhang (Preprint v1.3, Dec 2026)
@@ -51,10 +61,12 @@ A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pa
 - **Submissions:** [322d7551 (66/5, 4)](submissions/322d7551.md) · [6604a380 (48309/5000, 4243/500)](submissions/6604a380.md)
 - **Open Leads:**
   - [Continuous Wronskian Schedule (127/12, 25/3)](leads/continuous-wronskian-schedule-25-over-3.md)
+  - [Las Vegas Track (8, 4) Live Validation, Archived Unconditional Proof, and Paths Beyond (8, 4)](leads/las-vegas-self-contained-8-4-and-beyond.md)
   - [Rectangular Convexity (1445/138, 25/3)](leads/rectangular-convexity-1445-over-138.md)
   - [Unbalanced Mixed-Plane Cut Below 66/5](leads/unbalanced-mixed-plane-cut-below-66-over-5.md)
   - [Sub-n^8 Space Krylov Condenser](leads/sub-n8-space-krylov-condenser.md)
 - **Quantified Negative Results:**
+  - [Four Structural Barriers Blocking T < 8 or S < 4 in the Las Vegas Elliptic-Transfer Framework](negatives/las-vegas-8-4-barriers-n4-n2-tisp.md)
   - [SNF Single Invariant Factor Blocks Batch 2-Adic Replacement](negatives/snf-single-invariant-factor-blocks-batch-2adic.md)
   - [Black-Box Premise Mixing and Subfield Limits](negatives/blackbox-premise-mixing-and-subfield-limits.md)
 
