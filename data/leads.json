@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/binary-field-discrete-log/main",
-  "as_of": "2026-12-22T00:05:00Z",
+  "as_of": "2026-12-22T01:05:00Z",
   "licence": "CC0-1.0",
   "leads": [
     {
@@ -31,12 +31,12 @@
     },
     {
       "id": "rectangular-convexity-1445-over-138",
-      "title": "Tightening Runtime at S = 25/3 to (1445/138, 25/3) via Rectangular Convexity",
-      "state": "proof-obligation",
-      "hypothesis": "Replacing square-blocked displacement expansion (n^4 x n^(10/3)) x (n^(10/3) x n^4) in Regime 2 of the tau = 1/3 Wronskian schedule with classical rectangular matrix multiplication convexity (beta = 5/6) reduces the worst-case runtime exponent at fixed space S = 25/3 from 127/12 (~10.5833) to 220/21 (~10.4762) using Le Gall 2012 (alpha >= 3/10), to 1445/138 (~10.4710) using alpha >= 31/100 (Le Gall & Urrutia 2018, alpha > 0.31389), or to ~10.329 using Le Gall 2012 Table 1 at k in {0.80, 0.85}.",
-      "test_protocol": "Check exact rational bounds for omega(1, 5/6, 1) <= 2 + (19/8 - 2)(5/6 - alpha)/(1 - alpha) across all lambda in [n^(1/3), n] and verify that rectangular recursive blocking preserves the O~(n^(25/3)) working-space envelope and denominator coprimality on fixed tapes.",
-      "proof_or_resource_obligation": "Prove uniform fixed-tape enumeration of a single rational rectangular bilinear formula matching aspect ratio 6:5:6 (or convexity tensor product of square and dual-exponent formulas) with denominators coprime to L and auxiliary primes > 12c, without exceeding verifier review complexity.",
-      "stop_criteria": "Close if (127/12, 25/3) is accepted and a clean self-contained rectangular tensor uniformity lemma lowers the exponent to 1445/138 (or 220/21) without introducing judge-rejected external assumptions.",
+      "title": "Classical Rectangular FMM Upgrade Achieving (31/3, 25/3) and Bonus (2561/250, 42/5)",
+      "state": "benchmark-ready",
+      "hypothesis": "Unifying Regime 1 around direct-mod-D0 Lemma 7.3 (dropping Regime-1 max time from 21/2 to 61/6) and replacing square-blocked displacement expansion in Regime 2 with stacked rectangular displacement sliced into S_sl = O(c^(1/6)/t0) strips via one fixed uniform rational formula <v^6, v^5, v^6> (r^2 <= v^27, eta_0 <= 9/4 from Le Gall FOCS 2012 Table 1 k in {4/5, 17/20} + Bini 1980 + VW12, zero AVZ) cancels t0 identically in G_* * S_sl = Theta(n^(1/3)) and establishes the self-contained deterministic Pareto point (31/3, 25/3) = (10.3333..., 8.3333...) — strictly beating (127/12, 25/3) by 0.25 in runtime at unchanged sharp space 25/3 — plus a bonus second classical point (2561/250, 42/5) at sigma = 2/5.",
+      "test_protocol": "Completed Edition-005 local verification: (1) 65,421-byte single-file self-contained submission/proof.md and 2-claim submission.json (31/3, 25/3) passed pinned llm-verifier@d36b758e87801cb8c8c014d03f8564e29db702af check/intake/experiments; (2) AST 0-float exact Fraction suite passed 17,812/17,812 assertions across Farey-24 grid, all finite n in [4, 200] coprimality/prime bounds, and all 5 rectangular configs; (3) independent adversarial referee audit caught and closed one zero-block column alignment bug in V plus two clarity nits, confirming clean PASS. Live submission awaits server unpause.",
+      "proof_or_resource_obligation": "Maintain single-file submission/proof.md <= 65,536 bytes with zero black-box premises (D, S, R14, K) and zero AVZ dependence; optionally stage (2561/250, 42/5) as a second submission once (31/3, 25/3) lands.",
+      "stop_criteria": "Submit (31/3, 25/3) via yukon submit --track main --no-dependencies immediately upon unpause of eigenlabs/binary-field-discrete-log/main.",
       "cites": [
         "zhang2026binarydlog",
         "vassilevskawilliams2012multiplying",

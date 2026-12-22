@@ -11,8 +11,10 @@ relations:
   - { rel: extends, target: overview/02-unconditional-las-vegas-8-4-proof.md }
   - { rel: extends, target: concepts/blocked-carry-tables-and-tensor-power-jumps.md }
   - { rel: motivates, target: leads/continuous-wronskian-schedule-25-over-3.md }
+  - { rel: motivates, target: leads/rectangular-convexity-1445-over-138.md }
   - { rel: motivates, target: leads/sub-n8-space-krylov-condenser.md }
   - { rel: motivates, target: leads/las-vegas-self-contained-8-4-and-beyond.md }
+  - { rel: refutes, target: negatives/deterministic-binary-jump-returning-algebra-obstruction.md }
 ---
 
 # Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap
@@ -49,10 +51,10 @@ Both live submissions exhausted what is achievable via black-box wrappers around
 
 Four concrete research directions define Edition 002+ progress:
 
-1. **Self-Contained $\tau = 1/3$ Wronskian Schedule at `(127/12, 25/3)` — `benchmark-ready` ([lead](../leads/continuous-wronskian-schedule-25-over-3.md)):** Eliminates `AVZ` (`arXiv:2610.30054`) and all adaptive/dual/compact machinery from Sections 15–19, achieving strictly lower memory than `K` ($8.333 < 8.486$) and vastly faster runtime than `R14` ($10.583 < 13.2$) using only classical $\omega_{\mathbb{Q}} < 19/8$ ([vassilevskawilliams2012multiplying](../papers/vassilevskawilliams2012multiplying.md)). Edition 002 marks this lead **`benchmark-ready`** after passing local `llm-verifier` (`64,644` bytes), 0-failure algebraic + exact-rational Python checks, and two rounds of adversarial refereeing; live submission awaits server unpause.
-2. **Rectangular Convexity at $S = 25/3$ ([lead](../leads/rectangular-convexity-1445-over-138.md)):** Tightens the Regime-2 displacement product from `127/12` ($\approx 10.583$) to `1445/138` ($\approx 10.471$) via classical rectangular convexity ([legall2012rectangular](../papers/legall2012rectangular.md)).
+1. **Self-Contained $\tau = 1/3$ Wronskian Schedule Upgraded to `(31/3, 25/3)` — `benchmark-ready` ([rectangular lead](../leads/rectangular-convexity-1445-over-138.md), [parent lead](../leads/continuous-wronskian-schedule-25-over-3.md)):** Edition 005 upgrades our staged deterministic candidate from `(127/12, 25/3)` to **`(31/3, 25/3)`** ($\approx (10.3333, 8.3333)$) in a single `65,421`-byte `submission/proof.md` with zero `AVZ` and zero granted black-box premises, by unifying Regime 1 around direct-mod-$D_0$ Lemma 7.3 (dropping Regime 1 from `21/2` to `61/6`) and slicing stacked displacement products $\mathbf{D}\mathbf{V}$ into $O(c^{1/6}/t_0)$ strips via one uniform classical rectangular FMM formula ($\omega_{\mathbb{Q}}(1, 5/6, 1) < 9/4$ from [legall2012rectangular](../papers/legall2012rectangular.md) Table 1 + [vassilevskawilliams2012multiplying](../papers/vassilevskawilliams2012multiplying.md)). Passed `llm-verifier check/intake/experiments`, `17,812/17,812` AST 0-float exact `Fraction` assertions, and independent adversarial refereeing (plus a verified bonus 2nd classical Pareto point `(2561/250, 42/5)` at $\sigma = 2/5$). Live submission awaits server unpause.
+2. **Deterministic Sub-$n^8$ Binary-Jump Obstruction — `refuted-negative` ([negative](../negatives/deterministic-binary-jump-returning-algebra-obstruction.md)):** Edition 005 discovers and verifies exact dual secant symmetry $M_i W_U M_j^T = M_j W_U M_i^T$ (`max_diff = 0` on all 15 pairs on $E_1 / \mathbb{F}_{16}$, $\dim V_{++} = 73$) while proving **NO-GO** for deterministic sub-$n^8$ binary-jump lifting via four obstructions (including concrete accidental primes `ell = 19, 47` in $\ker(T_{0,0})\cap\ker(T_{0,1})\cap\ker(T_{0,2})$).
 3. **Unbalanced Mixed-Plane Cut Below `66/5` at $S = 4$ ([lead](../leads/unbalanced-mixed-plane-cut-below-66-over-5.md)):** Demonstrates mathematically that Zhang's $x = 3/5$ cut is suboptimal under `AVZ` (optimal $x = (2 - 1/\sqrt{13})/3 \approx 0.5742$ yields $40/3 - (5 - \sqrt{13})/9 \approx 13.1784$ at $S = 4$), contingent on proving `AVZ` self-contained.
-4. **Breaking the $S = 8$ Wall ([lead](../leads/sub-n8-space-krylov-condenser.md)):** Investigates matrix-free Krylov condensers to enter the $S \in (4, 8)$ regime after ruling out naive batch 2-adic replacement via the Smith normal form counterexample ([negative](../negatives/snf-single-invariant-factor-blocks-batch-2adic.md)).
+4. **Breaking the $S = 8$ Wall ([lead](../leads/sub-n8-space-krylov-condenser.md)):** Investigates algebraically new mechanisms to enter $S \in (4, 8)$ deterministically after ruling out both naive batch 2-adic replacement ([SNF negative](../negatives/snf-single-invariant-factor-blocks-batch-2adic.md)) and deterministic binary-jump lifting in $\mathcal{A}_U$ ([returning-algebra negative](../negatives/deterministic-binary-jump-returning-algebra-obstruction.md)).
 
 ## Era 5 — Sister Las Vegas Track (`eigenlabs/binary-field-discrete-log-las-vegas/main`, Editions 003–004)
 
