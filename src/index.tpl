@@ -57,6 +57,7 @@
       <div id="view">
         <h1>Binary-Field Discrete Log research library</h1>
         <p>Read the <a href="https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki-@@CODE@@">Markdown edition</a> for the annotated bibliography, geometric &amp; linear-algebra concepts, evaluated Pareto submissions, open leads, and negative results.</p>
+        <p class="muted">This offline reader is an unsigned generated view of <code>edition-@@CODE@@</code> and is not cryptographic evidence; verify all signed statements directly against <a href="https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/edition-@@CODE@@"><code>edition-@@CODE@@</code></a>.</p>
       </div>
     </main>
   </div>

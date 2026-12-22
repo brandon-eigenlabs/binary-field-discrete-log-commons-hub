@@ -198,7 +198,7 @@ for s in sub_nodes:
     sm = Fraction(s["memory_exact"])
     dominated_by = []
     for o in sub_nodes:
-        if o["id"] == s["id"]:
+        if o["id"] == s["id"] or o["track"] != s["track"]:
             continue
         ot = Fraction(o["runtime_exact"])
         om = Fraction(o["memory_exact"])
@@ -301,8 +301,9 @@ reference_points = [
     {"id": "ref-S", "label": "S (14, 4)", "runtime_exact": "14", "memory_exact": "4", "runtime_num": 14.0, "memory_num": 4.0, "note": "Granted streaming 2-adic premise S (Zhang v1.3 §10), dominated by R14 (66/5, 4)."},
 ]
 lead_points = [
-    {"id": "continuous-wronskian-schedule-25-over-3", "label": "Lead (127/12, 25/3)", "runtime_exact": "127/12", "memory_exact": "25/3", "runtime_num": round(127 / 12, 6), "memory_num": round(25 / 3, 6), "note": "Self-contained continuous-t0 Folded Wronskian schedule at tau=1/3 under classical omega_Q < 19/8."},
-    {"id": "rectangular-convexity-1445-over-138", "label": "Lead (1445/138, 25/3)", "runtime_exact": "1445/138", "memory_exact": "25/3", "runtime_num": round(1445 / 138, 6), "memory_num": round(25 / 3, 6), "note": "Rectangular convexity tightening at S=25/3 using Le Gall & Urrutia (2018) alpha >= 31/100."},
+    {"id": "rectangular-convexity-1445-over-138", "label": "Lead (31/3, 25/3)", "runtime_exact": "31/3", "memory_exact": "25/3", "runtime_num": round(31 / 3, 6), "memory_num": round(25 / 3, 6), "note": "Audited benchmark-ready classical rectangular FMM schedule (Le Gall 2012 Table 1 + VW12, zero AVZ, 65,421 B)."},
+    {"id": "rectangular-convexity-1445-over-138", "label": "Bonus (2561/250, 42/5)", "runtime_exact": "2561/250", "memory_exact": "42/5", "runtime_num": round(2561 / 250, 6), "memory_num": round(42 / 5, 6), "note": "Bonus second classical Pareto point from Le Gall 2012 Table 1 at k=17/20, sigma=2/5."},
+    {"id": "continuous-wronskian-schedule-25-over-3", "label": "Parent (127/12, 25/3)", "runtime_exact": "127/12", "memory_exact": "25/3", "runtime_num": round(127 / 12, 6), "memory_num": round(25 / 3, 6), "note": "Self-contained continuous-t0 Folded Wronskian schedule at tau=1/3 under classical omega_Q < 19/8."},
     {"id": "unbalanced-mixed-plane-cut-below-66-over-5", "label": "Lead (~13.1784, 4)", "runtime_exact": "13.1784", "memory_exact": "4", "runtime_num": 13.1784, "memory_num": 4.0, "note": "Unbalanced mixed-plane cut x=(2-1/sqrt(13))/3 under AVZ arXiv:2610.30054."},
 ]
 
