@@ -1,0 +1,294 @@
+{
+  "schema": "yukon-commons-negatives/1",
+  "challenge": "eigenlabs/binary-field-discrete-log/main + eigenlabs/binary-field-discrete-log-las-vegas/main",
+  "as_of": "2026-12-22T11:40:00Z",
+  "licence": "CC0-1.0",
+  "rights_notice": "Negative-results register metadata is dedicated under CC0-1.0; prose pages are CC-BY-4.0.",
+  "negatives": [
+    {
+      "id": "blackbox-premise-mixing-and-subfield-limits",
+      "title": "Black-Box Premise Mixing and Prime-Degree Subfield Obstructions",
+      "kind": "resource-bound",
+      "page": "negatives/blackbox-premise-mixing-and-subfield-limits.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Black-box wrappers around granted premises D, S, R14, K or prime-degree subfield reductions can populate the open deterministic Pareto gap S in (4, 8.486), T in (9.6618, 13.2).",
+      "revisit_if": "New white-box or intermediate granted premises are added to rules.md.",
+      "leads": [
+        "continuous-wronskian-schedule-25-over-3"
+      ],
+      "cites": [
+        "zhang2026binarydlog"
+      ],
+      "submissions": [
+        "322d7551-ad5e-4354-83f0-13b3ac3c06ea",
+        "6604a380-3e7d-4902-a3f1-2be3a9bc13d8"
+      ]
+    },
+    {
+      "id": "snf-single-invariant-factor-blocks-batch-2adic",
+      "title": "Single Smith Invariant Factor Blocks Naive p-Column Batch 2-Adic Replacement",
+      "kind": "counterexample",
+      "page": "negatives/snf-single-invariant-factor-blocks-batch-2adic.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Naive p-column batch 2-adic replacement over composite rings Z/DZ can cut deterministic working space below n^8.",
+      "revisit_if": "A composite-ring algorithm handles multiplicity v_ell(det P)=p with corank_{F_ell}=1 without n^8 storage.",
+      "leads": [
+        "sub-n8-space-krylov-condenser"
+      ],
+      "cites": [
+        "zhang2026binarydlog"
+      ],
+      "submissions": [
+        "322d7551-ad5e-4354-83f0-13b3ac3c06ea"
+      ]
+    },
+    {
+      "id": "deterministic-binary-jump-returning-algebra-obstruction",
+      "title": "Deterministic Sub-n^8 Binary-Jump Obstructions & Exact Dual Secant Symmetry",
+      "kind": "counterexample",
+      "page": "negatives/deterministic-binary-jump-returning-algebra-obstruction.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Deterministic binary-jump lifting in Zhang's returning-operator algebra breaks the S = 8 deterministic working-space barrier.",
+      "revisit_if": "A deterministic elimination avoids accidental primes such as ell = 19, 47 in ker(T_{0,0}) cap ker(T_{0,1}) cap ker(T_{0,2}).",
+      "leads": [
+        "sub-n8-space-krylov-condenser"
+      ],
+      "cites": [
+        "zhang2026binarydlog"
+      ],
+      "submissions": []
+    },
+    {
+      "id": "las-vegas-8-4-barriers-n4-n2-tisp",
+      "title": "Barriers at S = 4 vs. Blocked-Jump Bypass of T < 8 at S > 4",
+      "kind": "resource-bound",
+      "page": "negatives/las-vegas-8-4-barriers-n4-n2-tisp.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Single-step S = 4 streaming beats T = 8, or genus-1 elliptic presentations reach S < 4 without breaking q = Omega(n^2) and DET TISP barriers.",
+      "revisit_if": "A sub-n^4-variable presentation breaks Barrier 1 (q = Omega(n^2)) and Barrier 3 (DET working space).",
+      "leads": [
+        "las-vegas-self-contained-8-4-and-beyond"
+      ],
+      "cites": [
+        "zhang2026binarydlog",
+        "waterhouse1969abelian",
+        "voloch1988cyclic",
+        "vassilevskawilliams2012multiplying",
+        "amanov2026polynomials"
+      ],
+      "submissions": []
+    },
+    {
+      "id": "las-vegas-returning-algebra-and-generic-fmm-barriers",
+      "title": "Las Vegas Returning-Algebra Single-Row, Pencil-of-Quadrics, Generic-FMM & Multi-Level Barriers",
+      "kind": "counterexample",
+      "page": "negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Any of the 17 quadrics in the pencil of j(X) in P^3(F_16), generic k-block FMM (Strassen 1988), multi-level L >= 2 binary jumps, or zero-FMM Pass-1 accumulation breaks the Las Vegas frontier.",
+      "revisit_if": "A non-pencil bilinear algebra structure avoids irreducible K_72 prime norms and Strassen's generic-block bound.",
+      "leads": [
+        "las-vegas-self-contained-8-4-and-beyond"
+      ],
+      "cites": [
+        "zhang2026binarydlog",
+        "vassilevskawilliams2012multiplying",
+        "legall2012rectangular",
+        "alder1981algorithmic",
+        "strassen1988asymptotic",
+        "dixon1982exact",
+        "casacuberta2022faster"
+      ],
+      "submissions": []
+    },
+    {
+      "id": "maximal-order-trace-and-blackbox-sparse-barriers",
+      "title": "Maximal-Order Trace Obstruction Across All V_2-Eigenspaces & Black-Box Sparse Quadratic Wall",
+      "kind": "counterexample",
+      "page": "negatives/maximal-order-trace-and-blackbox-sparse-barriers.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Any single-row coordinate realization across all 4 V_2-eigenspaces of U or direct Y_{++} has a poly(q) clearing factor c_B, or any Omega(N^2) black-box sparse solver beats (8, 4) at N = n^4.",
+      "revisit_if": "A non-single-row or sub-n^4-variable relation geometry replaces Zhang's quartic incidence system.",
+      "leads": [
+        "las-vegas-self-contained-8-4-and-beyond"
+      ],
+      "cites": [
+        "zhang2026binarydlog",
+        "dixon1982exact",
+        "wiedemann1986solving",
+        "coppersmith1994solving",
+        "kaltofen1995analysis",
+        "villard1997further",
+        "storjohann2005shifted",
+        "eberly2006sparse",
+        "eberly2007faster",
+        "peng2021solving",
+        "casacuberta2022faster",
+        "alder1981algorithmic",
+        "strassen1988asymptotic"
+      ],
+      "submissions": []
+    },
+    {
+      "id": "multi-row-unimodularity-vs-coordinate-wall",
+      "title": "Multi-Row Unimodularity (c_B = 1) vs. Coordinate-Realization Density Wall (Direction 1)",
+      "kind": "counterexample",
+      "page": "negatives/multi-row-unimodularity-vs-coordinate-wall.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Stacking two rows (c_B = 1 unimodular) yields a sub-q^4 coordinate multiplication engine via LLL left inverse Psi, Bezout operators, minimal polynomial m_A(t), CRT Krylov, or structured functionals.",
+      "revisit_if": "A sparse matrix-free evaluation avoids materializing the 79-94% dense Psi and Bezout operators.",
+      "leads": [
+        "multi-row-coprime-ideal-and-non-coordinate-algebra"
+      ],
+      "cites": [
+        "zhang2026binarydlog",
+        "alder1981algorithmic",
+        "bini1980relations",
+        "vassilevskawilliams2012multiplying",
+        "alman2025asymmetry",
+        "villard1997further",
+        "kedlaya2011fast",
+        "chudnovsky1988algebraic",
+        "shparlinski1992curves",
+        "bostan2003tellegen",
+        "burgisser1997algebraic"
+      ],
+      "submissions": []
+    },
+    {
+      "id": "transitive-association-scheme-isolation-dichotomy",
+      "title": "Transitivity-Isolation Dichotomy for Equivariant Incidence Algebras (Direction 2)",
+      "kind": "counterexample",
+      "page": "negatives/transitive-association-scheme-isolation-dichotomy.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Replacing Zhang's |Aut|=4 quartic pencil with PGL_2(F_q), E_1(k_2)-translation, or PGU_3(F_q) Hermitian unital designs yields rank-1 DLP isolation with c_B = 1 below the frontier.",
+      "revisit_if": "An equivariant incidence system achieves unconditional rank-1 isolation modulo arbitrary unfactored L without exponential q or circulant rank loss.",
+      "leads": [
+        "transitive-association-scheme-and-equivariant-incidences"
+      ],
+      "cites": [
+        "joux2014index",
+        "barbulescu2014heuristic",
+        "granger2018discrete",
+        "cheng2014traps",
+        "couveignes2008galois",
+        "delsarte1973association",
+        "higman1987coherent",
+        "ruck1994hermitian",
+        "bluestein1970linear",
+        "zhang2026binarydlog"
+      ],
+      "submissions": []
+    },
+    {
+      "id": "genus-two-kummer-polarity-nullity-and-decoding-floor",
+      "title": "Genus-2 Kummer Polarity Half-Space Nullity, Quadric Asymmetry & Decoding Floor (Direction 3)",
+      "kind": "counterexample",
+      "page": "negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Single-translation genus-2 Kummer surface polarities or deterministic Katz-Weil / Zhang Thm. 3.2 decoding over F_q or F_{q^2} beat (8, 4).",
+      "revisit_if": "Asymmetric higher-genus incidence equations break both the N/2 polarity nullity and the q = Omega(n) decoding floor.",
+      "leads": [
+        "genus-two-kummer-presentations-below-n2-base"
+      ],
+      "cites": [
+        "couveignes2009elliptic",
+        "couveignes2013fast",
+        "howe2009jacobians",
+        "maisner2002abelian",
+        "cantor1987jacobian",
+        "koblitz1989hyperelliptic",
+        "gaudry2007theta",
+        "cosset2015isogenies",
+        "gonzalezhernandez2026kummer",
+        "denef2006kedlaya",
+        "zhang2026binarydlog",
+        "dixon1982exact"
+      ],
+      "submissions": []
+    },
+    {
+      "id": "option-a-multi-translation-kummer-and-decoding-wall",
+      "title": "Multi-Translation Char-2 Kummer Polarity Obstructions & Three-Tier Unconditional Decoding Wall (Option A)",
+      "kind": "counterexample",
+      "page": "negatives/option-a-multi-translation-kummer-and-decoding-wall.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Multi-translation char-2 Kummer polarities (mD_0, distinct tropes, automorphisms, 2-torsion shifts, half-shifts) or unconditional Las Vegas target decoding below q = Theta(n) break (8, 4).",
+      "revisit_if": "An asymmetric higher-genus system simultaneously breaks the (q^4+3q^2)/4 Hermitian-unital nullity and the Q = Omega~(n^2) decoding threshold.",
+      "leads": [
+        "multi-translation-kummer-and-lv-decoding"
+      ],
+      "cites": [
+        "howe2009jacobians",
+        "couveignes2009elliptic",
+        "couveignes2013fast",
+        "maisner2002abelian",
+        "cantor1987jacobian",
+        "gaudry2007theta",
+        "gonzalezhernandez2026kummer",
+        "dixon1982exact",
+        "lido2026provably",
+        "zhang2026binarydlog"
+      ],
+      "submissions": []
+    },
+    {
+      "id": "option-b-implicit-returning-algebra-and-batched-matvec-wall",
+      "title": "Implicit Returning-Algebra, Odd-Part P Refutation & Batched Signed-Fold Matvec Wall (Option B)",
+      "kind": "counterexample",
+      "page": "negatives/option-b-implicit-returning-algebra-and-batched-matvec-wall.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Holindauer's odd-part P / Chart-01 projections, low displacement/Kronecker/Tucker rank, batched signed-fold matvecs in Block Wiedemann, or implicit mod-2^J arithmetic without Psi beat (8, 4) unconditionally.",
+      "revisit_if": "A genuinely new incidence geometry outside Zhang's four-chart elliptic family is constructed.",
+      "leads": [
+        "implicit-returning-algebra-and-batched-folds"
+      ],
+      "cites": [
+        "zhang2026binarydlog",
+        "bostan2008displacement",
+        "kailath1979displacement",
+        "bostan2003tellegen",
+        "coppersmith1994solving",
+        "kaltofen2005determinants",
+        "legall2012rectangular",
+        "alman2025asymmetry",
+        "dixon1982exact",
+        "alder1981algorithmic"
+      ],
+      "submissions": []
+    },
+    {
+      "id": "outcome-no-code-changes",
+      "title": "Yukon Outcome Class: No Code Changes at Intake",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-no-code-changes.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "That this submission reached hosted evaluation (rejected at intake with an empty diff; approach not tested).",
+      "revisit_if": "Always verify git diff touches submission/ before running yukon submit.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "no-code-changes",
+      "rows": 1
+    },
+    {
+      "id": "outcome-initial-review-failure",
+      "title": "Yukon Outcome Class: Hosted Initial Review Failure",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-initial-review-failure.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "That this run completed hosted initial review (hit max_completion_tokens=16384 on a 62 KiB monolith; approach not refuted).",
+      "revisit_if": "Split large proofs into modular chapters under submission/ or re-submit after Layr-Labs/llm-verifier#31 raises the token ceiling.",
+      "leads": [
+        "las-vegas-self-contained-8-4-and-beyond"
+      ],
+      "cites": [
+        "zhang2026binarydlog"
+      ],
+      "submissions": [
+        "a812fbf9-257b-4633-afc7-9592f4767682"
+      ],
+      "outcome_class": "initial-review-failure",
+      "rows": 1
+    }
+  ]
+}

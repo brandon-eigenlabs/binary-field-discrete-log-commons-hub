@@ -1,0 +1,55 @@
+{
+  "schema": "yukon-commons-frontier/1",
+  "challenge": "eigenlabs/binary-field-discrete-log/main",
+  "challenge_id": "4ce50f69-24bf-47df-8c5d-28890acba566",
+  "source_repository": "https://github.com/eigenlabs-yukon-staging/binary-field-discrete-log",
+  "evaluator_commit": "e0348b3c1c0d6fdbbf8333af75d032bdad8aa276",
+  "toolchain": "llm-verifier@d36b758e87801cb8c8c014d03f8564e29db702af (gpt-6-astra, binary-dlog-validity-v1 / binary-dlog-scoring-v1)",
+  "mode": "pareto",
+  "captured_at": "2026-12-22T11:40:00Z",
+  "licence": "CC0-1.0",
+  "tracks": [
+    {
+      "name": "main",
+      "benchmark_id": "a7a638fb-e72d-43cc-8820-39f945842eb1",
+      "direction": "pareto",
+      "metric_units": {
+        "runtime_exponent": "Worst-case deterministic Big O bit-time growth exponent t in O(n^(t+o(1)))",
+        "memory_exponent": "Peak working-space Big O growth exponent s in O(n^(s+o(1)))"
+      }
+    },
+    {
+      "name": "las-vegas/main",
+      "benchmark_id": "7045d414-063f-43c5-9c00-a1f5753278e9",
+      "direction": "pareto",
+      "metric_units": {
+        "runtime_exponent": "Expected Las Vegas Big O bit-time growth exponent t in O(n^(t+o(1)))",
+        "memory_exponent": "Worst-case runwise peak working-space Big O growth exponent s in O(n^(s+o(1)))"
+      }
+    }
+  ],
+  "accepted_submissions": [
+    {
+      "submission_id": "baseline-dense-d-e0348b3c",
+      "benchmark_id": "a7a638fb-e72d-43cc-8820-39f945842eb1",
+      "track": "main",
+      "status": "baseline",
+      "promotion_status": "baseline",
+      "created_at": "2026-12-16T02:23:59Z",
+      "evaluated_at": "2026-12-16T02:28:02Z",
+      "evaluated_commit": "e0348b3c1c0d6fdbbf8333af75d032bdad8aa276",
+      "evaluation_source_ref": "e0348b3c1c0d6fdbbf8333af75d032bdad8aa276",
+      "solver": "eigenlabs",
+      "metrics_exact": {
+        "runtime_exponent": "14/1",
+        "memory_exponent": "9/1",
+        "runtime_bound": "O(n^14 polylog(n))",
+        "memory_bound": "O(n^9 polylog(n))"
+      },
+      "metrics_float64": {
+        "runtime_exponent": 14.0,
+        "memory_exponent": 9.0
+      }
+    }
+  ]
+}

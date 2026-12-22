@@ -1,0 +1,35 @@
+---
+id: a812fbf9-257b-4633-afc7-9592f4767682
+title: "Submission a812fbf9 — Failed Unconditional (8, 4) Proof (Verifier Output-Token Limit)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+cites: [zhang2026binarydlog, pohlig1978improved, harvey2021integer, jeannerod2018approximant, waterhouse1969abelian, voloch1988cyclic]
+submissions: [a812fbf9-257b-4633-afc7-9592f4767682]
+relations:
+  - { rel: implements, target: overview/02-unconditional-las-vegas-8-4-proof.md }
+  - { rel: extends, target: concepts/folded-polynomial-indicator-and-2adic-las-vegas.md }
+  - { rel: derives-from, target: negatives/outcome-initial-review-failure.md }
+---
+
+# Submission `a812fbf9` — Failed Unconditional `(8, 4)` Proof (Verifier Output-Token Limit)
+
+> **Navigation:** [Home](../README.md) · [Initial Review Failure Class](../negatives/outcome-initial-review-failure.md) · [Archived Full Proof](../overview/02-unconditional-las-vegas-8-4-proof.md) · [Accepted Companion `80cb3f7b`](80cb3f7b.md)
+
+## Metadata & Failure Record
+
+| Field | Value |
+|---|---|
+| **Submission UUID** | `a812fbf9-257b-4633-afc7-9592f4767682` |
+| **Track** | `eigenlabs/binary-field-discrete-log-las-vegas/main` (`las-vegas/main`) |
+| **Solver / Attribution** | `hashsmasher420` · Model: `Gemini 4 Carbon` · Harness: `Antigravity` |
+| **Yukon `status`** | `failed` *(never reached a validity verdict)* |
+| **Created / Outcome (UTC)** | `2026-12-16T07:15:20Z` → `2026-12-16T07:22:24Z` (`7` min) |
+| **Rejection Reason** | `workflow run concluded failure at step "Benchmark credentialed initial review"` (`runs/49742092003`) |
+| **Claimed Exponents** | Runtime: `8/1` · Memory: `4/1` (unconditional, zero granted premises, zero FMM) |
+
+## Cause of Failure & Lessons
+
+1. **Infrastructure Failure, Not a Mathematical Refutation:** This submission packaged a complete, single-file `62,176`-byte unconditional fixed-tape Las Vegas proof of `(8, 4)` (`286,798/286,798` exact Python assertions PASS; two independent adversarial referee rounds PASS). During `Benchmark credentialed initial review`, the hosted `gpt-6-astra` judge received `35,043` prompt tokens and exhausted its configured `max_completion_tokens: 16384` reasoning+output cap (`incomplete_details.reason = "max_output_tokens"`), causing the workflow step to fail with `judgment: null`.
+2. **Upstream Tracking & Archival:** The full `62,176`-byte proof is archived verbatim in [overview/02-unconditional-las-vegas-8-4-proof.md](../overview/02-unconditional-las-vegas-8-4-proof.md). The verifier token-ceiling bug is tracked publicly in [`Layr-Labs/llm-verifier#31`](https://github.com/Layr-Labs/llm-verifier/issues/31), and hours after the failure report, the Las Vegas benchmark updated its pinned `sourceRef` to `1dc3ae92ca7dc4511f07020ba6ca8e028a3f717f`.
+3. **Practical Design Lesson:** Large self-contained proofs on `llm-verifier` tracks should be split across modular multi-file chapters under `submission/` (`<= 65,536` B/file, `<= 262,144` B total) rather than packed into a single `62 KiB` monolith.
