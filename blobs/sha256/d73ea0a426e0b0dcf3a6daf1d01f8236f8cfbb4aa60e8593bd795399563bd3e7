@@ -1,0 +1,1211 @@
+{
+  "captured_at": "2026-12-22T08:41:18Z",
+  "challenge": "eigenlabs/binary-field-discrete-log/main",
+  "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
+  "files": [
+    {
+      "content": "sha256:9cfd20744c9044740946476d835a7e2febdd78b9bb1d227919a00e217175db97",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "COMMONS.md",
+      "role": "contract",
+      "size": 10606,
+      "supersedes": "sha256:7a2b72a076a1a49e6728bf3a0bc2c0798cff878f3a354d8b5881cea5932d788a",
+      "title": "COMMONS.md: Binary-Field Discrete Logarithms (`eigenlabs/binary-field-discrete-log/main`)",
+      "type": "report"
+    },
+    {
+      "content": "sha256:425723f9a438dc9834b192c6e3521f4794df0fd54955f31e7498542724649bfd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "README.md",
+      "role": "guide",
+      "size": 14718,
+      "supersedes": "sha256:bb79a12b3b28396d8e06a43cc550f1658849bce76cd8d9350e811ee4e075de9f",
+      "title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f10f77ded93df832be33f8bc4af28149b59bbf38b8bb6a100b4c978ed46b4dc9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/block-toeplitz-approximant-generalized-inverse.md",
+      "role": "concept",
+      "size": 6815,
+      "title": "Block-Toeplitz Shifted Approximant Basis and Generalized Inverse W0 G W0 = W0",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:407f0cab6a26c184b2d79105e049d341a25d353c570eb04f0eb146f664907d3d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/blocked-carry-tables-and-tensor-power-jumps.md",
+      "role": "concept",
+      "size": 7483,
+      "title": "Blocked Carry Tables, Short Top-Bit Binary Jumps, and Tensor-Power Contractions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b9a5ff4fb933ae3d6783b9ebe09a70184fe3c8d536f72c8e163c76d0686a5803",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/common-unit-scaled-logarithms.md",
+      "role": "concept",
+      "size": 4787,
+      "title": "Common-Unit Scaled Logarithms, Smooth Splitting, and Exact Order Assembly",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:13bb6755ed8b8c7184d16fe6081de4d0d520018067d2df733f902a41dd8e180f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/elliptic-presentation-and-cm-existence.md",
+      "role": "concept",
+      "size": 4736,
+      "title": "Ordinary Elliptic Presentations, Frobenius Translation Fibers, and Elementary CM Existence",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/folded-polynomial-indicator-and-2adic-las-vegas.md",
+      "role": "concept",
+      "size": 9772,
+      "title": "Folded Polynomial-Indicator Compression and Two-Pass 2-Adic Las Vegas Lifting",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cbd8db51c3408cc2ff26ce1409b415b473fbb249d1603ddaee62ee9b7c5582ab",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/odd-determinant-transfer-and-split-rule.md",
+      "role": "concept",
+      "size": 5096,
+      "title": "Odd-Determinant Transfer Matrix C0, Walsh-Hadamard Circles, and the Modulus-Split Rule",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8a406c8fff9fef03fda97a608f7ad4156bb67211485e27d71ab02228dd4908ab",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/quartic-circle-secant-pairing-mod-l2.md",
+      "role": "concept",
+      "size": 4635,
+      "title": "Elliptic Quartic Plane Sections and Modulo L^2 Secant Error Pairing",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:45e2c0ee6a2f7a9f1521a4fc3280af8fee1636b62033fa40d8e9237fa151cc91",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/streamed-b-stored-r-gap-a-binary-jumps.md",
+      "role": "concept",
+      "size": 8348,
+      "title": "Streamed-B / Stored-R Binary Jumps Cracking Las Vegas Gap A (4 < S < 5) with Classical VW12 Only",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:68db9fa37930ee1d58c5e032a0f80322947a8af431aad16e379d7d8df3d8945c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/two-adic-bitstream-and-mixed-plane-lifts.md",
+      "role": "concept",
+      "size": 5401,
+      "title": "2-Adic Bitstream Elimination, Teichmuller Lifts, and Mixed-Plane Products",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1ed362ae158036b2fee9d5badb4663c89d5ff43a3181cddc660a0d790cdeadd5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/two-extraction-folded-wronskian-projector.md",
+      "role": "concept",
+      "size": 5540,
+      "title": "Two-Extraction Folded Wronskian Projector and Auxiliary-Modulus Hankel Evaluation",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8e9865152afbb44e74ed8795251247e288ce4cfad4bae5317ae433101e281bbc",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/two-round-trace-interpolation.md",
+      "role": "concept",
+      "size": 4270,
+      "title": "Two-Round Trace-Subset Polynomial Interpolation and Multiplicative Generation",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ba5e21669fb9bbb02725336494f9a366d0226afbd0247591d450b2363c3d93b9",
+      "licence": "CC0-1.0",
+      "media_type": "application/x-bibtex",
+      "path": "data/bibliography.bib",
+      "role": "bibliography",
+      "size": 27721,
+      "supersedes": "sha256:17fbbbb6989a339d6eb93a30ddcecae0bf2a88620f99034c14d9f95d28d77965",
+      "title": "bibliography.bib",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:0d109dc6fbf668363771bd442eec0e72713fdf06b87bb3835f8b0a69906b5b91",
+      "licence": "CC0-1.0",
+      "media_type": "application/vnd.citationstyles.csl+json",
+      "path": "data/bibliography.csl.json",
+      "role": "bibliography",
+      "size": 44432,
+      "supersedes": "sha256:83a78274ba80a14d2a08edfa1b1c73abca3194aa8b45f4ef27464382f1151786",
+      "title": "bibliography.csl.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:3a64ca9caac3b8569035a1a44de96be91e698d00dbe7fa30545206290a03bfa5",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/bibliography.json",
+      "role": "bibliography",
+      "size": 106650,
+      "supersedes": "sha256:42629fdf04127eebee0f56d3ef798322e650ce1fc34dd112a50f9cc207db5037",
+      "title": "bibliography.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:9e970101eb2b6bb339f6dfbf53b7df33d09dfd399b0240145a6a86d7d98b9e08",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/frontier.json",
+      "role": "frontier-data",
+      "size": 3696,
+      "supersedes": "sha256:a503a6c8eeee7a1dac7a55992c3c5f2c495f52f9dac43ebd497498ce550dbee7",
+      "title": "frontier.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:8dd1cbd5f92adf3d51a96f4e88df54b31cdd24c2f1e95e7033f9655e42dca9ad",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/leads.json",
+      "role": "leads-data",
+      "size": 18444,
+      "supersedes": "sha256:b7ef38fd076e402407ea0af59289da7469d2faf67e474f1928cd88bfe682c21a",
+      "title": "leads.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:6eac8795ef24065491848ba74975203f017148b0c6decc7648276bb41e8a2d67",
+      "licence": "CC0-1.0",
+      "media_type": "application/ld+json",
+      "path": "data/semantic-graph.jsonld",
+      "role": "semantic-graph",
+      "size": 227050,
+      "supersedes": "sha256:5d80344677ff9436ed36f273f53afd38152fe00297cfa95658b1540ab1c812a9",
+      "title": "eigenlabs/binary-field-discrete-log/main Semantic Graph (edition-009)",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:3ad3c463f80d287ea9ad4f522ccbca340ea944604febda6ea94986ad5aa56172",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/submissions.json",
+      "role": "lineage-data",
+      "size": 6121,
+      "supersedes": "sha256:184bb3bde3500449acf34d11f5736d69d1392ec05b92e3acf685477c3a6000a3",
+      "title": "submissions.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:cf39cf242b5a546f9874968c3b6e8e3139477888a90580ca3970afba228a341a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/continuous-wronskian-schedule-25-over-3.md",
+      "role": "lead",
+      "size": 10328,
+      "title": "Lead: Continuous Power-of-Two Wronskian Schedule Achieving (127/12, 25/3)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:311ff37722913363693c06added688ec7d425667b47aab3f7645eec4c1b735e3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/genus-two-kummer-presentations-below-n2-base.md",
+      "role": "lead",
+      "size": 4647,
+      "title": "Lead: Breaking Barrier 1 (q = Omega(n^2)) via Genus-2 Hyperelliptic Jacobians and Kummer Surfaces",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:21f7fad816ec4b0ea575361ae9d9b8ee8ce5ff2589593510210bb532da1024f0",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/las-vegas-self-contained-8-4-and-beyond.md",
+      "role": "lead",
+      "size": 9832,
+      "title": "Lead: Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bd1a7d51c1347242704fb6818b4f2095a4311ac3a2b75a95e999a6db11403729",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/multi-row-coprime-ideal-and-non-coordinate-algebra.md",
+      "role": "lead",
+      "size": 4533,
+      "title": "Lead: Multi-Row Coprime-Ideal Embeddings & Non-Coordinate Multiplication for Streamed-B Gap A (31/4, 62/13)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3bc770b7e81da96810142fa8befa740215f08cd86329fd41e301fd45cf1134e8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/rectangular-convexity-1445-over-138.md",
+      "role": "lead",
+      "size": 6347,
+      "title": "Lead: Classical Rectangular FMM Upgrade Achieving (31/3, 25/3) and Bonus (2561/250, 42/5)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/sub-n8-space-krylov-condenser.md",
+      "role": "lead",
+      "size": 4089,
+      "title": "Lead: Breaking the S = 8 Working-Space Barrier via Matrix-Free Krylov Condensers",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8baa12a003fbe1f0cab5e726d8a39c9362e428ac6230c705a48557f6f69bb6a8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/transitive-association-scheme-and-equivariant-incidences.md",
+      "role": "lead",
+      "size": 4748,
+      "title": "Lead: Transitive Association-Scheme & Equivariant Incidence Algebras (c_B = 1 by Construction)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9e9575168755a443145a4e0f3bdb34b245f92ee022d5f87bd667fd4b96402653",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/unbalanced-mixed-plane-cut-below-66-over-5.md",
+      "role": "lead",
+      "size": 3880,
+      "title": "Lead: Unbalanced Mixed-Plane Cut Lowering Selected-Row Runtime Below 66/5 at S = 4",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:477c912cfa0eb72df531eb4f0aa521009b5c4e7309e7cd66bd06edb620ed41b6",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/blackbox-premise-mixing-and-subfield-limits.md",
+      "role": "negative-result",
+      "size": 4327,
+      "title": "Negative Result: Black-Box Premise Mixing and Prime-Degree Subfield Obstructions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9d95074d20e2b05414069b2fcba4ac49a505f00dc195a03cf175b9b20a7ae4e3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/deterministic-binary-jump-returning-algebra-obstruction.md",
+      "role": "negative-result",
+      "size": 7272,
+      "title": "Negative Result: Deterministic Sub-n^8 Binary-Jump Obstructions & Exact Dual Secant Symmetry",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:36b8e023c36cc58f540e99794d3b4db654eb1feef73f30e4ae83986773a40dbf",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/las-vegas-8-4-barriers-n4-n2-tisp.md",
+      "role": "negative-result",
+      "size": 8973,
+      "title": "Negative Result (Revised Ed. 004): Barriers at S = 4 vs. Blocked-Jump Bypass of T < 8 at S > 4",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fa75749f6271331c74338815063d2d31d44dc87a9bddf93222bf5b5b8d29ec79",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md",
+      "role": "negative-result",
+      "size": 13280,
+      "title": "Negative Result: Las Vegas Returning-Algebra Single-Row, Generic-FMM, and Multi-Level Barriers",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1f756eb8dd25976d16465ecb9a81486b6c9edbbcd3148817368e1c7ac4715bd0",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/maximal-order-trace-and-blackbox-sparse-barriers.md",
+      "role": "negative-result",
+      "size": 11627,
+      "title": "Negative Result: Maximal-Order Trace Obstruction Across All V_2-Eigenspaces and the Black-Box Sparse Quadratic Wall",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:7742c116aa6e409ba62c85c3b11d07801ad94b964f69f10dc5b203d5c8b8dc3e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/snf-single-invariant-factor-blocks-batch-2adic.md",
+      "role": "negative-result",
+      "size": 3973,
+      "title": "Negative Result: Single Smith Invariant Factor Blocks Naive p-Column Batch 2-Adic Replacement",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8b76451aad7a8d8a0bea6c8d2af0fa68e85ef20112263544116502493c8bb3b9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/00-contract-and-thresholds.md",
+      "role": "overview",
+      "size": 8399,
+      "title": "Benchmark Contract, Fixed-Tape Bit Model, Granted Premises, and Pareto Thresholds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:489d4b77e54d5b3d8053ca77342e2b77bed6b06386eba45fd8ebaac5bca34177",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/01-frontier-chronicle.md",
+      "role": "overview",
+      "size": 21080,
+      "supersedes": "sha256:e00a4add27017d9496347111a0434bf2be2a200d9892c81867f624e63fd77e0d",
+      "title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/02-unconditional-las-vegas-8-4-proof.md",
+      "role": "overview",
+      "size": 64300,
+      "title": "Unconditional Self-Contained Fixed-Tape Las Vegas Proof of (8, 4)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:805c1fa342b6965b00fd9c1808c5e5e10ed444c7f7d2665d25afdae0deba93dd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/03-literature-map-and-transfer-matrix.md",
+      "role": "overview",
+      "size": 14056,
+      "title": "Literature Map & Actionable Transfer Matrix (79 Verified Primary Works)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:eddb6e17a6b9797cdb2723b50414d7931d4c531b57713642b567998a1c9d4c5e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/adleman1999ffs.md",
+      "role": "paper-note",
+      "size": 1667,
+      "title": "Adleman & Huang (1999) — Function field sieve method for discrete logarithms over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b1e041d6d239d6f9b6ae4fb165257ae6a69b8a2186a72bca8d663acccf313be3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/alder1981algorithmic.md",
+      "role": "paper-note",
+      "size": 1733,
+      "title": "Alder & Strassen (1981) — Algorithmic complexity of associative algebras",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:427e3d9a64942f9fee0bb1e68294f4b5b8baa5fd960cfb2d2b37db1eee603b21",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/alman2025asymmetry.md",
+      "role": "paper-note",
+      "size": 1643,
+      "title": "Alman, Duan, Vassilevska Williams, Xu, Xu & Zhou (2025) — Asymmetric laser method FMM",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:700ccea0eab506bda2541f6e7a0382d6f1d40363b6dce88ffe59f9c38a8eb15e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/amanov2026polynomials.md",
+      "role": "paper-note",
+      "size": 3254,
+      "title": "Amanov, van den Berg & Zuiddam (2026) — Multiplying matrices via polynomials: exposition and barriers",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:21cfbfb3cdb50e278c52e1d1968cb22e690dcc8e0b1715fbe39cbf232f99cdd1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/barbulescu2014heuristic.md",
+      "role": "paper-note",
+      "size": 1651,
+      "title": "Barbulescu, Gaudry, Joux & Thome (2014) — Heuristic quasi-polynomial DLP in small characteristic",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2732d9c1629adcda063e7b31d1cc10031265a5055dbbce62b301d7542695cc7b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/beckermann1994uniform.md",
+      "role": "paper-note",
+      "size": 1502,
+      "title": "Beckermann & Labahn (1994) — Fast minimal approximant bases (PM-Basis)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:94c52935d7d40d84b7da101b6439e0a88891d99f58cd69ea1a4fd4601cb63a15",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/bini1980relations.md",
+      "role": "paper-note",
+      "size": 1541,
+      "title": "Bini (1980) — Exact and approximate (border-rank) bilinear algorithms",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:adafd1d3743d1f83d5f4c4504f0799a58054d248320d852fa8bc027075c6aa87",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/bluestein1970linear.md",
+      "role": "paper-note",
+      "size": 1542,
+      "title": "Bluestein (1970) — Chirp-z / Bluestein FFT for arbitrary cyclic groups",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:01b008a0c9e54382ca78a199812f0f16dcc4e9f2ca2a8411496cd021b0c61894",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/bostan2003tellegen.md",
+      "role": "paper-note",
+      "size": 1682,
+      "title": "Bostan, Lecerf & Schost (2003) — Transposition principle for bilinear & dual evaluation maps",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:917db4a9c1e4bbe55e245636fcca66e0a3c9e6235ce6ec15a882102a4f3aef5e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/bostan2008displacement.md",
+      "role": "paper-note",
+      "size": 1548,
+      "title": "Bostan, Jeannerod & Schost (2008) — Fast structured linear systems via displacement rank",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:7ff6f239b265f27d10e3f06732330a694ee4c303e857c956f56414cf7ee51958",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/burgisser1997algebraic.md",
+      "role": "paper-note",
+      "size": 1829,
+      "title": "Burgisser, Clausen & Shokrollahi (1997) — Algebraic Complexity Theory",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e634f90505f8903ce68371f2abbb4fdc04e8f3625f84bc8fe07860fd8d9dbd1e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/cantor1987jacobian.md",
+      "role": "paper-note",
+      "size": 1457,
+      "title": "Cantor (1987) — Computing in the Jacobian of a hyperelliptic curve",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8bd66380cdb790e59feffd957b7aa440d61c26dc6c23efee84639e63576c94d7",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/casacuberta2022faster.md",
+      "role": "paper-note",
+      "size": 1813,
+      "title": "Casacuberta & Kyng (2022) — Faster sparse matrix inversion and rank in finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e53749ed59fac02f2e208f8fd969aa074461e3c2184b36d552aabb9a76367561",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/cheng2014traps.md",
+      "role": "paper-note",
+      "size": 1740,
+      "title": "Cheng, Wan & Zhuang (2014) — Traps to the BGJT-Algorithm for Discrete Logarithms",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:eab8fb9f6b17b93117c511e23cb72ed6671ffb232b3cfad34278d26d482904ac",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/chudnovsky1988algebraic.md",
+      "role": "paper-note",
+      "size": 1721,
+      "title": "Chudnovsky & Chudnovsky (1988) — Bilinear multiplication via algebraic curves over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:09d3a05e3579ce28b761c4bc3b485fea62d1b83d2af831fc411bde78e9280f36",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/coppersmith1984fast.md",
+      "role": "paper-note",
+      "size": 1654,
+      "title": "Coppersmith (1984) — Fast evaluation of logarithms in fields of characteristic two",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e768f6d1c66f5b3edaf882ccfb2daf24617d76ae8fb24b14e9c9e58c8f94b2f8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/coppersmith1990matrix.md",
+      "role": "paper-note",
+      "size": 1686,
+      "title": "Coppersmith & Winograd (1990) — CW tensor and laser method (omega < 2.3755)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ffa83b704889ba013347feef5b5f9603dbafe7c6bd24257a38e90d112d94f4cd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/coppersmith1994solving.md",
+      "role": "paper-note",
+      "size": 1553,
+      "title": "Coppersmith (1994) — Block Wiedemann algorithm over GF(2)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fdcd24dadd42fd8681f3dbc2c3189a15c4e4a52eaaf08a785fd8b1616e45db8e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/cosset2015isogenies.md",
+      "role": "paper-note",
+      "size": 1559,
+      "title": "Cosset & Robert (2015) — Polynomial-time (l, l)-isogenies on genus-2 Jacobians",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1784d2a44ffba29af18078e7a6a2cbe0327b2d35ba3fee77535459dcc2919624",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/couveignes2008galois.md",
+      "role": "paper-note",
+      "size": 1770,
+      "title": "Couveignes & Lercier (2008) — Galois invariant smoothness basis",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a2da81465e9ac8a34b861c2f1a479b5f49b64197c7282d25d4eece83e9951a35",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/couveignes2009elliptic.md",
+      "role": "paper-note",
+      "size": 1767,
+      "title": "Couveignes & Lercier (2009) — Elliptic periods for finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cea03e0b6ba3a1313955a82dee7c34150690c9a6adc693f5d8faceaee676a801",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/couveignes2013fast.md",
+      "role": "paper-note",
+      "size": 1618,
+      "title": "Couveignes & Lercier (2013) — Fast construction of irreducible polynomials over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ab8abb65378d5295c4c988208b7c4aaf83a44cc8550b9bf39fae8220311f66ab",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/delsarte1973association.md",
+      "role": "paper-note",
+      "size": 1584,
+      "title": "Delsarte (1973) — Association schemes and Bose-Mesner algebras",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:00a965428a9e6aed03b69aa437543f266775252b8764892b04509e9965286055",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/denef2006kedlaya.md",
+      "role": "paper-note",
+      "size": 1565,
+      "title": "Denef & Vercauteren (2006) — Fast point counting on binary hyperelliptic curves",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bab3ff4c899d315b304e2f6486d3509dfbb5be4c77e06259a2aef08d91bde901",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/diem2011elliptic.md",
+      "role": "paper-note",
+      "size": 1475,
+      "title": "Diem (2011) — Plane-curve index calculus for elliptic curve DLP",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:20d3df48e590b82d1f7a75dd31e780d3634e7345f5bb5fb22db02fe9adead559",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/dixon1982exact.md",
+      "role": "paper-note",
+      "size": 1642,
+      "title": "Dixon (1982) — Exact solution of linear equations using p-adic expansions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fa9b71db091c6eef9a297bff5641645be5aa769a441644ba2ee350baa7d301bf",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/duan2023asymmetric.md",
+      "role": "paper-note",
+      "size": 1638,
+      "title": "Duan, Wu & Zhou (2023) — Faster Matrix Multiplication via Asymmetric Hashing (FOCS 2023)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2466ece23929443984ccf0265bcf5aab1e924b1aa8a026e3ec54ea1e165c2604",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/eberly2006sparse.md",
+      "role": "paper-note",
+      "size": 1709,
+      "title": "Eberly et al. (2006) — Solving sparse rational linear systems",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b97fea1b85eeb63f1805a6dd8ba194e9801c2937a0116ad985a1bad690fffd75",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/eberly2007faster.md",
+      "role": "paper-note",
+      "size": 1603,
+      "title": "Eberly et al. (2007) — Faster black-box inversion via block projections",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:433db77d696f320ad7a5305a50deebee50f597380c913e9b150473dfabb999bd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/enge2002general.md",
+      "role": "paper-note",
+      "size": 1397,
+      "title": "Enge & Gaudry (2002) — General framework for subexponential DLP on curves",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d141a266656fc6b23a8f8332a31dc29aa08e6b0f2c2434a925bb23cb3ad42822",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/forbes2013wronskian.md",
+      "role": "paper-note",
+      "size": 2553,
+      "title": "Forbes & Shpilka (2013) — Explicit Noether normalization and folded Wronskian rank condensers",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8619d65fa3b0d9d86c739d94cab39d46f751732c17d0347507dc2dbef82448e0",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/gaudry2000hyperelliptic.md",
+      "role": "paper-note",
+      "size": 1516,
+      "title": "Gaudry (2000) — Discrete log index calculus on hyperelliptic curves",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:82c37d368d4adde0864aa153ddb53bb769a6e96218bd4940cb52334f81babcd4",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/gaudry2007theta.md",
+      "role": "paper-note",
+      "size": 1466,
+      "title": "Gaudry (2007) — Fast genus 2 arithmetic based on theta functions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:044c2582d55d2c2e49025611d3e57560269883af0d1e113363c53a93862c4f0f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/giorgi2003complexity.md",
+      "role": "paper-note",
+      "size": 1517,
+      "title": "Giorgi, Jeannerod & Villard (2003) — O~(m^omega d) polynomial matrix approximants",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:086aa87a083eb54856f3ca34bb24e3ff7bafc7e1a9ecc22a61ce083c8a8e3ee8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/gologlu2013ffs.md",
+      "role": "paper-note",
+      "size": 1603,
+      "title": "Gologlu, Granger, McGuire & Zumbragel (2013) — Higher Splitting Probabilities in Binary FFS",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ae0092768bd6681268966b8c5f3443fa6dd8b8951bee5ffd59a5dff49edb0569",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/gonzalezhernandez2026kummer.md",
+      "role": "paper-note",
+      "size": 1636,
+      "title": "Gonzalez-Hernandez (2026) — Explicit Kummer surfaces in characteristic two",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0c5dbb222016f41f579218aae782c0946545aeef106b8d0ed2158aa144a37bab",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/granger2014breaking.md",
+      "role": "paper-note",
+      "size": 1623,
+      "title": "Granger, Kleinjung & Zumbragel (2014) — Breaking '128-bit Secure' Supersingular Binary Curves",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:524a790685ec8ba988647e4ad6ed51c1c5e30ba43f4667775305c56711859b5a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/granger2018discrete.md",
+      "role": "paper-note",
+      "size": 1551,
+      "title": "Granger, Kleinjung & Zumbragel (2018) — DLP in finite fields of fixed characteristic",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/harvey2021integer.md",
+      "role": "paper-note",
+      "size": 1865,
+      "title": "Harvey & van der Hoeven (2021) — Integer multiplication in time O(n log n)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6a0324819f5c892cb16c662b8e1378d8353adb9219dfd142ca1fdd1593105009",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/higman1987coherent.md",
+      "role": "paper-note",
+      "size": 1666,
+      "title": "Higman (1987) — Coherent algebras and multi-fiber configurations",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0bba90a5952feeed381f92d6cfd721c6914999a10b916ad490223a84772f414d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/honda1968isogeny.md",
+      "role": "paper-note",
+      "size": 1461,
+      "title": "Honda (1968) — Isogeny classes of abelian varieties over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:83fff0c4ddb0c31808ae08c62b2b982029931caf4aa32145235fade3903d5dd3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/howe2009jacobians.md",
+      "role": "paper-note",
+      "size": 1829,
+      "title": "Howe, Nart & Ritzenthaler (2009) — Jacobians in isogeny classes of abelian surfaces over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/jeannerod2018approximant.md",
+      "role": "paper-note",
+      "size": 2167,
+      "title": "Jeannerod, Neiger & Villard (2020) — Fast computation of approximant bases in canonical form",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:924698a3553f5626742a12d7068832b7641871bd65927d1f6f81361af15a44b9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/joux2014index.md",
+      "role": "paper-note",
+      "size": 1729,
+      "title": "Joux (2014) — A new index calculus algorithm with complexity L(1/4+o(1)) in small characteristic",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5c2499189499b98b87e797bb2603615a4801c177e3193a7d31f3bb9bce2bdc46",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/joux2014precomputation.md",
+      "role": "paper-note",
+      "size": 1571,
+      "title": "Joux & Pierrot (2014) — Simplified Frobenius-Representation Precomputation",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:4c43b82497a62cb538f327981b3109c3614f21cfc385701f1edcc1f8a8ee6b42",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/joux2016nearly.md",
+      "role": "paper-note",
+      "size": 1537,
+      "title": "Joux & Pierrot (2016) — Nearly sparse linear algebra for discrete logarithms",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:eab68854ea3139a77b49fb3ca9208d48377e0fbaadc505096addeca41a74bb20",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/kailath1979displacement.md",
+      "role": "paper-note",
+      "size": 1585,
+      "title": "Kailath, Kung & Morf (1979) — Displacement rank of structured matrices",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dcd9d5a9a179146f0e6e0f665bfb4e3540c582062c8b8b0121ce7d08ba0c6ed4",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/kaltofen1991wiedemann.md",
+      "role": "paper-note",
+      "size": 1606,
+      "title": "Kaltofen & Saunders (1991) — Randomized preconditioning for Wiedemann's sparse solver",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d45fd896c9c56bb5886ccd6bf66e45ed053004b9545da8e0ae21d914d5494f34",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/kaltofen1995analysis.md",
+      "role": "paper-note",
+      "size": 1437,
+      "title": "Kaltofen (1995) — Analysis of Coppersmith's block Wiedemann algorithm",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cac4dfb6816b49b7a1f4a5ed0ec21581a13432c7323e804a359392f6d735dc90",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/kaltofen2005determinants.md",
+      "role": "paper-note",
+      "size": 1635,
+      "title": "Kaltofen & Villard (2005) — Baby-step/giant-step space-time tradeoffs for determinants",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e5da5a2048946d00bdbdacf16bbd149566f6eab1c55e44bb35fa23e9f56c0e2d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/kedlaya2011fast.md",
+      "role": "paper-note",
+      "size": 1429,
+      "title": "Kedlaya & Umans (2011) — Fast polynomial factorization and modular composition",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bf34084810f040066b6f56dcf3db0d0c94a6806cac1e7914613655602ef09d7b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/kleinjung2021quasipoly.md",
+      "role": "paper-note",
+      "size": 2367,
+      "title": "Kleinjung & Wesolowski (2022) — Discrete logarithms in quasi-polynomial time in finite fields of fixed characteristic",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b1fac54aa00d86997ffb61a97e15586b19906c738f03675be5d8812e655a0d78",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/koblitz1989hyperelliptic.md",
+      "role": "paper-note",
+      "size": 1386,
+      "title": "Koblitz (1989) — Hyperelliptic cryptosystems",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/legall2012rectangular.md",
+      "role": "paper-note",
+      "size": 2859,
+      "title": "Le Gall (2012) — Faster algorithms for rectangular matrix multiplication",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bdff25e77ada9a5a5683b23450853b51fcf4d1788e3893dfb646795cc758c2f2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/legall2018improved.md",
+      "role": "paper-note",
+      "size": 1675,
+      "title": "Le Gall & Urrutia (2018) — Improved rectangular matrix multiplication",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2eee1324c581dc410143ee4f66f528ecc9f0cebabc5e7836c45154582f26a6c2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/lenstra1991isomorphisms.md",
+      "role": "paper-note",
+      "size": 1509,
+      "title": "Lenstra (1991) — Deterministic polynomial-time finite-field isomorphisms",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9dd6e7a4dcd22ef45e34a864bf292605f81730d645d137a655d78fa5ba87f396",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/lido2026provably.md",
+      "role": "paper-note",
+      "size": 1798,
+      "title": "Lido (2026) — Provably quasi-polynomial DLP in small characteristic via elliptic curves",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:750ff7780ea21d649af1bd5ad10ee2219d4cdacb9283fe4b91113505cfbd91be",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/maisner2002abelian.md",
+      "role": "paper-note",
+      "size": 1590,
+      "title": "Maisner & Nart (2002) — Abelian surfaces over finite fields as Jacobians",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ee6c8d5a14f44cbfce45028a3ad296edac029301229b8c0be11e98e11a3d43e5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/massey1969shift.md",
+      "role": "paper-note",
+      "size": 1382,
+      "title": "Massey (1969) — Berlekamp-Massey minimal linear recurrence synthesis",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:c2bca9b29b0c1d4219041e5da9c2928885a7f06b19ebb8fd7da37a6ac39a81e8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/peng2021solving.md",
+      "role": "paper-note",
+      "size": 1647,
+      "title": "Peng & Vempala (2021) — Solving sparse linear systems faster than matrix multiplication",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f62c7d0c1b1984fb390cd5f5be75419f995470a5ba1b6c04a71e62a91df20455",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/pila1990frobenius.md",
+      "role": "paper-note",
+      "size": 1604,
+      "title": "Pila (1990) — Deterministic polynomial-time point counting on abelian varieties",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/pohlig1978improved.md",
+      "role": "paper-note",
+      "size": 2093,
+      "title": "Pohlig & Hellman (1978) — An improved algorithm for computing logarithms over GF(p)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:15e3e01152d1f1a089d5a371ccf4eaacb92d9a95eb86404f8773b51cc5a8f77f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/ruck1990abelian.md",
+      "role": "paper-note",
+      "size": 1648,
+      "title": "Ruck (1990) — Abelian surfaces and Jacobian varieties over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3efc669e8b349f31f471b0afa5d61781c72520d1c974712e49701c6aaab6959b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/ruck1994hermitian.md",
+      "role": "paper-note",
+      "size": 1525,
+      "title": "Ruck & Stichtenoth (1994) — Characterization of Hermitian function fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b094343a88675b75f76ce18eb252670828b4dd5923de26081b841cec1d27a1cb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/schoof1985elliptic.md",
+      "role": "paper-note",
+      "size": 1465,
+      "title": "Schoof (1985) — Deterministic polynomial-time point counting on elliptic curves",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3efc6ae63dc698f2f8242e3ca6dc3779c89d3521310c60363e647988b069bbd6",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/shoup1990irreducible.md",
+      "role": "paper-note",
+      "size": 1374,
+      "title": "Shoup (1990) — Deterministic & Las Vegas construction of irreducible polynomials",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:00d0a522039a058ff84ef83fea7117fde9422461a34f5c76fd037aabd06549c4",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/shparlinski1992curves.md",
+      "role": "paper-note",
+      "size": 1664,
+      "title": "Shparlinski, Tsfasman & Vladut (1992) — Curves with many points and bilinear multiplication",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9747817e33b00f241935fe2ac80790402e9fb52514e1b37ec35a7dc54b37b8bd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/storjohann2003highorder.md",
+      "role": "paper-note",
+      "size": 1630,
+      "title": "Storjohann (2003) — High-order p-adic lifting and integrality certification",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3ef62d7092adb4ef0581beb81728843f7c3f11d54208d52dceffba6d4ff0fa0b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/storjohann2005shifted.md",
+      "role": "paper-note",
+      "size": 1621,
+      "title": "Storjohann (2005) — The shifted number system for fast linear algebra on integer matrices",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1ca9f9223d6b27c2b67060d4f35c751e1a83e475710c7bab8e747dac31b8374e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/strassen1969gaussian.md",
+      "role": "paper-note",
+      "size": 1452,
+      "title": "Strassen (1969) — Sub-cubic matrix multiplication and block inversion",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:27f086d58484525defc553da2775a79994197e256060138aa7df1d216f36ba74",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/strassen1988asymptotic.md",
+      "role": "paper-note",
+      "size": 1621,
+      "title": "Strassen (1988) — The asymptotic spectrum of tensors",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:4981730cfb7b583b08e46ef38770a0b0c4a262ee04058308e01e3336a4520edb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/tate1966endomorphisms.md",
+      "role": "paper-note",
+      "size": 1510,
+      "title": "Tate (1966) — Endomorphisms of abelian varieties over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/vassilevskawilliams2012multiplying.md",
+      "role": "paper-note",
+      "size": 2593,
+      "title": "Vassilevska Williams (2012) — Multiplying matrices faster than Coppersmith-Winograd",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e1572179a701a3d0086a14caf6ae70f528050c75c659ffe0757108b33f46e584",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/villard1997further.md",
+      "role": "paper-note",
+      "size": 1497,
+      "title": "Villard (1997) — Further analysis of Coppersmith's block Wiedemann algorithm",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/voloch1988cyclic.md",
+      "role": "paper-note",
+      "size": 1923,
+      "title": "Voloch (1988) — A note on elliptic curves over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/waterhouse1969abelian.md",
+      "role": "paper-note",
+      "size": 1954,
+      "title": "Waterhouse (1969) — Abelian varieties over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d16554158e562184cd1b1bfea6de6935789c47f0bdba312f33db051db0e24541",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/wiedemann1986solving.md",
+      "role": "paper-note",
+      "size": 1510,
+      "title": "Wiedemann (1986) — Solving sparse linear equations over finite fields",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/zhang2026binarydlog.md",
+      "role": "paper-note",
+      "size": 4562,
+      "title": "Zhang (2026) — A deterministic polynomial-time algorithm for discrete logarithms in binary fields (v1.3)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:60de67ebb6c1f61dacc54726de69bdb6b27a2d42c837ac55e9d5fc55cb5fae47",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/zhou2012nullspace.md",
+      "role": "paper-note",
+      "size": 1527,
+      "title": "Zhou, Labahn & Storjohann (2012) — Deterministic O~(m^omega d) polynomial-matrix nullspace bases",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/322d7551.md",
+      "role": "submission-note",
+      "size": 4053,
+      "title": "Submission 322d7551 — Selected-Row Black-Box Reduction (66/5, 4)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/6604a380.md",
+      "role": "submission-note",
+      "size": 4001,
+      "title": "Submission 6604a380 — Kernel Black-Box Reduction (48309/5000, 4243/500)",
+      "type": "synthesis"
+    }
+  ],
+  "prev_edition": "566067ec8c6467b8d3b6c9193ceff1e482212f0c7258237efd6ea2b97dfce872",
+  "schema": "yukon-commons-inventory/1",
+  "self_role": "inventory",
+  "tag": "edition-009"
+}
