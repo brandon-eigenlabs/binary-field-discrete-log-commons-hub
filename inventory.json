@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T07:32:00Z",
+  "captured_at": "2026-12-22T00:05:00Z",
   "challenge": "eigenlabs/binary-field-discrete-log",
   "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
   "files": [
@@ -14,13 +14,13 @@
       "type": "report"
     },
     {
-      "content": "sha256:4a1098c36203814da838b2c2d810bcfeb4fbeea62bfcc43c3bf88a07fbb5966d",
+      "content": "sha256:5f6be5523548230c5e130000d768b11700ba7624b99ce3ee43ccf1208d914e3f",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 8576,
-      "supersedes": "sha256:4e0eed021d45042cf22ddd9f8f865a469f494518d1224263eac0dfb4f4952955",
+      "size": 9310,
+      "supersedes": "sha256:4a1098c36203814da838b2c2d810bcfeb4fbeea62bfcc43c3bf88a07fbb5966d",
       "title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
       "type": "synthesis"
     },
@@ -32,6 +32,16 @@
       "role": "concept",
       "size": 6815,
       "title": "Block-Toeplitz Shifted Approximant Basis and Generalized Inverse W0 G W0 = W0",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:407f0cab6a26c184b2d79105e049d341a25d353c570eb04f0eb146f664907d3d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/blocked-carry-tables-and-tensor-power-jumps.md",
+      "role": "concept",
+      "size": 7483,
+      "title": "Blocked Carry Tables, Short Top-Bit Binary Jumps, and Tensor-Power Contractions",
       "type": "synthesis"
     },
     {
@@ -145,46 +155,46 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:9098f6026a9d467d0a09e8047aa5f7a07ae5824f5bcd1ecdd10c08dfed8fa455",
+      "content": "sha256:817b23aaa0e905fda1eba7539d3e3b1cea702d0f50d4cf4cb293c229fcd892d9",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
       "size": 3696,
-      "supersedes": "sha256:2cd8423f84ed10294e616e75dcc0649b209a423690d92559cbb49b93f9138b68",
+      "supersedes": "sha256:9098f6026a9d467d0a09e8047aa5f7a07ae5824f5bcd1ecdd10c08dfed8fa455",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:c04d05e4ce52b587ad8695a4e6660159e718ce7b242b7526c7099ee62719d4c9",
+      "content": "sha256:2ca166ee5cf01b2dc81b73fb8c57249055fba43fa25883bc8b2ee3be62b060ab",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 11359,
-      "supersedes": "sha256:6e6cd472a7115bb4d5fa49e532ee5c7b4b6366abf44f5e76ff15eadb3e66031b",
+      "size": 11422,
+      "supersedes": "sha256:c04d05e4ce52b587ad8695a4e6660159e718ce7b242b7526c7099ee62719d4c9",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:e08b3eb335e2ce122eca5b4e99ad42b3c197b0a3222edff9e10ff6f3e2f93298",
+      "content": "sha256:f0c281259a7a7eef1a82ea0614241dea59ad9232017d769291647eaf2657bf43",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 59147,
-      "supersedes": "sha256:04b6021a84e63036b3831df0a45898e070cbc3e05db6ba4a48b58eb072d5ff4f",
-      "title": "eigenlabs/binary-field-discrete-log Semantic Graph (edition-003)",
+      "size": 82439,
+      "supersedes": "sha256:e08b3eb335e2ce122eca5b4e99ad42b3c197b0a3222edff9e10ff6f3e2f93298",
+      "title": "eigenlabs/binary-field-discrete-log Semantic Graph (edition-004)",
       "type": "dataset"
     },
     {
-      "content": "sha256:1d68e0b98720a6bb2bc9a319430f89898114916956f88476acbf9cffdbee8bab",
+      "content": "sha256:31cbc7e1a0a4ad8e62e244788bcab18c60032d1cbb75e8636f8db3dd104ab8ad",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
       "size": 6121,
-      "supersedes": "sha256:5901529a4cd9f808175238d7da4a34c8ce43b4493ff7c24b23d67c345e14f57a",
+      "supersedes": "sha256:1d68e0b98720a6bb2bc9a319430f89898114916956f88476acbf9cffdbee8bab",
       "title": "submissions.json",
       "type": "dataset"
     },
@@ -199,13 +209,14 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc",
+      "content": "sha256:70201c0ee64fda9c1e5a07e3376137f827546740d76cd78e2bb9588a4004d521",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/las-vegas-self-contained-8-4-and-beyond.md",
       "role": "lead",
-      "size": 6506,
-      "title": "Lead: Las Vegas Track (8, 4) Live Validation, Archived Unconditional Proof, and Paths Beyond (8, 4)",
+      "size": 5691,
+      "supersedes": "sha256:2759f25ceebd47dc88e1fe9ac00228ded1fc6afec40f826c4a7d96ee63a4ffdc",
+      "title": "Lead: Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
       "type": "synthesis"
     },
     {
@@ -249,13 +260,14 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348",
+      "content": "sha256:36b8e023c36cc58f540e99794d3b4db654eb1feef73f30e4ae83986773a40dbf",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/las-vegas-8-4-barriers-n4-n2-tisp.md",
       "role": "negative-result",
-      "size": 7443,
-      "title": "Negative Result: Four Structural Barriers Blocking T < 8 or S < 4 in the Las Vegas Elliptic-Transfer Framework",
+      "size": 8973,
+      "supersedes": "sha256:d595f9f7e50c65b91de856b2f5b64865687ba5e94cefebefbc15a7556dd65348",
+      "title": "Negative Result (Revised Ed. 004): Barriers at S = 4 vs. Blocked-Jump Bypass of T < 8 at S > 4",
       "type": "synthesis"
     },
     {
@@ -279,13 +291,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:b00ca1a8a2aa7b571ef0eb017357c48f4e86517d8214e99360dedd741803e846",
+      "content": "sha256:9fb5303d75e2723aa4ddae6e4c716c8ef9cf4649ba3c99b21d9cee08d2878399",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 10839,
-      "supersedes": "sha256:f8dc8e56ba54d92b86b98d19c3a772bb5203ed40957f9bef0fb26aea198e9c4f",
+      "size": 12293,
+      "supersedes": "sha256:b00ca1a8a2aa7b571ef0eb017357c48f4e86517d8214e99360dedd741803e846",
       "title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
       "type": "synthesis"
     },
@@ -430,8 +442,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "11866dea73b853078b2bb9ea5b4082ff315c2c0614547428c643df3051085050",
+  "prev_edition": "3abbb84ab0fcfa45854bea1a504ffb27c7f0f6b086dafc26fe11c1820d5234f7",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-003"
+  "tag": "edition-004"
 }

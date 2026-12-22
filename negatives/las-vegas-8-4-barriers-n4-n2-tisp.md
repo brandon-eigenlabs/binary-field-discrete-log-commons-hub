@@ -1,6 +1,6 @@
 ---
 id: las-vegas-8-4-barriers-n4-n2-tisp
-title: "Negative Result: Four Structural Barriers Blocking T < 8 or S < 4 in the Las Vegas Elliptic-Transfer Framework"
+title: "Negative Result (Revised Ed. 004): Barriers at S = 4 vs. Blocked-Jump Bypass of T < 8 at S > 4"
 role: negative-result
 status: refuted-negative
 licence: CC-BY-4.0
@@ -8,14 +8,17 @@ cites: [zhang2026binarydlog, waterhouse1969abelian, voloch1988cyclic, vassilevsk
 submissions: []
 relations:
   - { rel: bounds, target: concepts/folded-polynomial-indicator-and-2adic-las-vegas.md }
+  - { rel: bounds, target: concepts/blocked-carry-tables-and-tensor-power-jumps.md }
   - { rel: bounds, target: concepts/elliptic-presentation-and-cm-existence.md }
   - { rel: bounds, target: concepts/odd-determinant-transfer-and-split-rule.md }
   - { rel: motivates, target: leads/las-vegas-self-contained-8-4-and-beyond.md }
 ---
 
-# Negative Result: Four Structural Barriers Blocking $T < 8$ or $S < 4$ in the Las Vegas Elliptic-Transfer Framework
+# Negative Result (Revised Edition 004): Barriers at $S = 4$ vs. Blocked-Jump Bypass of $T < 8$ at $S > 4$
 
-> **Navigation:** [Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Las Vegas Lead](../leads/las-vegas-self-contained-8-4-and-beyond.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
+> **Navigation:** [Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Blocked Carry Tables](../concepts/blocked-carry-tables-and-tensor-power-jumps.md) · [Las Vegas Lead](../leads/las-vegas-self-contained-8-4-and-beyond.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
+
+> **Edition 004 Scientific Correction (`2026-12-22`):** Edition 003 stated Barrier 2 ($T = 8$ runtime wall) as blocking $T < 8$ across Zhang's elliptic-transfer framework generally. On `2026-12-16`, `Holindauer` **refuted Barrier 2 whenever extra working space $S > 4$ is allowed**, reaching `(7, 5)` (`85c319b6`), `(6.8, 5.2)` (`1f2584d6`), `(6.725, 5.275)` (`a29dd095`), and `(6.589, 6)` (`5d94c711`) via short top-bit binary jumps in the $O(q^2)$-dimensional returning-operator algebra $\mathcal{S}$, independent carry-table row blocks, and blocked tensor powers ([blocked-carry-tables-and-tensor-power-jumps.md](../concepts/blocked-carry-tables-and-tensor-power-jumps.md)). **Barriers 1 ($q = \Omega(n^2)$), 3 ($S < 4$), 4 (black-box dominance), and the $S = 4$ single-step streaming scope of Barrier 2 all remain unbroken.**
 
 ## Refuted Hypothesis
 
@@ -35,17 +38,14 @@ Worst-case complexity must hold for **every** $n \ge 1$, including arbitrarily l
 - **Why `paired.tex` ($q = \Theta(n)$) fails on odd/prime $n$:** Zhang's `paired.tex` cuts $q$ to $\Theta(n)$ only when $-1 \in \langle 2 \rangle \pmod \ell$ (so $2$ has even multiplicative order modulo every prime factor $\ell \mid L$), which is impossible whenever $n$ is odd (since $2^n \equiv 1 \pmod \ell$ forces $\operatorname{ord}_\ell(2) \mid n$, an odd integer!).
 - **Symmetry quotient cannot reduce $N$ below $\Theta(q^2)$:** The automorphism group on $\mathbb{P}^1(\mathbb{F}_{q^2})$ preserving $\ker(\pi_1^2 + 1)$ and the quartic circle-secant pairing has order only $4$, locking the linear-system dimension at $N = c = \Theta(q^2) = \Theta(n^4)$.
 
-### Barrier 2 — Quadratic $N^2 = n^8$ Runtime Wall
+### Barrier 2 — Single-Step $S = 4$ Quadratic Runtime Wall (**Refuted When $S > 4$!**)
 
 At system size $N = c = \Theta(n^4)$ with $2$-adic solution precision $e = \Theta(N \log N)$ bits:
 - **Gershgorin determinant bit-length floor:** The odd-determinant transfer $C_0 = (q^3 + 1) I_{P_0} - q A$ is strictly diagonally dominant ($A$ has row sum $q^2 + q + 1$), so Gershgorin's circle theorem yields
 $$|\det C_0| \ge (q^3 + 1 - q(q^2 + q + 1))^{P_0} = (q^3 - q^2 - q)^{P_0} = 2^{\Omega(N \log N)}.$$
   Thus any exact integer/rational lift through $A^{-1} y$ requires $\Omega(N \log N)$ bits of $2$-adic precision per coordinate.
-- **Matrix-vector and solver exponents all sit $\ge N^2$:** `LV` already attains $N^{2+o(1)} = n^{8+o(1)}$ bit time ($e = \widetilde{O}(N)$ steps at $N^{1+o(1)}$ per matvec). Every known general linear-system solver over $\mathbb{Z}$ or $\mathbb{Z}/L\mathbb{Z}$ lies at or above $N^2$:
-  - Dense fast matrix multiplication: $N^\omega \ge N^2$ (even with $\omega = 2$ and zero overhead),
-  - Sparse randomized Peng–Vempala (2021): $N^{2.332}$, Nie (2022): $N^{2.213}$,
-  - Wiedemann directly modulo $L$: $O(N)$ matvecs of $O(N \lambda)$ bit cost with $\lambda = \Theta(n)$ gives $N^2 \lambda = n^{9+o(1)}$,
-  - Block Krylov / Wiedemann with block size $b_0$ and Krylov length $t_0 \approx N / b_0$: still requires $b_0 t_0 N = N^2 = n^8$ bit work.
+- **Why $T \ge 8$ holds under single-step $S = 4$ streaming (general linear solvers):** `LV` advances one bit per step across $e = \widetilde{O}(N)$ steps at $N^{1+o(1)}$ bit work per matvec ($N^{2+o(1)} = n^{8+o(1)}$) using only $O(N) = n^{4+o(1)}$ working bits. General black-box linear-system solvers (dense FMM $N^\omega \ge N^2$, Peng–Vempala $N^{2.332}$, Nie $N^{2.213}$, Wiedemann mod $L$ $N^2 \lambda = n^9$, and unbatched Block Krylov $b_0 t_0 N = N^2$) all sit $\ge N^2$.
+- **How `Holindauer` bypassed Barrier 2 at $S \in [5, 6]$ (Edition 004 update):** Working inside the $O(q^2)$-dimensional **returning-operator algebra $\mathcal{S}$** (where an intermediate $J = q^m$-bit inverse $B = d^{-1} \bmod 2^J$ costs only $O(q^{2+m}) = n^{4+2m}$ bits instead of $q^{4+m}$!), short top-bit binary jumps $r_{t+1} = d \widetilde{w}_t - Q r_t$ compress $e = \widetilde{O}(q^2)$ lifting steps into $\widetilde{O}(q^{2-m})$ jumps. Paired with independent carry-table row blocks and blocked tensor powers, this breaks $T < 8$ cleanly whenever $S > 4$: `(7, 5)` (`85c319b6`), `(6.8, 5.2)` (`1f2584d6`), `(6.725, 5.275)` (`a29dd095`), and `(6.589, 6)` (`5d94c711`). Whether $T < 8$ is achievable **at $S = 4$** (without spending $q^{2+m}$ bits for $m > 0$) remains open.
 
 ### Barrier 3 — Sublinear-Space Complexity Wall ($S < 4$)
 
@@ -60,8 +60,8 @@ Only the $N = \Theta(n^4)$-dimensional linear system $A x = y$ pushes working sp
 
 On `eigenlabs/binary-field-discrete-log-las-vegas/main`, the granted premises in `rules.md` are `LV = (8, 4)`, `D = (14, 9)`, `S = (14, 4)`, `R14 = (66/5, 4)`, and `K = (9.6618, 8.486)`. Because `LV` strictly dominates (or ties on space and strictly beats on time) every other granted routine, no black-box wrapper combining granted premises can improve either exponent below `(8, 4)`.
 
-## Quantitative Consequence
+## Quantitative Consequence (Updated Edition 004)
 
-- Within Zhang's quartic circle-secant elliptic-transfer architecture ($q = \Omega(n^2)$, $N = \Theta(q^2) = \Theta(n^4)$), **`(8, 4)` is structurally tight on both axes** for worst-case prime degrees $n$.
-- Breaking $T < 8$ requires **either** a genuinely smaller linear-system dimension $N = o(n^4)$ for arbitrary prime $n$ (e.g., higher-genus/abelian-surface descent or a new degree-lowering algebraic presentation avoiding the $4\sqrt{q} > 4d$ Hasse bottleneck) **or** a sub-quadratic $o(N^2)$ bit-complexity sparse integer solver exploiting algebraic structure beyond matrix-vector black boxes.
-- Breaking $S < 4$ requires either $N = o(n^4)$ or a breakthrough $\mathrm{TISP}(\operatorname{poly}(N), N^{1-\epsilon})$ solver for structured `DET`.
+- **At $S = 4$:** `(8, 4)` remains unbroken and is still the sole lowest-space Pareto point; Barriers 1 ($q = \Omega(n^2)$), 3 ($S < 4$), and 4 (black-box dominance) hold across all live evaluated submissions, including all 8 `Holindauer` breakthroughs.
+- **At $S > 4$:** Barrier 2 does **not** hold — spending $S = 4 + 2m$ working bits in the returning-operator algebra $\mathcal{S}$ reduces runtime along $T = 8 - 2m$ down to `(6.725, 5.275)` and via blocked tensor powers down to `(6.589, 6)`.
+- **Breaking $S < 4$** still requires either $N = o(n^4)$ for arbitrary prime $n$ (escaping Barrier 1) or a breakthrough $\mathrm{TISP}(\operatorname{poly}(N), N^{1-\epsilon})$ solver for structured `DET` (escaping Barrier 3).

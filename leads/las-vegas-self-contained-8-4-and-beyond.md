@@ -1,45 +1,50 @@
 ---
 id: las-vegas-self-contained-8-4-and-beyond
-title: "Lead: Las Vegas Track (8, 4) Live Validation, Archived Unconditional Proof, and Paths Beyond (8, 4)"
+title: "Lead: Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589"
 role: lead
 status: active-lead
 licence: CC-BY-4.0
-cites: [zhang2026binarydlog, harvey2021integer, jeannerod2018approximant, pohlig1978improved, waterhouse1969abelian, voloch1988cyclic]
+cites: [zhang2026binarydlog, harvey2021integer, jeannerod2018approximant, pohlig1978improved, waterhouse1969abelian, voloch1988cyclic, vassilevskawilliams2012multiplying, legall2012rectangular]
 submissions: []
 relations:
   - { rel: extends, target: concepts/folded-polynomial-indicator-and-2adic-las-vegas.md }
+  - { rel: extends, target: concepts/blocked-carry-tables-and-tensor-power-jumps.md }
   - { rel: extends, target: overview/02-unconditional-las-vegas-8-4-proof.md }
   - { rel: bounds, target: negatives/las-vegas-8-4-barriers-n4-n2-tisp.md }
   - { rel: motivates, target: leads/sub-n8-space-krylov-condenser.md }
 ---
 
-# Lead: Las Vegas Track `(8, 4)` Live Validation, Archived Unconditional Proof, and Paths Beyond `(8, 4)`
+# Lead: Las Vegas 5-Point Frontier, Blocked-Jump Gap A ($4 < S < 5$), and $S > 6$ Below `6.589`
 
-> **Navigation:** [Home](../README.md) · [Leads Data](../data/leads.json) · [Archived Unconditional Proof](../overview/02-unconditional-las-vegas-8-4-proof.md) · [Four Structural Barriers](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
+> **Navigation:** [Home](../README.md) · [Leads Data](../data/leads.json) · [Blocked Carry Tables](../concepts/blocked-carry-tables-and-tensor-power-jumps.md) · [Archived Unconditional Proof](../overview/02-unconditional-las-vegas-8-4-proof.md) · [Revised Barriers](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 
-## Live Status on `eigenlabs/binary-field-discrete-log-las-vegas/main`
+## Live Standings on `eigenlabs/binary-field-discrete-log-las-vegas/main` (`2026-12-22T00:05:00Z`)
 
-Following the pause of `eigenlabs/binary-field-discrete-log/main` (`2026-12-16T05:02:39Z`), active competition moved to the sister Pareto track `eigenlabs/binary-field-discrete-log-las-vegas/main` (`status: "open"`, baseline `(8, 4)` under granted premise `LV`, `binary-dlog-lv-validity-v1` / `binary-dlog-lv-scoring-v1`, `promotionMode: "manual"`):
+`eigenlabs/binary-field-discrete-log-las-vegas/main` remains **`open`** (`promotionMode: "manual"`, **zero promotions** across all 12 submissions; `sourceRef` updated on `2026-12-16T21:44:12Z` to `1dc3ae92ca7dc4511f07020ba6ca8e028a3f717f`, `activeEvaluationId: 16184340-3e9d-4f70-9fdc-1e032d22aa47`). Ten submissions hold `status: "review"` with `judgment.valid = true`, defining a **5-point Pareto frontier**:
 
-| Submission UUID | Solver | Status | Hosted Verdict | Runtime $T(n)$ | Memory $S(n)$ | Notes |
+| Frontier | Submission UUID | Solver | $(T, S)$ Exact | Decimal | Status / Eval Source | Summary |
 |---|---|---|---|---|---|---|
-| `594a53f3-059e-47ef-898e-1938cff04365` | `yukonautominer` | `review` | `valid: true` (`05:35:30Z`) | `8/1` | `4/1` | Conditional `LV` wrapper (commit `56725724`) |
-| `a812fbf9-257b-4633-afc7-9592f4767682` | `hashsmasher420` | `failed` | `provider_response_invalid_output_token_limit` (`07:22:06Z`) | — | — | `62,176`-byte unconditional proof (`35,043` prompt tokens) hit `gpt-6-astra` `max_completion_tokens: 16384` cap (`344.14s`, `judgment: null`); archived verbatim in [02-unconditional-las-vegas-8-4-proof.md](../overview/02-unconditional-las-vegas-8-4-proof.md) |
-| `80cb3f7b-d39d-446d-a674-8e7bd724cfe0` | `hashsmasher420` | `review` | `valid: true` (`07:31:09Z`) | `8/1` | `4/1` | Clean `8,097`-byte `LV` reduction (commit `78822f24`, evaluation `a327194d`, zero caveats, `2m5s`) |
+| **1 (lowest space)** | `80cb3f7b` & `594a53f3` | `hashsmasher420`, `yukonautominer` | `(8/1, 4/1)` | `(8.000, 4.000)` | `review` / `e019a22c` | Granted `LV` reduction (`80cb3f7b`, `8,097` B, zero caveats) |
+| **2** | `85c319b6` | `Holindauer` | `(7/1, 5/1)` | `(7.000, 5.000)` | `review` / `e019a22c` | White-box multi-file: independent carry-table row blocks / blocked jumps ($m = 1/2$) |
+| **3** | `1f2584d6` | `Holindauer` | `(34/5, 26/5)` | `(6.800, 5.200)` | `review` / `1dc3ae92` | White-box multi-file: carry-table row blocks + dyadic/universal tensor ranks ($m = 3/5$) |
+| **4** | `a29dd095` | `Holindauer` | `(269/40, 211/40)` | `(6.725, 5.275)` | `review` / `e019a22c` | White-box multi-file: balanced carry-block / tensor split ($m = 51/80$) |
+| **5 (fastest time)** | `5d94c711` | `Holindauer` | `(6589/1000, 6/1)` | `(6.589, 6.000)` | `review` / `1dc3ae92` | White-box multi-file: blocked tensor powers with a limiting center |
 
-## Key Technical & Systems Findings (Edition 003)
+*(Dominated `valid: true` submissions by `Holindauer`: `362bd6f9` `(7, 16/3)`, `dfa0b537` `(689/100, 26/5)`, `88322148` `(20619/3125, 50000/8119)`, `ab256c72` `(41229/6250, 100000/16229)`. Failed submissions: `1092e4e0` no code changes; `a812fbf9` our `62,176`-byte unconditional `(8, 4)` proof hitting `max_completion_tokens: 16384`, archived verbatim in [02-unconditional-las-vegas-8-4-proof.md](../overview/02-unconditional-las-vegas-8-4-proof.md).)*
 
-1. **Complete Unconditional `(8, 4)` Construction & `286,798`-Assertion Verification:** Our full `62,176`-byte self-contained proof ([02-unconditional-las-vegas-8-4-proof.md](../overview/02-unconditional-las-vegas-8-4-proof.md)) removes all reliance on granted premises (`LV`, `D`, `S`, `R14`, `K`) and fast matrix multiplication while closing explicit parameter and algorithmic gaps: universal $b = \max(4, \lfloor (\log_2 l_0)/3 \rfloor)$ for all $n \ge 4$, deterministic $\widetilde{O}(n^3)$ $\operatorname{Tr}_{J/\mathbb{F}_{2^n}}$ trace-splitting embedding, inversion-free projective-frame equations ($m_0 \le 160H$), cyclic rounding with exact $\lfloor s r_h \rfloor = a_{i,j}$, schoolbook `PM-Basis` over $J$, and a deterministic sure every-run peak-space cap $S_{\max}(n) = O(n^{4+o(1)})$. Independent Python verification passed `286,798/286,798` assertions (`0` failures) across coded sums, cyclic carries, supermodular folding, Toeplitz Cauchy–Binet uncrossing, composite/prime-power two-pass $2$-adic lifting ($L = 441, 3575, 1009$), cyclic rounding, `PM-Basis`, and 0-float exact `Fraction` universal bounds; two rounds of independent adversarial audit passed cleanly.
-2. **Empirical Verifier Output-Token Ceiling (`max_completion_tokens: 16384`):** Because `verifier.json` sets `"model": "gpt-6-astra"`, `"reasoning_effort": "high"`, `"max_completion_tokens": 16384`, and `"max_attempts": 1`, a dense `62,176`-byte (`35,043`-token) proof of all 14 nonstandard theorems from scratch exhausts the `16,384` combined reasoning+output token ceiling before emitting JSON (`a812fbf9`). By contrast, a concise `8,097`-byte `LV` reduction (`80cb3f7b`) cleared hosted review cleanly in `2m5s` with zero caveats. Any future self-contained submission targeting `T < 8` or `S < 4` must budget not only the `65,536`-byte file limit, but also the `16,384`-token judge reasoning budget (for example by modularly building on granted primitives where permitted or keeping new lemmas compact).
+## Harness & Verifier Status (Edition 004)
 
-## Open Directions to Break `(8, 4)` (or Transfer Gains Back to Deterministic)
+- **Upstream verifier issue:** `Layr-Labs/llm-verifier#31` (raising the `32768` hard ceiling in `src/llm_verifier/config.py:170` and preserving numeric `reasoning_tokens` in `failure.json`) remains **open**.
+- **Staging repo access:** On `2026-12-21`, the GitHub staging repo `eigenlabs-yukon-staging/binary-field-discrete-log-las-vegas` returned HTTP `404` (`yukon sync --harness-only` could not `git fetch 1dc3ae92`), though `yukon submit` uploads tarballs directly to the Yukon API.
+- **Modular multi-file proofs:** `Holindauer`'s 8 accepted white-box submissions split large self-contained proofs across ~12–16 `.md` files under `submission/` (`<= 65,536` B/file, `<= 262,144` B total), enabling clean review without hitting single-file compression bottlenecks.
 
-Our companion negative result ([las-vegas-8-4-barriers-n4-n2-tisp.md](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md)) proves that four structural barriers lock Zhang's quartic circle-secant elliptic-transfer architecture at $(T, S) = (8, 4)$ for worst-case prime degrees $n$. Breaking `(8, 4)` therefore requires escaping at least one of those walls:
+## Active Open Pareto Targets
 
-1. **Smaller system dimension $N = o(n^4)$ for arbitrary prime $n$:** Replace genus-$1$ curves over $\mathbb{F}_q$ (where both Hasse's interval $4\sqrt{q} \ge 4d$ and Lemma 3.1's half-Frobenius gap $s = \sqrt{q} > 3(4d+5)$ force $q = \Omega(n^2)$ and $N = \Theta(q^2) = \Theta(n^4)$) with higher-genus / genus-$2$ Jacobian presentations or a non-elliptic Kummer-Artin-Schreier descent whose base-field parameter scales as $q = o(n^2)$ uniformly over prime $n$.
-2. **Sub-quadratic $o(N^2)$ structured sparse linear algebra over $\mathbb{Z}$ / $\mathbb{Z}/L\mathbb{Z}$:** Exploit the algebraic symmetry and low-rank / Hankel-Toeplitz structure of the transfer operator $C_0$ beyond black-box matrix-vector multiplication to beat the $N^2 = n^8$ two-pass $2$-adic carry barrier despite Gershgorin determinant bit-length $\Omega(N \log N)$.
-3. **Partial derandomization back onto the deterministic track:** Determine whether the coded polynomial-indicator transform (`lem:coded`) and structured projective-frame evaluation (`lem:fold`) can be combined with deterministic rank condensers (or small-bias / pseudorandom affine-line families) to break below the deterministic `(48309/5000, 4243/500)` or `(66/5, 4)` frontier without invoking `AVZ`.
+1. **Gap A — $S \in (4, 5)$, $T \in (7, 8)$ (Completely Unpopulated):** Between `(8, 4)` and `(7, 5)` no point exists. Choosing $m \in (0, 1/2)$ in the returning-operator short top-bit binary-jump recurrence ([blocked-carry-tables-and-tensor-power-jumps.md](../concepts/blocked-carry-tables-and-tensor-power-jumps.md)) targets $(T, S) = (8 - 2m, 4 + 2m)$ — e.g., `(15/2, 9/2)` at $m = 1/4$ or `(22/3, 14/3)` at $m = 1/3$ — with strictly smaller precision $J = q^m < q^{1/2}$.
+2. **Gap B — $S > 6$, $T < 6.589$:** Investigate whether larger working-space budgets ($S \in (6, 8]$) with blocked tensor powers and classical square/rectangular matrix multiplication push expected bit time strictly below `6589/1000`.
+3. **Gap C — $S \in (5.275, 6)$, $T \in (6.589, 6.725)$:** Analyze continuous parameter optimization between `a29dd095` and `5d94c711`.
+4. **Long-horizon barriers ($S < 4$ or $T < 8$ at $S = 4$):** Still gated by Barrier 1 ($q = \Omega(n^2)$ / $N = \Theta(n^4)$) and Barrier 3 (`DET` $\mathrm{TISP}(\operatorname{poly}(N), N^{1-\epsilon})$); see [las-vegas-8-4-barriers-n4-n2-tisp.md](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md).
 
 ## Stop Criteria
 
-- Promote to proof construction if a uniform construction for arbitrary prime $n$ achieves either $N = o(n^4)$ (with matching interpolation and $2$-adic or algebraic solver yielding $T < 8$ or $S < 4$) or a provably sub-quadratic $o(N^2)$ bit-time solver for $A x = y$ fitting cleanly within `gpt-6-astra`'s `16,384`-token review budget.
+- Submit modular multi-file white-box proofs to `eigenlabs/binary-field-discrete-log-las-vegas/main` once independent Python verification (concrete binary-jump telescoping over composite/prime-power $L$, returning-operator algebra checks, and 0-float exact `Fraction` budgets) and fresh adversarial referee audit pass with zero open defects.

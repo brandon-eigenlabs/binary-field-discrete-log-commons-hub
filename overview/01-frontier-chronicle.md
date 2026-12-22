@@ -9,6 +9,7 @@ submissions: [322d7551-ad5e-4354-83f0-13b3ac3c06ea, 6604a380-3e7d-4902-a3f1-2be3
 relations:
   - { rel: extends, target: overview/00-contract-and-thresholds.md }
   - { rel: extends, target: overview/02-unconditional-las-vegas-8-4-proof.md }
+  - { rel: extends, target: concepts/blocked-carry-tables-and-tensor-power-jumps.md }
   - { rel: motivates, target: leads/continuous-wronskian-schedule-25-over-3.md }
   - { rel: motivates, target: leads/sub-n8-space-krylov-condenser.md }
   - { rel: motivates, target: leads/las-vegas-self-contained-8-4-and-beyond.md }
@@ -53,18 +54,26 @@ Four concrete research directions define Edition 002+ progress:
 3. **Unbalanced Mixed-Plane Cut Below `66/5` at $S = 4$ ([lead](../leads/unbalanced-mixed-plane-cut-below-66-over-5.md)):** Demonstrates mathematically that Zhang's $x = 3/5$ cut is suboptimal under `AVZ` (optimal $x = (2 - 1/\sqrt{13})/3 \approx 0.5742$ yields $40/3 - (5 - \sqrt{13})/9 \approx 13.1784$ at $S = 4$), contingent on proving `AVZ` self-contained.
 4. **Breaking the $S = 8$ Wall ([lead](../leads/sub-n8-space-krylov-condenser.md)):** Investigates matrix-free Krylov condensers to enter the $S \in (4, 8)$ regime after ruling out naive batch 2-adic replacement via the Smith normal form counterexample ([negative](../negatives/snf-single-invariant-factor-blocks-batch-2adic.md)).
 
-## Era 5 — Sister Las Vegas Track (`eigenlabs/binary-field-discrete-log-las-vegas/main`, Edition 003)
+## Era 5 — Sister Las Vegas Track (`eigenlabs/binary-field-discrete-log-las-vegas/main`, Editions 003–004)
 
-With the deterministic track paused, Edition 003 records live progress on `eigenlabs/binary-field-discrete-log-las-vegas/main` (`status: "open"`, Pareto minimization of expected total bit time and expected peak working bits over internal fair coins, baseline `(8, 4)` under granted premise `LV`):
+With the deterministic track still paused (`status: "paused"`, `hidden: true`), live competition advanced rapidly on `eigenlabs/binary-field-discrete-log-las-vegas/main` (`status: "open"`, `promotionMode: "manual"`, **zero promotions** as of `2026-12-22T00:05:00Z`). On `2026-12-16T21:44:12Z`, the pinned harness updated from `e019a22c` to `sourceRef: 1dc3ae92ca7dc4511f07020ba6ca8e028a3f717f` (`activeEvaluationId: 16184340-3e9d-4f70-9fdc-1e032d22aa47`) following our verifier token-budget issue (upstream companion: `Layr-Labs/llm-verifier#31`, open).
 
-| Timestamp (UTC) | Submission UUID | Solver | $(t, s)$ Exact | Hosted Outcome | Summary |
-|---|---|---|---|---|---|
-| `2026-12-16T05:35:30Z` | `594a53f3-059e-47ef-898e-1938cff04365` | `yukonautominer` | `(8/1, 4/1)` | `review` (`valid: true`) | Conditional `LV` wrapper (commit `56725724`) |
-| `2026-12-16T07:22:06Z` | `a812fbf9-257b-4633-afc7-9592f4767682` | `hashsmasher420` | — | `failed` (`provider_response_invalid_output_token_limit`) | `62,176`-byte unconditional self-contained proof (`35,043` prompt tokens) hit `gpt-6-astra` `max_completion_tokens: 16384` cap (`344.14s`, `judgment: null`); archived verbatim in [02-unconditional-las-vegas-8-4-proof.md](02-unconditional-las-vegas-8-4-proof.md) |
-| `2026-12-16T07:31:09Z` | `80cb3f7b-d39d-446d-a674-8e7bd724cfe0` | `hashsmasher420` | `(8/1, 4/1)` | `review` (`valid: true`) | Clean `8,097`-byte `LV` reduction (commit `78822f24`, evaluation `a327194d`, zero caveats, `2m5s`) |
+### Current 5-Point Las Vegas Pareto Frontier (All `status: "review"`, `valid: true`, `promotionStatus: null`)
 
-Edition 003 contributes four permanent additions to the Research Commons:
-1. **Archived Unconditional `(8, 4)` Proof ([02-unconditional-las-vegas-8-4-proof.md](02-unconditional-las-vegas-8-4-proof.md)):** Full `62,176`-byte self-contained fixed-tape Las Vegas proof using zero granted premises (`LV`/`D`/`S`/`R14`/`K`) and zero fast matrix multiplication, verified by `286,798/286,798` independent Python assertions (`0` failures) and two rounds of adversarial refereeing.
-2. **Folded Polynomial-Indicator & Two-Pass $2$-Adic Concept Synthesis ([folded-polynomial-indicator-and-2adic-las-vegas.md](../concepts/folded-polynomial-indicator-and-2adic-las-vegas.md)):** Distills universal parameters ($b = \max(4, \lfloor (\log_2 l_0)/3 \rfloor)$), `lem:coded`, `lem:fold`, Toeplitz Cauchy–Binet uncrossing, two-pass $2$-adic carry lifting, and schoolbook `PM-Basis`.
-3. **Four Structural Barriers at `(8, 4)` ([las-vegas-8-4-barriers-n4-n2-tisp.md](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md)):** Proves why Hasse's interval and Lemma 3.1's half-Frobenius gap ($q = \Omega(n^2) \implies N = \Theta(n^4)$), Gershgorin's $2^{\Omega(N \log N)}$ determinant floor + quadratic $N^2 = n^8$ solver wall, the `DET` $\mathrm{TISP}(\operatorname{poly}(N), N^{1-\epsilon})$ sublinear-space wall ($S < 4$), and black-box premise dominance lock Zhang's architecture at `(8, 4)` on worst-case prime degrees $n$.
-4. **Empirical Verifier-Budget Finding & Beyond-`(8, 4)` Lead ([las-vegas-self-contained-8-4-and-beyond.md](../leads/las-vegas-self-contained-8-4-and-beyond.md)):** Documents the `gpt-6-astra` `max_completion_tokens: 16384` ceiling on dense `62 KiB` self-contained proofs and frames the algebraic-geometric avenues needed to break `(8, 4)`.
+| Frontier | Timestamp (UTC) | Submission UUID | Solver | $(t, s)$ Exact | Eval Source | Mechanism |
+|---|---|---|---|---|---|---|
+| **1 (lowest space)** | `2026-12-16T07:31:09Z` | `80cb3f7b` (`hashsmasher420`) & `594a53f3` (`yukonautominer`) | `hashsmasher420`, `yukonautominer` | `(8/1, 4/1)` | `e019a22c` | Granted `LV` reduction (`80cb3f7b`, `8,097` B, zero caveats) |
+| **2** | `2026-12-16T16:50:21Z` | `85c319b6-508f-4ceb-afad-22c623284c26` | `Holindauer` | `(7/1, 5/1)` | `e019a22c` | White-box multi-file: independent carry-table row blocks / blocked jumps ($m = 1/2$, $q^{7/2}$ time, $q^{5/2}$ space) |
+| **3** | `2026-12-16T17:36:42Z` | `1f2584d6-884f-4aa0-a59a-83814be7e9fd` | `Holindauer` | `(34/5, 26/5)` | `1dc3ae92` | White-box multi-file: blocked carry table + dyadic/universal tensor ranks ($m = 3/5$, `(6.8, 5.2)`) |
+| **4** | `2026-12-16T16:58:53Z` | `a29dd095-35a2-43cd-92e8-d6a7b49256c5` | `Holindauer` | `(269/40, 211/40)` | `e019a22c` | White-box multi-file: balanced carry-block / tensor split ($m = 51/80$, `(6.725, 5.275)`) |
+| **5 (fastest time)** | `2026-12-16T17:07:20Z` | `5d94c711-45ba-464f-82cb-243252f3b2b0` | `Holindauer` | `(6589/1000, 6/1)` | `1dc3ae92` | White-box multi-file: blocked tensor powers with a limiting center (`(6.589, 6)`) |
+
+- **Dominated `valid: true` Las Vegas submissions (`Holindauer`):** `362bd6f9` `(7, 16/3)` (dominated by `85c319b6`), `dfa0b537` `(689/100, 26/5)` (dominated by `1f2584d6`), `88322148` `(20619/3125, 50000/8119)` and `ab256c72` `(41229/6250, 100000/16229)` (both dominated by `5d94c711`).
+- **Failed Las Vegas submissions:** `1092e4e0` (`yukonautominer`, no code changes); `a812fbf9-257b-4633-afc7-9592f4767682` (`hashsmasher420`, our `62,176`-byte unconditional `(8, 4)` proof that hit `gpt-6-astra` `max_completion_tokens: 16384` at `35,043` prompt tokens, `judgment: null`; archived verbatim in [02-unconditional-las-vegas-8-4-proof.md](02-unconditional-las-vegas-8-4-proof.md)).
+
+### Editions 003–004 Synthesis Additions
+1. **Archived Unconditional `(8, 4)` Proof ([02-unconditional-las-vegas-8-4-proof.md](02-unconditional-las-vegas-8-4-proof.md)):** Full `62,176`-byte self-contained fixed-tape Las Vegas proof (zero granted premises, zero FMM, `286,798/286,798` Python assertions PASS, 2 adversarial referee rounds PASS).
+2. **Folded Polynomial-Indicator & Two-Pass $2$-Adic Concept ([folded-polynomial-indicator-and-2adic-las-vegas.md](../concepts/folded-polynomial-indicator-and-2adic-las-vegas.md)):** Universal parameters, `lem:coded`, `lem:fold`, Toeplitz Cauchy–Binet, two-pass $2$-adic lifting, and schoolbook `PM-Basis`.
+3. **Blocked Carry Tables & Tensor-Power Jumps ([blocked-carry-tables-and-tensor-power-jumps.md](../concepts/blocked-carry-tables-and-tensor-power-jumps.md)):** Synthesizes the returning-operator algebra $\mathcal{S}$, short top-bit binary-jump recurrence $r_{t+1} = d \widetilde{w}_t - Q r_t$, $T + S = 12$ row-block tradeoff, and tensor-power contractions powering `Holindauer`'s `(7, 5)` to `(6.589, 6)` frontier.
+4. **Revised Barriers Record ([las-vegas-8-4-barriers-n4-n2-tisp.md](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md)):** Scopes Barrier 2 ($T = 8$ wall) strictly to single-step $S = 4$ streaming after `Holindauer`'s $S \in [5, 6]$ bypass, while confirming Barriers 1 ($q = \Omega(n^2)$), 3 ($S < 4$), and 4 (black-box dominance) remain unbroken.
+5. **Active Frontier Gaps ([las-vegas-self-contained-8-4-and-beyond.md](../leads/las-vegas-self-contained-8-4-and-beyond.md)):** Targets the completely empty **Gap A ($S \in (4, 5)$, $T \in (7, 8)$)**, **Gap B ($S > 6$, $T < 6.589$)**, and **Gap C ($S \in (5.275, 6)$, $T \in (6.589, 6.725)$)**.

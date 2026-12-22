@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/binary-field-discrete-log/main",
-  "as_of": "2026-12-16T07:32:00Z",
+  "as_of": "2026-12-22T00:05:00Z",
   "licence": "CC0-1.0",
   "leads": [
     {
@@ -94,26 +94,33 @@
     },
     {
       "id": "las-vegas-self-contained-8-4-and-beyond",
-      "title": "Las Vegas Track (8, 4) Live Validation, Archived Unconditional Proof, and Paths Beyond (8, 4)",
+      "title": "Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
       "state": "active-lead",
-      "hypothesis": "While our live Las Vegas submission 80cb3f7b-d39d-446d-a674-8e7bd724cfe0 (valid=true, scores [8, 4], 2026-12-16T07:31:09Z) and archived 62,176-byte unconditional self-contained proof (overview/02-unconditional-las-vegas-8-4-proof.md, 286,798/286,798 Python checks PASS) fully close (8, 4) inside Zhang's elliptic-transfer architecture, breaking T < 8 or S < 4 across arbitrary prime degrees n requires either a higher-genus/abelian-surface presentation escaping the q = Omega(n^2) Hasse + half-Frobenius wall to achieve N = o(n^4), or a sub-quadratic o(N^2) structured integer linear solver overcoming the 2^Omega(N log N) Gershgorin determinant bit-length floor.",
-      "test_protocol": "Completed for (8, 4): (1) live submission 80cb3f7b-d39d-446d-a674-8e7bd724cfe0 on eigenlabs/binary-field-discrete-log-las-vegas/main passed hosted gpt-6-astra review (valid=true, scores [8, 4], commit 78822f24, evaluation a327194d, zero caveats); (2) prior 62,176-byte unconditional proof submission a812fbf9-257b-4633-afc7-9592f4767682 empirically exposed the gpt-6-astra max_completion_tokens=16384 ceiling at 35,043 prompt tokens (provider_response_invalid_output_token_limit, judgment=null) and passed 286,798/286,798 independent Python assertions + 2 adversarial audit rounds. For < (8, 4): test genus-2 Jacobian / abelian-surface Kummer presentations and structured C_0 transfer solvers on prime degrees n.",
-      "proof_or_resource_obligation": "Construct a uniform fixed-tape Las Vegas algorithm handling all n >= 1 (including prime n) with either N = o(n^4) variables (preserving interpolation and transfer exactness) or o(N^2) bit-time linear solving over Z/LZ, while keeping proof verification within llm-verifier's 65,536-byte file cap and gpt-6-astra's 16,384-token reasoning+output budget.",
-      "stop_criteria": "Promote to proof construction if a uniform prime-n construction beats T < 8 or S < 4; otherwise retain negatives/las-vegas-8-4-barriers-n4-n2-tisp.md as the quantified barrier record.",
+      "hypothesis": "Following Holindauer's 8 accepted white-box multi-file Las Vegas submissions establishing (7, 5), (34/5, 26/5), (269/40, 211/40), and (6589/1000, 6) via short top-bit binary jumps in the O(q^2)-dimensional returning-operator algebra S and blocked tensor powers (refuting Barrier 2 whenever S > 4 while leaving (8, 4) undefeated at S = 4), two major Las Vegas Pareto gaps remain wide open: Gap A in S in (4, 5), T in (7, 8) via m in (0, 1/2) row-block carry-table jumps (T = 8 - 2m, S = 4 + 2m), and Gap B in S > 6, T < 6.589 via larger space budgets with blocked tensor powers.",
+      "test_protocol": "Verify algebraically and via independent Python suites: (1) exact short top-bit binary-jump telescoping r_{t+1} = d w_t - Q r_t with zero carry blowup over composite/prime-power L; (2) returning-operator algebra closure and multiplication law on concrete small binary elliptic curves E_1(F_q); (3) AST-audited 0-float exact Fraction exponent tables proving strict Pareto non-dominance against all 5 live frontier points (8, 4), (7, 5), (34/5, 26/5), (269/40, 211/40), and (6589/1000, 6); (4) local llm-verifier check/intake/experiments and independent adversarial referee audit.",
+      "proof_or_resource_obligation": "Deliver a 100% self-contained modular multi-file proof under submission/ (<= 65,536 B/file, <= 262,144 B total, zero black-box LV/D/S/R14/K premises, zero unproved AVZ) handling arbitrary bases, n = 1, non-squarefree L, exact order on nonmembership, and joint fixed-tape expectations.",
+      "stop_criteria": "Submit live via yukon submit --wait to eigenlabs/binary-field-discrete-log-las-vegas/main as soon as Gap A or Gap B passes all Python verification suites and adversarial review; update Commons Hub after hosted verdict.",
       "cites": [
         "zhang2026binarydlog",
         "harvey2021integer",
         "jeannerod2018approximant",
         "pohlig1978improved",
         "waterhouse1969abelian",
-        "voloch1988cyclic"
+        "voloch1988cyclic",
+        "vassilevskawilliams2012multiplying",
+        "legall2012rectangular"
       ],
       "submissions": [
         "80cb3f7b-d39d-446d-a674-8e7bd724cfe0",
+        "85c319b6-508f-4ceb-afad-22c623284c26",
+        "1f2584d6-884f-4aa0-a59a-83814be7e9fd",
+        "a29dd095-35a2-43cd-92e8-d6a7b49256c5",
+        "5d94c711-45ba-464f-82cb-243252f3b2b0",
         "a812fbf9-257b-4633-afc7-9592f4767682",
         "594a53f3-059e-47ef-898e-1938cff04365"
       ],
       "concepts": [
+        "blocked-carry-tables-and-tensor-power-jumps",
         "folded-polynomial-indicator-and-2adic-las-vegas",
         "quartic-circle-secant-pairing-mod-l2",
         "odd-determinant-transfer-and-split-rule"
