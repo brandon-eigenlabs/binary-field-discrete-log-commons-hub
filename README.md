@@ -10,16 +10,17 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 
 ## Current Snapshot
 
-- **Edition tag:** [`edition-003`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/edition-003) (`73271aa1`) · **Wiki tag:** [`wiki-003`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki-003) (`bd03f40d`) · **Reader snapshot:** [`editions/003/`](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/editions/003/) ([`reader-003`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/reader-003), `16dd8c3a`) · **Captured:** `2026-12-16T07:32:00Z`
+- **Edition tag:** [`edition-004`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/edition-004) (`553db79a`) · **Wiki tag:** [`wiki-004`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki-004) (`53cbf938`) · **Reader snapshot:** [`editions/004/`](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/editions/004/) ([`reader-004`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/reader-004), `9b2a7aec`) · **Captured:** `2026-12-22T00:05:00Z`
 - **Collection resource ID:** `47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771`
-- **Current edition ID:** `3abbb84ab0fcfa45854bea1a504ffb27c7f0f6b086dafc26fe11c1820d5234f7` (approval statement `b5eaadb2b2d74f4dda0d6f93ca32ee75fc46e4ef349065a9fbdad7c3605921f6`)
-- **Signed inventory (`inventory.json`):** `sha256:7ece4e90172726082abc9cd9c501ceedcff17644e0340c5bb4bfed65920bb7b0`
+- **Current edition ID:** `d9aa45cec6a34832fb455dd0af88b656e60e05bbb5c55e36a2041f5b632bac92` (approval statement `dea913b51e0cc81fd30615d93e8152473278304b66038988e73af4312f0a9f77`)
+- **Signed inventory (`inventory.json`):** `sha256:9a7a94802a187ef3fde0bef9c407d18ef2a768129ce2e1e6e6a6951fd3f27a96`
 - **Curator authority:** `ed25519:1fdec18b9569772c2d3febe95cfe74b130fbcc22f12d1b4aa4eb52adb86970b0` (Tier 1 dedicated per-hub key) *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
 
 ## Editions
 
 | Edition | Wiki Tag | Reader Snapshot | Captured (UTC) | Members | Edition ID | Approval Statement ID |
 |---|---|---|---|---:|---|---|
+| [`edition-004`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/edition-004) | [`wiki-004`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki-004) | [`004`](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/editions/004/) ([`reader-004`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/reader-004)) | `2026-12-22T00:05:00Z` | 44 | `d9aa45cec6a34832fb455dd0af88b656e60e05bbb5c55e36a2041f5b632bac92` | `dea913b51e0cc81fd30615d93e8152473278304b66038988e73af4312f0a9f77` |
 | [`edition-003`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/edition-003) | [`wiki-003`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki-003) | [`003`](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/editions/003/) ([`reader-003`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/reader-003)) | `2026-12-16T07:32:00Z` | 43 | `3abbb84ab0fcfa45854bea1a504ffb27c7f0f6b086dafc26fe11c1820d5234f7` | `b5eaadb2b2d74f4dda0d6f93ca32ee75fc46e4ef349065a9fbdad7c3605921f6` |
 | [`edition-002`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/edition-002) | [`wiki-002`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki-002) | [`002`](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/editions/002/) ([`reader-002`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/reader-002)) | `2026-12-16T05:35:00Z` | 39 | `11866dea73b853078b2bb9ea5b4082ff315c2c0614547428c643df3051085050` | `2d548ed156b149ec8ff626b7d9fe7fae6f812142f87802b4341d3e504613e5e1` |
 | [`edition-001`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/edition-001) | [`wiki-001`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki-001) | [`001`](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/editions/001/) ([`reader-001`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/reader-001)) | `2026-12-16T04:46:07Z` | 39 | `d1007a4ef7d341a0e5c5aa7fc3f52dcd544de6cc932b335967a11d8270a5f1cb` | `3dd25904caf7e1dc128b15a393aa0175d81873535314bdad1a8a4047298f17e7` |
@@ -29,26 +30,26 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
 
 ```sh
-git clone --branch edition-003 https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub.git
+git clone --branch edition-004 https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub.git
 cd binary-field-discrete-log-commons-hub
 commons fsck
 commons hub check
 commons show 47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771
-commons verify b5eaadb2b2d74f4dda0d6f93ca32ee75fc46e4ef349065a9fbdad7c3605921f6
-commons verify sha256:7ece4e90172726082abc9cd9c501ceedcff17644e0340c5bb4bfed65920bb7b0
+commons verify dea913b51e0cc81fd30615d93e8152473278304b66038988e73af4312f0a9f77
+commons verify sha256:9a7a94802a187ef3fde0bef9c407d18ef2a768129ce2e1e6e6a6951fd3f27a96
 ```
 
-Verify that every file in `wiki-003` matches its signed digest in `blobs/sha256/` (zero code execution):
+Verify that every file in `wiki-004` matches its signed digest in `blobs/sha256/` (zero code execution):
 
 ```sh
-git fetch origin refs/tags/wiki-003:refs/tags/wiki-003
+git fetch origin refs/tags/wiki-004:refs/tags/wiki-004
 python3 - <<'PY'
 import hashlib, json, pathlib, subprocess
 
-inv_hex = "7ece4e90172726082abc9cd9c501ceedcff17644e0340c5bb4bfed65920bb7b0"
+inv_hex = "9a7a94802a187ef3fde0bef9c407d18ef2a768129ce2e1e6e6a6951fd3f27a96"
 inv_bytes = pathlib.Path(f"blobs/sha256/{inv_hex}").read_bytes()
 def git_blob(path):
-    return subprocess.check_output(["git", "show", f"wiki-003:{path}"])
+    return subprocess.check_output(["git", "show", f"wiki-004:{path}"])
 
 assert git_blob("inventory.json") == inv_bytes, "inventory.json mismatch"
 inv = json.loads(inv_bytes)
