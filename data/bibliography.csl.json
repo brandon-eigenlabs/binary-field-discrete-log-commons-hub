@@ -274,5 +274,543 @@
       ]
     },
     "DOI": "10.4007/annals.2021.193.2.4"
+  },
+  {
+    "id": "couveignes2009elliptic",
+    "type": "article-journal",
+    "title": "Elliptic periods for finite fields",
+    "author": [
+      {
+        "family": "Couveignes",
+        "given": "Jean-Marc"
+      },
+      {
+        "family": "Lercier",
+        "given": "Reynald"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Finite Fields and Their Applications",
+    "volume": "15",
+    "issue": "1",
+    "page": "1-22",
+    "DOI": "10.1016/j.ffa.2008.07.004"
+  },
+  {
+    "id": "joux2014index",
+    "type": "paper-conference",
+    "title": "A new index calculus algorithm with complexity L(1/4+o(1)) in small characteristic",
+    "author": [
+      {
+        "family": "Joux",
+        "given": "Antoine"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Selected Areas in Cryptography -- SAC 2013",
+    "volume": "8282",
+    "page": "355-379",
+    "DOI": "10.1007/978-3-642-54116-2_21"
+  },
+  {
+    "id": "barbulescu2014heuristic",
+    "type": "paper-conference",
+    "title": "A heuristic quasi-polynomial algorithm for discrete logarithm in finite fields of small characteristic",
+    "author": [
+      {
+        "family": "Barbulescu",
+        "given": "Razvan"
+      },
+      {
+        "family": "Gaudry",
+        "given": "Pierrick"
+      },
+      {
+        "family": "Joux",
+        "given": "Antoine"
+      },
+      {
+        "family": "Thome",
+        "given": "Emmanuel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology -- EUROCRYPT 2014",
+    "volume": "8441",
+    "page": "1-16",
+    "DOI": "10.1007/978-3-642-55220-5_1"
+  },
+  {
+    "id": "granger2018discrete",
+    "type": "article-journal",
+    "title": "On the discrete logarithm problem in finite fields of fixed characteristic",
+    "author": [
+      {
+        "family": "Granger",
+        "given": "Robert"
+      },
+      {
+        "family": "Kleinjung",
+        "given": "Thorsten"
+      },
+      {
+        "family": "Zumbragel",
+        "given": "Jens"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Transactions of the American Mathematical Society",
+    "volume": "370",
+    "issue": "5",
+    "page": "3129-3145",
+    "DOI": "10.1090/tran/7027"
+  },
+  {
+    "id": "dixon1982exact",
+    "type": "article-journal",
+    "title": "Exact solution of linear equations using p-adic expansions",
+    "author": [
+      {
+        "family": "Dixon",
+        "given": "John D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "container-title": "Numerische Mathematik",
+    "volume": "40",
+    "issue": "1",
+    "page": "137-141",
+    "DOI": "10.1007/BF01459082"
+  },
+  {
+    "id": "wiedemann1986solving",
+    "type": "article-journal",
+    "title": "Solving sparse linear equations over finite fields",
+    "author": [
+      {
+        "family": "Wiedemann",
+        "given": "Douglas H."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory",
+    "volume": "32",
+    "issue": "1",
+    "page": "54-62",
+    "DOI": "10.1109/TIT.1986.1057137"
+  },
+  {
+    "id": "coppersmith1994solving",
+    "type": "article-journal",
+    "title": "Solving homogeneous linear equations over GF(2) via block Wiedemann algorithm",
+    "author": [
+      {
+        "family": "Coppersmith",
+        "given": "Don"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "container-title": "Mathematics of Computation",
+    "volume": "62",
+    "issue": "205",
+    "page": "333-350",
+    "DOI": "10.2307/2153413"
+  },
+  {
+    "id": "kaltofen1995analysis",
+    "type": "article-journal",
+    "title": "Analysis of Coppersmith's block Wiedemann algorithm for the parallel solution of sparse linear systems",
+    "author": [
+      {
+        "family": "Kaltofen",
+        "given": "Erich"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "container-title": "Mathematics of Computation",
+    "volume": "64",
+    "issue": "210",
+    "page": "777-806",
+    "DOI": "10.1090/S0025-5718-1995-1287668-3"
+  },
+  {
+    "id": "villard1997further",
+    "type": "paper-conference",
+    "title": "Further analysis of Coppersmith's block Wiedemann algorithm for the solution of sparse linear systems",
+    "author": [
+      {
+        "family": "Villard",
+        "given": "Gilles"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 1997 International Symposium on Symbolic and Algebraic Computation (ISSAC '97)",
+    "page": "32-39",
+    "DOI": "10.1145/258726.258741"
+  },
+  {
+    "id": "storjohann2005shifted",
+    "type": "article-journal",
+    "title": "The shifted number system for fast linear algebra on integer matrices",
+    "author": [
+      {
+        "family": "Storjohann",
+        "given": "Arne"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "Journal of Complexity",
+    "volume": "21",
+    "issue": "4",
+    "page": "609-650",
+    "DOI": "10.1016/j.jco.2005.04.002"
+  },
+  {
+    "id": "eberly2006sparse",
+    "type": "paper-conference",
+    "title": "Solving sparse rational linear systems",
+    "author": [
+      {
+        "family": "Eberly",
+        "given": "Wayne"
+      },
+      {
+        "family": "Giesbrecht",
+        "given": "Mark"
+      },
+      {
+        "family": "Giorgi",
+        "given": "Pascal"
+      },
+      {
+        "family": "Storjohann",
+        "given": "Arne"
+      },
+      {
+        "family": "Villard",
+        "given": "Gilles"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2006 International Symposium on Symbolic and Algebraic Computation (ISSAC 2006)",
+    "page": "63-70",
+    "DOI": "10.1145/1145768.1145785"
+  },
+  {
+    "id": "eberly2007faster",
+    "type": "paper-conference",
+    "title": "Faster inversion and other black box matrix computations using efficient block projections",
+    "author": [
+      {
+        "family": "Eberly",
+        "given": "Wayne"
+      },
+      {
+        "family": "Giesbrecht",
+        "given": "Mark"
+      },
+      {
+        "family": "Giorgi",
+        "given": "Pascal"
+      },
+      {
+        "family": "Storjohann",
+        "given": "Arne"
+      },
+      {
+        "family": "Villard",
+        "given": "Gilles"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2007 International Symposium on Symbolic and Algebraic Computation (ISSAC '07)",
+    "page": "143-150",
+    "DOI": "10.1145/1277548.1277569"
+  },
+  {
+    "id": "peng2021solving",
+    "type": "paper-conference",
+    "title": "Solving sparse linear systems faster than matrix multiplication",
+    "author": [
+      {
+        "family": "Peng",
+        "given": "Richard"
+      },
+      {
+        "family": "Vempala",
+        "given": "Santosh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2021 ACM-SIAM Symposium on Discrete Algorithms (SODA 2021)",
+    "page": "504-521",
+    "DOI": "10.1137/1.9781611976465.31"
+  },
+  {
+    "id": "casacuberta2022faster",
+    "type": "paper-conference",
+    "title": "Faster sparse matrix inversion and rank computation in finite fields",
+    "author": [
+      {
+        "family": "Casacuberta",
+        "given": "Silvia"
+      },
+      {
+        "family": "Kyng",
+        "given": "Rasmus"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "13th Innovations in Theoretical Computer Science Conference (ITCS 2022)",
+    "URL": "https://arxiv.org/abs/2106.09830"
+  },
+  {
+    "id": "bini1980relations",
+    "type": "article-journal",
+    "title": "Relations between exact and approximate bilinear algorithms. Applications",
+    "author": [
+      {
+        "family": "Bini",
+        "given": "Dario"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "container-title": "Calcolo",
+    "volume": "17",
+    "issue": "1",
+    "page": "87-97",
+    "DOI": "10.1007/BF02575865"
+  },
+  {
+    "id": "alder1981algorithmic",
+    "type": "article-journal",
+    "title": "On the algorithmic complexity of associative algebras",
+    "author": [
+      {
+        "family": "Alder",
+        "given": "Antonio"
+      },
+      {
+        "family": "Strassen",
+        "given": "Volker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "container-title": "Theoretical Computer Science",
+    "volume": "15",
+    "issue": "2",
+    "page": "201-211",
+    "DOI": "10.1016/0304-3975(81)90117-7"
+  },
+  {
+    "id": "strassen1988asymptotic",
+    "type": "article-journal",
+    "title": "The asymptotic spectrum of tensors",
+    "author": [
+      {
+        "family": "Strassen",
+        "given": "Volker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "container-title": "Journal f{\\\"u}r die reine und angewandte Mathematik",
+    "volume": "384",
+    "page": "102-152",
+    "DOI": "10.1515/crll.1988.384.102"
+  },
+  {
+    "id": "legall2018improved",
+    "type": "paper-conference",
+    "title": "Improved rectangular matrix multiplication using powers of the Coppersmith-Winograd tensor",
+    "author": [
+      {
+        "family": "Le Gall",
+        "given": "Francois"
+      },
+      {
+        "family": "Urrutia",
+        "given": "Florent"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the Twenty-Ninth Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2018)",
+    "page": "1029-1046",
+    "DOI": "10.1137/1.9781611975031.67"
+  },
+  {
+    "id": "alman2025asymmetry",
+    "type": "paper-conference",
+    "title": "More asymmetry yields faster matrix multiplication",
+    "author": [
+      {
+        "family": "Alman",
+        "given": "Josh"
+      },
+      {
+        "family": "Duan",
+        "given": "Ran"
+      },
+      {
+        "family": "Vassilevska Williams",
+        "given": "Virginia"
+      },
+      {
+        "family": "Xu",
+        "given": "Yinzhan"
+      },
+      {
+        "family": "Xu",
+        "given": "Zixuan"
+      },
+      {
+        "family": "Zhou",
+        "given": "Renfei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2025 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2025)",
+    "page": "2005-2039",
+    "DOI": "10.1137/1.9781611978322.63"
+  },
+  {
+    "id": "kedlaya2011fast",
+    "type": "article-journal",
+    "title": "Fast polynomial factorization and modular composition",
+    "author": [
+      {
+        "family": "Kedlaya",
+        "given": "Kiran S."
+      },
+      {
+        "family": "Umans",
+        "given": "Christopher"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "SIAM Journal on Computing",
+    "volume": "40",
+    "issue": "6",
+    "page": "1767-1802",
+    "DOI": "10.1137/08073408X"
   }
 ]

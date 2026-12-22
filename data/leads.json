@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/binary-field-discrete-log/main",
-  "as_of": "2026-12-22T03:25:00Z",
+  "as_of": "2026-12-22T08:15:00Z",
   "licence": "CC0-1.0",
   "leads": [
     {
@@ -33,7 +33,7 @@
       "id": "rectangular-convexity-1445-over-138",
       "title": "Classical Rectangular FMM Upgrade Achieving (31/3, 25/3) and Bonus (2561/250, 42/5)",
       "state": "benchmark-ready",
-      "hypothesis": "Unifying Regime 1 around direct-mod-D0 Lemma 7.3 (dropping Regime-1 max time from 21/2 to 61/6) and replacing square-blocked displacement expansion in Regime 2 with stacked rectangular displacement sliced into S_sl = O(c^(1/6)/t0) strips via one fixed uniform rational formula <v^6, v^5, v^6> (r^2 <= v^27, eta_0 <= 9/4 from Le Gall FOCS 2012 Table 1 k in {4/5, 17/20} + Bini 1980 + VW12, zero AVZ) cancels t0 identically in G_* * S_sl = Theta(n^(1/3)) and establishes the self-contained deterministic Pareto point (31/3, 25/3) = (10.3333..., 8.3333...) — strictly beating (127/12, 25/3) by 0.25 in runtime at unchanged sharp space 25/3 — plus a bonus second classical point (2561/250, 42/5) at sigma = 2/5.",
+      "hypothesis": "Unifying Regime 1 around direct-mod-D0 Lemma 7.3 (dropping Regime-1 max time from 21/2 to 61/6) and replacing square-blocked displacement expansion in Regime 2 with stacked rectangular displacement sliced into S_sl = O(c^(1/6)/t0) strips via one fixed uniform rational formula <v^6, v^5, v^6> (r^2 <= v^27, eta_0 <= 9/4 from Le Gall FOCS 2012 Table 1 k in {4/5, 17/20} + Bini 1980 + VW12, zero AVZ) cancels t0 identically in G_* * S_sl = Theta(n^(1/3)) and establishes the self-contained deterministic Pareto point (31/3, 25/3) = (10.3333..., 8.3333...) \u2014 strictly beating (127/12, 25/3) by 0.25 in runtime at unchanged sharp space 25/3 \u2014 plus a bonus second classical point (2561/250, 42/5) at sigma = 2/5.",
       "test_protocol": "Completed Edition-005 local verification: (1) 65,421-byte single-file self-contained submission/proof.md and 2-claim submission.json (31/3, 25/3) passed pinned llm-verifier@d36b758e87801cb8c8c014d03f8564e29db702af check/intake/experiments; (2) AST 0-float exact Fraction suite passed 17,812/17,812 assertions across Farey-24 grid, all finite n in [4, 200] coprimality/prime bounds, and all 5 rectangular configs; (3) independent adversarial referee audit caught and closed one zero-block column alignment bug in V plus two clarity nits, confirming clean PASS. Live submission awaits server unpause.",
       "proof_or_resource_obligation": "Maintain single-file submission/proof.md <= 65,536 bytes with zero black-box premises (D, S, R14, K) and zero AVZ dependence; optionally stage (2561/250, 42/5) as a second submission once (31/3, 25/3) lands.",
       "stop_criteria": "Submit (31/3, 25/3) via yukon submit --track main --no-dependencies immediately upon unpause of eigenlabs/binary-field-discrete-log/main.",
@@ -97,7 +97,7 @@
       "title": "Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
       "state": "active-lead",
       "hypothesis": "Following Holindauer's 8 accepted white-box multi-file Las Vegas submissions establishing (7, 5), (34/5, 26/5), (269/40, 211/40), and (6589/1000, 6) via short top-bit binary jumps in the O(q^2)-dimensional returning-operator algebra S and blocked tensor powers (refuting Barrier 2 whenever S > 4 while leaving (8, 4) undefeated at S = 4), two major Las Vegas Pareto gaps remain wide open: Gap A in S in (4, 5), T in (7, 8) via m in (0, 1/2) row-block carry-table jumps (T = 8 - 2m, S = 4 + 2m), and Gap B in S > 6, T < 6.589 via larger space budgets with blocked tensor powers.",
-      "test_protocol": "Completed 41,119/41,119 verified exact Python & AST 0-float Fraction checks across 13 scripts: (1) CRACKED Obstruction 2 for Gap A via Streamed-B / Stored-R ((J,K)=(q^{2-m},q^m), M=1), hitting strictly non-dominated (31/4, 62/13), (31/4, 24/5), and (249/32, 19/4) using ONLY VW12 (tau=27/8, zero tensor powers, zero LG12), fully audited bit-for-bit (20,795/20,795 PASS in 0.262s) over genuine Fermat ring M_0=2^64+1 with 6-prime CRT and composite non-squarefree L in {441, 3575}; (2) proved Obstruction 1 Exhaustive Pencil-of-Quadrics Theorem (20,324/20,324 PASS): S ~= Q x K_72 single irreducible degree-72 number field on E_1/F_16 (|G|=12, 20), 0/365 smooth rows across all 5 non-split quadrics, 0/81 on Y_++, 0/72 on Y_+-, 0 on both cones, 0 on N_coset Chart 01, 0 on 114 geometric + 18 non-single-row functionals, c_Z=Q_4, shifted D_4 (bb=4), 2-isogeny, twist swap, and raw U_00 78-88% full-rank density. Live Gap A submission awaits a non-pencil cleared 2-input lem:coded multiplication tensor for S.",
+      "test_protocol": "Completed 41291/41291 verified exact Python & AST 0-float Fraction checks across 14 scripts (test1..test9 + Obstruction 2 test1..test5): (1) CRACKED Obstruction 2 for Gap A via Streamed-B / Stored-R ((J,K)=(q^{2-m},q^m), M=1), hitting strictly non-dominated (31/4, 62/13), (31/4, 24/5), and (249/32, 19/4) using ONLY VW12 (tau=27/8, zero tensor powers, zero LG12), fully audited bit-for-bit (20,795/20,795 PASS); (2) UNCONDITIONALLY REFUTED every single-row coordinate realization of Obstruction 1 via the Order-Independent Maximal-Order Trace Theorem (0/257 across all 4 V_2-eigenspaces of U, 0/365 across all 5 non-split pencil quadrics, 0/81 on direct Y_++ including true cov1 branch orbits (b+,b+) and (b+,b-)) and quantified the Omega(N^2) Black-Box Sparse Quadratic Wall; (3) PIVOTED to 3 new literature-anchored leads (multi-row coprime-ideal embeddings \u2014 where test9 verified [L_{x_*} | L_1] kills 655273, 2939, 184409 and 3-row [L_{x_*} | L_{0,inf} | L_1] matches ALL_73_rows across all 10 tested primes \u2014 transitive association-scheme incidences, and genus-2 Kummer presentations below q = n^2).",
       "proof_or_resource_obligation": "Deliver a 100% self-contained modular multi-file proof under submission/ (<= 65,536 B/file, <= 262,144 B total, zero black-box LV/D/S/R14/K premises, zero unproved AVZ) handling arbitrary bases, n = 1, non-squarefree L, exact order on nonmembership, and joint fixed-tape expectations.",
       "stop_criteria": "Submit live via yukon submit --wait to eigenlabs/binary-field-discrete-log-las-vegas/main as soon as Gap A or Gap B passes all Python verification suites and adversarial review; update Commons Hub after hosted verdict.",
       "cites": [
@@ -125,6 +125,75 @@
         "folded-polynomial-indicator-and-2adic-las-vegas",
         "quartic-circle-secant-pairing-mod-l2",
         "odd-determinant-transfer-and-split-rule"
+      ]
+    },
+    {
+      "id": "multi-row-coprime-ideal-and-non-coordinate-algebra",
+      "title": "Multi-Row Coprime-Ideal Embeddings & Non-Coordinate Multiplication for Streamed-B Gap A (31/4, 62/13)",
+      "state": "active-lead",
+      "hypothesis": "Stacking k = O(1) independent rows Phi_{l_1,...,l_k} : O -> (Z^d)^k replaces the single-row principal ideal norm with gcd(Norm(alpha_1),...,Norm(alpha_k)), eliminating all single-row uncontrollable prime obstructions while keeping O(q^2) working space and plugging directly into our audited VW12-only Streamed-B/Stored-R Gap A engine at (31/4, 62/13).",
+      "test_protocol": "Verified in test9_maximal_order_and_2row_snf.py (172/172 AST 0-float PASS): on E_1/F_16 (|G|=12), all drop rows of 655273, 2939, 184409 lie in special size<=2 orbits; pairing x_* with ONE generic size-4 row r1=1 ([L_{x_*} | L_1]) immediately restores full rank 73/73 mod 655273, 2939, 184409, and 3 rows [L_{x_*} | L_{0,inf} | L_1] match rank(ALL_73_rows) identically across all 10 tested primes {2,3,5,7,11,13,17,2939,184409,655273} (leaving only p=2|q and p=17=rho). Next: compute exact 3-row SNF and search for a k=O(1)-row cleared 2-input lem:coded multiplication formula.",
+      "proof_or_resource_obligation": "Construct an explicit k=O(1)-row cleared bilinear evaluation formula in <= q^(27/8) time with poly(q) clearing factor c_B over Z, then pair with Streamed-B/Stored-R inside a modular multi-file proof.",
+      "stop_criteria": "Submit (31/4, 62/13) live to eigenlabs/binary-field-discrete-log-las-vegas/main if a k-row cleared formula passes GF(16)/GF(32) verification and referee audit; otherwise record as negative and focus on association schemes & genus-2 Kummer.",
+      "cites": [
+        "zhang2026binarydlog",
+        "alder1981algorithmic",
+        "bini1980relations",
+        "vassilevskawilliams2012multiplying",
+        "alman2025asymmetry",
+        "villard1997further",
+        "kedlaya2011fast"
+      ],
+      "submissions": [],
+      "concepts": [
+        "streamed-b-stored-r-gap-a-binary-jumps",
+        "blocked-carry-tables-and-tensor-power-jumps"
+      ]
+    },
+    {
+      "id": "transitive-association-scheme-and-equivariant-incidences",
+      "title": "Transitive Association-Scheme & Equivariant Incidence Algebras (c_B = 1 by Construction)",
+      "state": "active-lead",
+      "hypothesis": "Replacing Zhang's |Aut|=4 quartic pencil with a transitive-automorphism incidence system (PGL_2(F_q)-equivariant relations on P^1(F_{q^2}), E_1(F_{q^2})-translation group-algebra relations with tau=2 via 2D Bluestein FFT, or PGU_3(F_q) Hermitian unital designs) yields a Bose-Mesner / Schur-ring operator algebra with exact clearing factor c_B = 1 by construction, unlocking (22/3, 14/3) in Gap A and (6, 6) in Gap B (beating 5d94c711 by 589/1000).",
+      "test_protocol": "Exact Fraction thresholds verified in test9 (tau=2, c_B=1 -> (22/3, 14/3) at m=1/3, (15/2, 9/2) at m=1/4, and (6, 6) at m=1). Next: prototype PGL_2(F_q)- and E_1(k_2)-equivariant relation systems on F_8 and F_16 and test whether a mod-L^2 pairing certifies rank-1 discrete-log recovery unconditionally.",
+      "proof_or_resource_obligation": "Prove unconditional rank-1 isolation modulo arbitrary unfactored cofactor L (eliminating heuristic rank assumptions of Joux 2014 / BGJT 2014) together with an O~(q^2)-space c_B=1 multiplication algorithm.",
+      "stop_criteria": "Promote to full Las Vegas proof construction if an equivariant c_B=1 system passes certified rank-1 isolation on F_8 and F_16; otherwise archive the exact pairing obstruction as a negative result.",
+      "cites": [
+        "joux2014index",
+        "barbulescu2014heuristic",
+        "granger2018discrete",
+        "zhang2026binarydlog",
+        "alder1981algorithmic",
+        "strassen1988asymptotic"
+      ],
+      "submissions": [],
+      "concepts": [
+        "streamed-b-stored-r-gap-a-binary-jumps",
+        "quartic-circle-secant-pairing-mod-l2"
+      ]
+    },
+    {
+      "id": "genus-two-kummer-presentations-below-n2-base",
+      "title": "Breaking Barrier 1 (q = Omega(n^2)) via Genus-2 Hyperelliptic Jacobians and Kummer Surfaces",
+      "state": "active-lead",
+      "hypothesis": "Replacing genus-1 E_1(F_q) (where Waterhouse's Hasse interval 4 sqrt(q) > 4d forces q = Omega(n^2)) with a genus-2 hyperelliptic Jacobian J_C(F_q) (order ~ q^2, Weil interval width Theta(q^(3/2))) admits cyclic d=2n torsion already at q = n^(1+o(1)) (or q = n^(2/3+o(1))). Any certified N = Theta(q^2) linear system on the quartic Kummer surface K_C in P^3(F_q) immediately breaks BOTH S < 4 and T < 6.589 using plain Dixon 2-adic lifting ((4, 2) at q=n; (6, 3) at q=n^(3/2)) without needing Obstruction 1 at all.",
+      "test_protocol": "Exact Fraction payoffs verified in test9 (q=n -> Dixon (4, 2); q=n^(3/2) -> Dixon (6, 3), dominating all 5 live frontier points). Next: construct small binary genus-2 curves over F_8 and F_16, test Couveignes-Lercier-style abelian period trace interpolation, and test Kummer quartic / Richelot (2,2)-isogeny hyperplane relations for a mod-L^2 secant pairing.",
+      "proof_or_resource_obligation": "Prove deterministic/Las-Vegas existence of a binary genus-2 curve with cyclic d-torsion at q = o(n^2), rigorous trace interpolation, and a certified N = O(q^2) linear system isolating common-unit scaled logarithms modulo L.",
+      "stop_criteria": "Promote to full proof construction if a genus-2 Kummer / abelian relation system certifies rank-1 recovery at q = n^(3/2) or smaller; otherwise document the exact higher-genus pairing obstruction.",
+      "cites": [
+        "couveignes2009elliptic",
+        "kleinjung2021quasipoly",
+        "waterhouse1969abelian",
+        "voloch1988cyclic",
+        "zhang2026binarydlog",
+        "dixon1982exact",
+        "storjohann2005shifted",
+        "casacuberta2022faster"
+      ],
+      "submissions": [],
+      "concepts": [
+        "elliptic-presentation-and-cm-existence",
+        "two-round-trace-interpolation"
       ]
     }
   ]

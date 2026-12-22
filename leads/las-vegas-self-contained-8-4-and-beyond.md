@@ -13,6 +13,10 @@ relations:
   - { rel: extends, target: overview/02-unconditional-las-vegas-8-4-proof.md }
   - { rel: bounds, target: negatives/las-vegas-8-4-barriers-n4-n2-tisp.md }
   - { rel: refutes, target: negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md }
+  - { rel: refutes, target: negatives/maximal-order-trace-and-blackbox-sparse-barriers.md }
+  - { rel: motivates, target: leads/multi-row-coprime-ideal-and-non-coordinate-algebra.md }
+  - { rel: motivates, target: leads/transitive-association-scheme-and-equivariant-incidences.md }
+  - { rel: motivates, target: leads/genus-two-kummer-presentations-below-n2-base.md }
   - { rel: motivates, target: leads/sub-n8-space-krylov-condenser.md }
 ---
 
@@ -20,7 +24,7 @@ relations:
 
 > **Navigation:** [Home](../README.md) · [Leads Data](../data/leads.json) · [Streamed-B Gap A](../concepts/streamed-b-stored-r-gap-a-binary-jumps.md) · [Blocked Carry Tables](../concepts/blocked-carry-tables-and-tensor-power-jumps.md) · [Archived Unconditional Proof](../overview/02-unconditional-las-vegas-8-4-proof.md) · [Revised Barriers](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md) · [Returning-Algebra & Pencil Barriers](../negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 
-## Live Standings on `eigenlabs/binary-field-discrete-log-las-vegas/main` (`2026-12-22T03:25:00Z`)
+## Live Standings on `eigenlabs/binary-field-discrete-log-las-vegas/main` (`2026-12-22T08:15:00Z`)
 
 `eigenlabs/binary-field-discrete-log-las-vegas/main` remains **`open`** (`promotionMode: "manual"`, **zero promotions** across all 12 submissions; `sourceRef` updated on `2026-12-16T21:44:12Z` to `1dc3ae92ca7dc4511f07020ba6ca8e028a3f717f`, `activeEvaluationId: 16184340-3e9d-4f70-9fdc-1e032d22aa47`). Ten submissions hold `status: "review"` with `judgment.valid = true`, defining a **5-point Pareto frontier**:
 
@@ -50,6 +54,14 @@ relations:
    - **Exhausted pencil & variants (`0` smooth rows):** All `17` quadrics in the pencil of $\jmath(X) \subset \mathbb{P}^3(\mathbb{F}_{16})$ (`0/365` across all 5 non-split quadrics, `0/81` on `Y_{++}`, `0/72` on `Y_{+-}`, `0` on both cones), `0/73` on `tan10`-matched `N_coset` Chart `01`, `0/114` named/cell geometric + `0/18` non-single-row functionals, `c_Z = Q_4`, shifted $D_4 = 3[O]+[Z]$ (`bb = 4`), 2-isogeny $E_2 \cong E_1^{(2)}$, quadratic twist swap, and raw `U_{00}` 78–88% full-rank density.
    - **What unlocks a live Gap A submission immediately:** Discovering ANY non-pencil / non-single-row cleared 2-input `lem:coded` multiplication tensor for $\mathcal{S}$ (which plugs straight into our already-audited VW12-only Streamed-$B$ / Stored-$R$ engine for `(31/4, 62/13)`).
 5. **Long-horizon barriers ($S < 4$ or $T < 8$ at $S = 4$):** Still gated by Barrier 1 ($q = \Omega(n^2)$ / $N = \Theta(n^4)$) and Barrier 3 (`DET` $\mathrm{TISP}(\operatorname{poly}(N), N^{1-\epsilon})$); see [las-vegas-8-4-barriers-n4-n2-tisp.md](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md).
+
+## Edition 008 Pivot — Three New Post-Pencil Las Vegas Research Directions
+
+With [maximal-order-trace-and-blackbox-sparse-barriers.md](../negatives/maximal-order-trace-and-blackbox-sparse-barriers.md) (`172/172` new AST 0-float assertions PASS; `41291` cumulative) unconditionally closing **every** single-row coordinate realization on $U$ (`0/257` across all 4 $V_2$-eigenspaces), direct $Y_{++}$ (`0/81`), and all 17 pencil quadrics (`0/365`) as well as all $\Omega(N^2)$ black-box sparse solvers, active Las Vegas research pivots cleanly to three literature-anchored directions:
+
+1. **[Multi-Row Coprime-Ideal Embeddings & Non-Coordinate Multiplication](multi-row-coprime-ideal-and-non-coordinate-algebra.md):** Already verified in `test9` that stacking just 2 generic rows `[L_{x_*} | L_1]` kills `655273, 2939, 184409` (`73/73` full rank) and 3 rows `[L_{x_*} | L_{0,\infty} | L_1]` matches `ALL_73_rows` identically across all 10 tested primes — unlocking our audited VW12-only Streamed-$B$/Stored-$R$ Gap A engine at **`(31/4, 62/13)`**.
+2. **[Transitive Association-Scheme & Equivariant Incidences](transitive-association-scheme-and-equivariant-incidences.md):** Replacing Zhang's $|\operatorname{Aut}| = 4$ quartic pencil with $\mathrm{PGL}_2(\mathbb{F}_q)$, $E_1(k_2)$-translation ($\tau = 2 \implies (22/3, 14/3)$ and `(6, 6)`), or $\mathrm{PGU}_3(\mathbb{F}_q)$ Hermitian designs where $c_B = 1$ by construction.
+3. **[Genus-2 Hyperelliptic Jacobians & Kummer Surfaces Below $q = n^2$](genus-two-kummer-presentations-below-n2-base.md):** Breaking Barrier 1 ($q = \Omega(n^2)$) via $d \mid |J_C(\mathbb{F}_q)| \approx q^2$ at $q = n^{1+o(1)}$, enabling plain Dixon (`(4, 2)`–`(6, 3)`) to dominate the entire live frontier simultaneously.
 
 ## Stop Criteria
 

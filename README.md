@@ -2,7 +2,7 @@
 
 [**Search the library**](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/) · [Interactive Explorer (`#lab`)](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/#lab) · [Contract & Thresholds](overview/00-contract-and-thresholds.md) · [Frontier Chronicle](overview/01-frontier-chronicle.md) · [Evidence (`COMMONS.md`)](COMMONS.md)
 
-> **Snapshot:** Edition 007 (`2026-12-22T03:25:00Z`) · **Deterministic Track:** `eigenlabs/binary-field-discrete-log/main` *(paused `2026-12-16T05:02:39Z`; staged `(31/3, 25/3)` audited PASS)* · **Las Vegas Track:** `eigenlabs/binary-field-discrete-log-las-vegas/main` *(open, 5-point frontier `(8, 4)` to `(6.589, 6)`, zero promotions; Streamed-$B$/Stored-$R$ Gap A `(31/4, 62/13)` audited PASS + `41,119` exact assertions)* · **Standalone Reader:** [GitHub Pages Library](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/)
+> **Snapshot:** Edition 008 (`2026-12-22T08:15:00Z`) · **Deterministic Track:** `eigenlabs/binary-field-discrete-log/main` *(paused `2026-12-16T05:02:39Z`; staged `(31/3, 25/3)` audited PASS)* · **Las Vegas Track:** `eigenlabs/binary-field-discrete-log-las-vegas/main` *(open, 5-point frontier `(8, 4)` to `(6.589, 6)`, zero promotions; `31` verified primary papers, Maximal-Order Trace & Black-Box Sparse Barriers proved across `41291` exact assertions, 3 new post-pencil research leads)* · **Standalone Reader:** [GitHub Pages Library](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/)
 
 A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pareto benchmark on **deterministic classical polynomial-time discrete logarithms in arbitrary binary fields $\mathbb{F}_{2^n}$** — minimizing worst-case bit-time exponent $t$ and peak working-space exponent $s$ simultaneously on a fixed-tape Turing machine. Browse the offline standalone HTML reader and interactive exponent explorer (`#lab`) on [GitHub Pages](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/), or inspect every byte-identical Markdown page directly here on `wiki`.
 
@@ -49,18 +49,12 @@ A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pa
 10. [Blocked Carry Tables, Short Top-Bit Binary Jumps, and Tensor-Power Contractions](concepts/blocked-carry-tables-and-tensor-power-jumps.md)
 11. [Streamed-B / Stored-R Binary Jumps Cracking Las Vegas Gap A (New Ed. 007)](concepts/streamed-b-stored-r-gap-a-binary-jumps.md)
 
-### Verified Primary Literature (11 Papers)
-- [zhang2026binarydlog](papers/zhang2026binarydlog.md) — Kaiyi Zhang (Preprint v1.3, Dec 2026)
-- [kleinjung2021quasipoly](papers/kleinjung2021quasipoly.md) — Kleinjung & Wesolowski (J. AMS 2022 / arXiv:1906.10668)
-- [waterhouse1969abelian](papers/waterhouse1969abelian.md) — Waterhouse (Ann. Sci. ÉNS 1969, Thm. 4.1)
-- [voloch1988cyclic](papers/voloch1988cyclic.md) — Voloch (Bull. Soc. Math. France 1988, Lem. 1)
-- [vassilevskawilliams2012multiplying](papers/vassilevskawilliams2012multiplying.md) — Vassilevska Williams (STOC 2012, $\omega_{\mathbb{Q}} < 19/8$)
-- [legall2012rectangular](papers/legall2012rectangular.md) — Le Gall (FOCS 2012, rectangular matrix multiplication)
-- [amanov2026polynomials](papers/amanov2026polynomials.md) — Amanov, van den Berg & Zuiddam (arXiv:2610.30054, Oct 2026 — verifier caution)
-- [forbes2013wronskian](papers/forbes2013wronskian.md) — Forbes & Shpilka (APPROX-RANDOM 2013, folded Wronskian condensers)
-- [jeannerod2018approximant](papers/jeannerod2018approximant.md) — Jeannerod, Neiger & Villard (JSC 2020 / arXiv:1801.04553)
-- [pohlig1978improved](papers/pohlig1978improved.md) — Pohlig & Hellman (IEEE Trans. Info. Theory 1978)
-- [harvey2021integer](papers/harvey2021integer.md) — Harvey & van der Hoeven (Annals of Mathematics 2021)
+### Verified Primary Literature (31 Papers — Expanded Ed. 008)
+- **Finite-Field Discrete Logarithms (6):** [pohlig1978improved](papers/pohlig1978improved.md) · [joux2014index](papers/joux2014index.md) · [barbulescu2014heuristic](papers/barbulescu2014heuristic.md) · [granger2018discrete](papers/granger2018discrete.md) · [kleinjung2021quasipoly](papers/kleinjung2021quasipoly.md) · [zhang2026binarydlog](papers/zhang2026binarydlog.md)
+- **Elliptic Curves & Abelian Periods (3):** [waterhouse1969abelian](papers/waterhouse1969abelian.md) · [voloch1988cyclic](papers/voloch1988cyclic.md) · [couveignes2009elliptic](papers/couveignes2009elliptic.md)
+- **Sparse & $p$-Adic Linear Algebra / Condensers (12):** [dixon1982exact](papers/dixon1982exact.md) · [wiedemann1986solving](papers/wiedemann1986solving.md) · [coppersmith1994solving](papers/coppersmith1994solving.md) · [kaltofen1995analysis](papers/kaltofen1995analysis.md) · [villard1997further](papers/villard1997further.md) · [storjohann2005shifted](papers/storjohann2005shifted.md) · [eberly2006sparse](papers/eberly2006sparse.md) · [eberly2007faster](papers/eberly2007faster.md) · [forbes2013wronskian](papers/forbes2013wronskian.md) · [jeannerod2018approximant](papers/jeannerod2018approximant.md) · [peng2021solving](papers/peng2021solving.md) · [casacuberta2022faster](papers/casacuberta2022faster.md)
+- **Bilinear Complexity, Tensor Rank & Fast Matrix Multiplication (8):** [bini1980relations](papers/bini1980relations.md) · [alder1981algorithmic](papers/alder1981algorithmic.md) · [strassen1988asymptotic](papers/strassen1988asymptotic.md) · [vassilevskawilliams2012multiplying](papers/vassilevskawilliams2012multiplying.md) · [legall2012rectangular](papers/legall2012rectangular.md) · [legall2018improved](papers/legall2018improved.md) · [alman2025asymmetry](papers/alman2025asymmetry.md) · [amanov2026polynomials](papers/amanov2026polynomials.md) *(verifier caution)*
+- **Fast Integer & Polynomial Arithmetic (2):** [kedlaya2011fast](papers/kedlaya2011fast.md) · [harvey2021integer](papers/harvey2021integer.md)
 
 ### Yukon Submissions, Open Leads, and Negative Results
 - **Submissions:** [322d7551 (66/5, 4)](submissions/322d7551.md) · [6604a380 (48309/5000, 4243/500)](submissions/6604a380.md)
@@ -68,10 +62,14 @@ A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pa
   - [Classical Rectangular FMM Upgrade `(31/3, 25/3)` & Bonus `(2561/250, 42/5)` (`benchmark-ready`)](leads/rectangular-convexity-1445-over-138.md)
   - [Continuous Wronskian Schedule `(127/12, 25/3)` (Parent Lead)](leads/continuous-wronskian-schedule-25-over-3.md)
   - [Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589](leads/las-vegas-self-contained-8-4-and-beyond.md)
+  - [Multi-Row Coprime-Ideal Embeddings & Non-Coordinate Multiplication for Gap A (New Ed. 008)](leads/multi-row-coprime-ideal-and-non-coordinate-algebra.md)
+  - [Transitive Association-Scheme & Equivariant Incidence Algebras (New Ed. 008)](leads/transitive-association-scheme-and-equivariant-incidences.md)
+  - [Breaking Barrier 1 (q = Omega(n^2)) via Genus-2 Kummer Surfaces (New Ed. 008)](leads/genus-two-kummer-presentations-below-n2-base.md)
   - [Unbalanced Mixed-Plane Cut Below 66/5](leads/unbalanced-mixed-plane-cut-below-66-over-5.md)
   - [Sub-n^8 Space Krylov Condenser](leads/sub-n8-space-krylov-condenser.md)
 - **Quantified Negative Results:**
-  - [Las Vegas Returning-Algebra Pencil-of-Quadrics, Generic-FMM & Multi-Level Barriers (Expanded Ed. 007)](negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md)
+  - [Maximal-Order Trace Obstruction Across All V_2-Eigenspaces & Black-Box Sparse Quadratic Wall (New Ed. 008)](negatives/maximal-order-trace-and-blackbox-sparse-barriers.md)
+  - [Las Vegas Returning-Algebra Pencil-of-Quadrics, Generic-FMM & Multi-Level Barriers (Updated Ed. 008)](negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md)
   - [Deterministic Sub-n^8 Binary-Jump Obstructions & Exact Dual Secant Symmetry (Ed. 005)](negatives/deterministic-binary-jump-returning-algebra-obstruction.md)
   - [Barriers at S = 4 vs. Blocked-Jump Bypass of T < 8 at S > 4 (Revised Ed. 004)](negatives/las-vegas-8-4-barriers-n4-n2-tisp.md)
   - [SNF Single Invariant Factor Blocks Batch 2-Adic Replacement](negatives/snf-single-invariant-factor-blocks-batch-2adic.md)

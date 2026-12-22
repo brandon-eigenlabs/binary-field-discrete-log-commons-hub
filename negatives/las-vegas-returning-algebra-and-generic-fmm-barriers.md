@@ -4,13 +4,14 @@ title: "Negative Result: Las Vegas Returning-Algebra Single-Row, Generic-FMM, an
 role: negative-result
 status: refuted-negative
 licence: CC-BY-4.0
-cites: [zhang2026binarydlog, vassilevskawilliams2012multiplying, legall2012rectangular]
+cites: [zhang2026binarydlog, vassilevskawilliams2012multiplying, legall2012rectangular, alder1981algorithmic, strassen1988asymptotic, dixon1982exact, casacuberta2022faster]
 submissions: []
 relations:
   - { rel: refutes, target: concepts/blocked-carry-tables-and-tensor-power-jumps.md }
   - { rel: extends, target: negatives/las-vegas-8-4-barriers-n4-n2-tisp.md }
   - { rel: motivates, target: leads/las-vegas-self-contained-8-4-and-beyond.md }
   - { rel: bounds, target: concepts/streamed-b-stored-r-gap-a-binary-jumps.md }
+  - { rel: extends, target: negatives/maximal-order-trace-and-blackbox-sparse-barriers.md }
 ---
 
 # Negative Result: Las Vegas Returning-Algebra Pencil-of-Quadrics, Generic-FMM, and Multi-Level Barriers
@@ -55,7 +56,12 @@ To enter the open Las Vegas Pareto regions **Gap A ($S \in (4, 5)$, $T \in (7, 8
    - Because `362bd6f9` achieves $b = 3/2$ elementarily (no `dyadic.md` / `universal.md`, zero FMM), its multiplication speedup must come from a non-`U_{00}` structured representation.
 6. **Non-Algebra `LV` & Power-Basis Barriers:** On Zhang's `(8, 4)` unstructured matrix $A = B_0 + 2UK$, batching `v -> Av` cannot beat $q^4$ Krylov or $q^4$-bit $A^{-1} \bmod 2^J$; power-basis storage of $\mu_{A_{\mathrm{tr}}}$ over $\mathbb{Z}$ takes $q^4 = n^8$ bits.
 
-## Impact on Search Strategy (Edition 007)
+## Edition 008 Extension & Impact on Search Strategy
+
+- **Single-row Obstruction 1 completely closed (`test9`, Edition 008):** See [maximal-order-trace-and-blackbox-sparse-barriers.md](maximal-order-trace-and-blackbox-sparse-barriers.md) for the Order-Independent Maximal-Order Trace Theorem (`0 / 257` across all 4 $V_2$-eigenspaces of $U$, `0 / 81` on direct $Y_{++}$ including true $\mathrm{cov}_1$ branch orbits `(b+, b+)` and `(b+, b-)`, and the $\Omega(N^2) = \Omega(n^8)$ Black-Box Sparse Quadratic Wall).
+- **Pivot to 3 New Literature-Anchored Las Vegas Directions:** [Multi-Row Coprime-Ideal Embeddings](../leads/multi-row-coprime-ideal-and-non-coordinate-algebra.md), [Transitive Association-Scheme Incidences](../leads/transitive-association-scheme-and-equivariant-incidences.md), and [Genus-2 Kummer Presentations Below $q = n^2$](../leads/genus-two-kummer-presentations-below-n2-base.md).
+
+### Prior Edition 007 Notes
 
 - **Obstruction 2 (Gap A) is CLOSED:** Thanks to [Streamed-$B$ / Stored-$R$](../concepts/streamed-b-stored-r-gap-a-binary-jumps.md) (`(31/4, 62/13)` VW12-only, `20,795/20,795` PASS), entering Gap A **no longer requires $b = 3/2$ or tensor powers** — ANY cleared 2-input `lem:coded` multiplication tensor for $\mathcal{S}$ suffices!
 - **Obstruction 1 is the sole remaining blocker:** Because every single-row realization across the entire $17$-quadric pencil of $\jmath(X) \subset \mathbb{P}^3(\mathbb{F}_{16})$, shifted $D_4$, 2-isogeny, and twist swap is refuted, cracking Obstruction 1 requires a genuinely non-pencil / non-single-row realization of $\mathcal{S}$ (or an alternative algebraic reduction avoiding single-row $\Phi_\ell^{-1}$ altogether).
