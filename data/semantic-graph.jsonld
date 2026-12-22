@@ -17,21 +17,21 @@
   },
   "@graph": [
     {
-      "@id": "urn:rc:sha256:9cfd20744c9044740946476d835a7e2febdd78b9bb1d227919a00e217175db97",
+      "@id": "urn:rc:sha256:1f812ba5dc96d4918f41da5b14dd2e9dbf4bd433bdfa805a8f041667b79dd87b",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "COMMONS.md: Binary-Field Discrete Logarithms (`eigenlabs/binary-field-discrete-log/main`)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "COMMONS.md",
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:371f91bc8be6e4cd0528ef3128201aefd331d5197fd4e7e2701c6744d2191096",
+      "@id": "urn:rc:sha256:6b099b75d0ddc1e2d815fdf5d32a749e800856d6ee699f5fc116bd4cdb1f58c1",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "README.md",
       "rc:role": "guide"
@@ -46,7 +46,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/block-toeplitz-approximant-generalized-inverse.md",
       "rc:relations": [
@@ -108,7 +108,7 @@
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Blocked Carry Tables, Short Top-Bit Binary Jumps, and Tensor-Power Contractions",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/blocked-carry-tables-and-tensor-power-jumps.md",
       "rc:relations": [
@@ -130,7 +130,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ],
       "rc:role": "concept",
@@ -170,7 +170,7 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ]
     },
@@ -187,7 +187,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/common-unit-scaled-logarithms.md",
       "rc:relations": [
@@ -241,7 +241,7 @@
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Ordinary Elliptic Presentations, Frobenius Translation Fibers, and Elementary CM Existence",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/elliptic-presentation-and-cm-existence.md",
       "rc:relations": [
@@ -300,7 +300,7 @@
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Folded Polynomial-Indicator Compression and Two-Pass 2-Adic Las Vegas Lifting",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/folded-polynomial-indicator-and-2adic-las-vegas.md",
       "rc:relations": [
@@ -326,7 +326,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
@@ -381,7 +381,7 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ]
     },
@@ -390,7 +390,7 @@
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Forensic Lineage Audit of Holindauer's 8 Las Vegas Frontier Submissions & Chart-01 Clearing Caveat",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/holindauer-whitebox-lineage-and-chart01-audit.md",
       "rc:relations": [
@@ -404,7 +404,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb"
+          "target": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
         }
       ],
       "rc:role": "concept",
@@ -435,7 +435,7 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb"
+          "@id": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
         }
       ]
     },
@@ -449,7 +449,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/odd-determinant-transfer-and-split-rule.md",
       "rc:relations": [
@@ -502,7 +502,7 @@
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Elliptic Quartic Plane Sections and Modulo L^2 Secant Error Pairing",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/quartic-circle-secant-pairing-mod-l2.md",
       "rc:relations": [
@@ -548,7 +548,7 @@
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Streamed-B / Stored-R Binary Jumps Cracking Las Vegas Gap A (4 < S < 5) with Classical VW12 Only",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/streamed-b-stored-r-gap-a-binary-jumps.md",
       "rc:relations": [
@@ -558,7 +558,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
@@ -593,7 +593,7 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ]
     },
@@ -607,7 +607,7 @@
           "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/two-adic-bitstream-and-mixed-plane-lifts.md",
       "rc:relations": [
@@ -666,7 +666,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/two-extraction-folded-wronskian-projector.md",
       "rc:relations": [
@@ -735,7 +735,7 @@
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Two-Round Trace-Subset Polynomial Interpolation and Multiplicative Generation",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "concepts/two-round-trace-interpolation.md",
       "rc:relations": [
@@ -778,7 +778,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "bibliography.bib",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "application/x-bibtex",
       "rc:path": "data/bibliography.bib",
       "rc:role": "bibliography"
@@ -788,7 +788,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "bibliography.csl.json",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "application/vnd.citationstyles.csl+json",
       "rc:path": "data/bibliography.csl.json",
       "rc:role": "bibliography"
@@ -798,39 +798,59 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "bibliography.json",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "application/json",
       "rc:path": "data/bibliography.json",
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:a543d52ba475f086354ce81e757479ba410e7a7db9df2ff53ff608a1e54f62df",
+      "@id": "urn:rc:sha256:8f02a02a70e02160289c4fb7d587eb2ede7769875470c90a93310b825c2f719a",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "application/json",
       "rc:path": "data/frontier.json",
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:194a0889309aeb7548cddab3964089167c2ad5b56d957a364ba87cfedc169836",
+      "@id": "urn:rc:sha256:ea663fe65898698718177e6435c1dc5364dead5e9c6946e78092fe9c865ed680",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "leads.json",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "application/json",
       "rc:path": "data/leads.json",
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:9b9141539a6f5830ffcaff309f11e9cb8fac9d84c4d140f5256db6a7636679dd",
+      "@id": "urn:rc:sha256:5a6ab671393d9552234d0b652ca4e638396752c1a35a90750cac0d9dc17f4706",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "negatives.json",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/negatives.json",
+      "rc:role": "leads-data"
+    },
+    {
+      "@id": "urn:rc:sha256:d8bda1c1b8b9162e90c27b25d21fe1df24983ffa7b185c21ff2b8d5bc6fce409",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "submissions.json",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "application/json",
       "rc:path": "data/submissions.json",
+      "rc:role": "lineage-data"
+    },
+    {
+      "@id": "urn:rc:sha256:4063b805e88c9d5d1f2ab735eecd082a3b2fa1e41b25eb4ea44fdc274050df63",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "unaccepted.json",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/unaccepted.json",
       "rc:role": "lineage-data"
     },
     {
@@ -846,7 +866,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "leads/continuous-wronskian-schedule-25-over-3.md",
       "rc:relations": [
@@ -924,7 +944,7 @@
         }
       ],
       "dct:title": "Lead: Breaking Barrier 1 (q = Omega(n^2)) via Genus-2 Hyperelliptic Jacobians and Kummer Surfaces",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "leads/genus-two-kummer-presentations-below-n2-base.md",
       "rc:relations": [
@@ -990,11 +1010,16 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb",
+      "@id": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:abbd9c2f47bd443c0288c2ba6050633b3880715b757edb711cbc1dd48fc73556"
+        }
+      ],
       "dct:title": "Lead (Option B): Matrix-Free Returning-Algebra Arithmetic, Odd-Part P Audit & Batched Signed-Fold Matvecs",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "leads/implicit-returning-algebra-and-batched-folds.md",
       "rc:relations": [
@@ -1009,10 +1034,14 @@
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
           "target": "urn:rc:sha256:45e2c0ee6a2f7a9f1521a4fc3280af8fee1636b62033fa40d8e9237fa151cc91"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:abbd9c2f47bd443c0288c2ba6050633b3880715b757edb711cbc1dd48fc73556"
         }
       ],
       "rc:role": "lead",
-      "rc:status": "active-lead",
+      "rc:status": "refuted-negative",
       "yukon:cites": [
         {
           "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
@@ -1054,11 +1083,19 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e",
+      "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:384921fc151b4a3c7e18511cd60923cb6db10237d7b90492d2f1f240e5f4e89d"
+        },
+        {
+          "@id": "urn:rc:sha256:abbd9c2f47bd443c0288c2ba6050633b3880715b757edb711cbc1dd48fc73556"
+        }
+      ],
       "dct:title": "Lead: Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "leads/las-vegas-self-contained-8-4-and-beyond.md",
       "rc:relations": [
@@ -1116,11 +1153,19 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749"
+          "target": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb"
+          "target": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:384921fc151b4a3c7e18511cd60923cb6db10237d7b90492d2f1f240e5f4e89d"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:abbd9c2f47bd443c0288c2ba6050633b3880715b757edb711cbc1dd48fc73556"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -1185,10 +1230,10 @@
           "@id": "urn:rc:sha256:d032a535fae24c6188854f04fb8b9362046c947dce155c092458942265364f05"
         },
         {
-          "@id": "urn:rc:sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749"
+          "@id": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0"
         },
         {
-          "@id": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb"
+          "@id": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
         },
         {
           "@id": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
@@ -1222,7 +1267,7 @@
         }
       ],
       "dct:title": "Lead: Multi-Row Coprime-Ideal Embeddings & Non-Coordinate Multiplication for Streamed-B Gap A (31/4, 62/13)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "leads/multi-row-coprime-ideal-and-non-coordinate-algebra.md",
       "rc:relations": [
@@ -1236,7 +1281,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
@@ -1278,16 +1323,21 @@
           "@id": "urn:rc:sha256:45e2c0ee6a2f7a9f1521a4fc3280af8fee1636b62033fa40d8e9237fa151cc91"
         },
         {
-          "@id": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ]
     },
     {
-      "@id": "urn:rc:sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749",
+      "@id": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:384921fc151b4a3c7e18511cd60923cb6db10237d7b90492d2f1f240e5f4e89d"
+        }
+      ],
       "dct:title": "Lead (Option A): Multi-Translation Char-2 Kummer Polarities & Las Vegas Target Decoding Below q = n",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "leads/multi-translation-kummer-and-lv-decoding.md",
       "rc:relations": [
@@ -1297,11 +1347,15 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:384921fc151b4a3c7e18511cd60923cb6db10237d7b90492d2f1f240e5f4e89d"
         }
       ],
       "rc:role": "lead",
-      "rc:status": "active-lead",
+      "rc:status": "refuted-negative",
       "yukon:cites": [
         {
           "@id": "urn:rc:sha256:83fff0c4ddb0c31808ae08c62b2b982029931caf4aa32145235fade3903d5dd3"
@@ -1332,7 +1386,7 @@
       ],
       "yukon:extends": [
         {
-          "@id": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ]
     },
@@ -1346,7 +1400,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "leads/rectangular-convexity-1445-over-138.md",
       "rc:relations": [
@@ -1406,7 +1460,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "leads/sub-n8-space-krylov-condenser.md",
       "rc:relations": [
@@ -1420,14 +1474,14 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:11f8022633ee62066906594cce72b6e5c981306989b659368ead584eca915954"
+          "target": "urn:rc:sha256:dc537e0be9613c4208c08d5e1af75905b211607733538bd8395b4a50ff48a474"
         }
       ],
       "rc:role": "lead",
       "rc:status": "active-lead",
       "yukon:bounds": [
         {
-          "@id": "urn:rc:sha256:11f8022633ee62066906594cce72b6e5c981306989b659368ead584eca915954"
+          "@id": "urn:rc:sha256:dc537e0be9613c4208c08d5e1af75905b211607733538bd8395b4a50ff48a474"
         }
       ],
       "yukon:cites": [
@@ -1468,7 +1522,7 @@
         }
       ],
       "dct:title": "Lead: Transitive Association-Scheme & Equivariant Incidence Algebras (c_B = 1 by Construction)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "leads/transitive-association-scheme-and-equivariant-incidences.md",
       "rc:relations": [
@@ -1486,7 +1540,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ],
       "rc:role": "lead",
@@ -1521,7 +1575,7 @@
           "@id": "urn:rc:sha256:45e2c0ee6a2f7a9f1521a4fc3280af8fee1636b62033fa40d8e9237fa151cc91"
         },
         {
-          "@id": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ]
     },
@@ -1535,7 +1589,7 @@
           "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "leads/unbalanced-mixed-plane-cut-below-66-over-5.md",
       "rc:relations": [
@@ -1582,6 +1636,16 @@
       ]
     },
     {
+      "@id": "urn:rc:sha256:cff69f79f1f51d099fb5200eadbdcc95c8ada4ea9350e01411ced0644ce41f71",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Negative results and unaccepted submissions",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/README.md",
+      "rc:role": "guide"
+    },
+    {
       "@id": "urn:rc:sha256:477c912cfa0eb72df531eb4f0aa521009b5c4e7309e7cd66bd06edb620ed41b6",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
@@ -1594,7 +1658,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "negatives/blackbox-premise-mixing-and-subfield-limits.md",
       "rc:relations": [
@@ -1638,7 +1702,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Negative Result: Deterministic Sub-n^8 Binary-Jump Obstructions & Exact Dual Secant Symmetry",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "negatives/deterministic-binary-jump-returning-algebra-obstruction.md",
       "rc:relations": [
@@ -1683,7 +1747,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Negative Result: Genus-2 Kummer Polarity Half-Space Nullity, Quadric Asymmetry, and Unconditional Decoding Floor (Direction 3)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md",
       "rc:relations": [
@@ -1697,7 +1761,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749"
+          "target": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0"
         }
       ],
       "rc:role": "negative-result",
@@ -1747,7 +1811,7 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749"
+          "@id": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0"
         }
       ],
       "yukon:refutes": [
@@ -1761,7 +1825,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Negative Result (Revised Ed. 004): Barriers at S = 4 vs. Blocked-Jump Bypass of T < 8 at S > 4",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "negatives/las-vegas-8-4-barriers-n4-n2-tisp.md",
       "rc:relations": [
@@ -1783,7 +1847,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ],
       "rc:role": "negative-result",
@@ -1821,7 +1885,7 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ]
     },
@@ -1830,7 +1894,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Negative Result: Las Vegas Returning-Algebra Single-Row, Generic-FMM, and Multi-Level Barriers",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md",
       "rc:relations": [
@@ -1844,7 +1908,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
@@ -1895,7 +1959,7 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         }
       ],
       "yukon:refutes": [
@@ -1909,7 +1973,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Negative Result: Maximal-Order Trace Obstruction Across All V_2-Eigenspaces and the Black-Box Sparse Quadratic Wall",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "negatives/maximal-order-trace-and-blackbox-sparse-barriers.md",
       "rc:relations": [
@@ -2011,7 +2075,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Negative Result: Multi-Row Unimodularity (c_B = 1) vs. Coordinate-Realization Density Wall (Direction 1)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "negatives/multi-row-unimodularity-vs-coordinate-wall.md",
       "rc:relations": [
@@ -2029,7 +2093,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb"
+          "target": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
         }
       ],
       "rc:role": "negative-result",
@@ -2081,12 +2145,215 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb"
+          "@id": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
         }
       ],
       "yukon:refutes": [
         {
           "@id": "urn:rc:sha256:31127f6251a56904a8eb82fae6b3d3733b36ab006f9d9de4f5d7f4384f839b95"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:384921fc151b4a3c7e18511cd60923cb6db10237d7b90492d2f1f240e5f4e89d",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Negative Result: Multi-Translation Char-2 Kummer Polarity Obstructions & Three-Tier Unconditional Decoding Wall (Option A)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/option-a-multi-translation-kummer-and-decoding-wall.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
+          "target": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:e626d1e06c1a54227d1d973b1bf14d1db5c1a20f9399b3c4f6f651b66cf4fac8"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:bounds": [
+        {
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
+        }
+      ],
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:83fff0c4ddb0c31808ae08c62b2b982029931caf4aa32145235fade3903d5dd3"
+        },
+        {
+          "@id": "urn:rc:sha256:a2da81465e9ac8a34b861c2f1a479b5f49b64197c7282d25d4eece83e9951a35"
+        },
+        {
+          "@id": "urn:rc:sha256:cea03e0b6ba3a1313955a82dee7c34150690c9a6adc693f5d8faceaee676a801"
+        },
+        {
+          "@id": "urn:rc:sha256:750ff7780ea21d649af1bd5ad10ee2219d4cdacb9283fe4b91113505cfbd91be"
+        },
+        {
+          "@id": "urn:rc:sha256:e634f90505f8903ce68371f2abbb4fdc04e8f3625f84bc8fe07860fd8d9dbd1e"
+        },
+        {
+          "@id": "urn:rc:sha256:82c37d368d4adde0864aa153ddb53bb769a6e96218bd4940cb52334f81babcd4"
+        },
+        {
+          "@id": "urn:rc:sha256:ae0092768bd6681268966b8c5f3443fa6dd8b8951bee5ffd59a5dff49edb0569"
+        },
+        {
+          "@id": "urn:rc:sha256:20d3df48e590b82d1f7a75dd31e780d3634e7345f5bb5fb22db02fe9adead559"
+        },
+        {
+          "@id": "urn:rc:sha256:9dd6e7a4dcd22ef45e34a864bf292605f81730d645d137a655d78fa5ba87f396"
+        },
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        }
+      ],
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:e626d1e06c1a54227d1d973b1bf14d1db5c1a20f9399b3c4f6f651b66cf4fac8"
+        }
+      ],
+      "yukon:refutes": [
+        {
+          "@id": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:abbd9c2f47bd443c0288c2ba6050633b3880715b757edb711cbc1dd48fc73556",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Negative Result: Implicit Returning-Algebra, Odd-Part P Refutation, & Batched Signed-Fold Matvec Wall (Option B)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/option-b-implicit-returning-algebra-and-batched-matvec-wall.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
+          "target": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:6843346c6df4cbc2a84b96f842b2d2b1f7d72c228dbd1e2dcd45d61e30f6c99c"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:1f756eb8dd25976d16465ecb9a81486b6c9edbbcd3148817368e1c7ac4715bd0"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:2bb03b6036bd78d4226629d35e1028c33379cbc1af5ffd9379e5096af529f94c"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:bounds": [
+        {
+          "@id": "urn:rc:sha256:2bb03b6036bd78d4226629d35e1028c33379cbc1af5ffd9379e5096af529f94c"
+        }
+      ],
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:917db4a9c1e4bbe55e245636fcca66e0a3c9e6235ce6ec15a882102a4f3aef5e"
+        },
+        {
+          "@id": "urn:rc:sha256:eab68854ea3139a77b49fb3ca9208d48377e0fbaadc505096addeca41a74bb20"
+        },
+        {
+          "@id": "urn:rc:sha256:01b008a0c9e54382ca78a199812f0f16dcc4e9f2ca2a8411496cd021b0c61894"
+        },
+        {
+          "@id": "urn:rc:sha256:ffa83b704889ba013347feef5b5f9603dbafe7c6bd24257a38e90d112d94f4cd"
+        },
+        {
+          "@id": "urn:rc:sha256:cac4dfb6816b49b7a1f4a5ed0ec21581a13432c7323e804a359392f6d735dc90"
+        },
+        {
+          "@id": "urn:rc:sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f"
+        },
+        {
+          "@id": "urn:rc:sha256:427e3d9a64942f9fee0bb1e68294f4b5b8baa5fd960cfb2d2b37db1eee603b21"
+        },
+        {
+          "@id": "urn:rc:sha256:20d3df48e590b82d1f7a75dd31e780d3634e7345f5bb5fb22db02fe9adead559"
+        },
+        {
+          "@id": "urn:rc:sha256:b1e041d6d239d6f9b6ae4fb165257ae6a69b8a2186a72bca8d663acccf313be3"
+        }
+      ],
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:6843346c6df4cbc2a84b96f842b2d2b1f7d72c228dbd1e2dcd45d61e30f6c99c"
+        },
+        {
+          "@id": "urn:rc:sha256:1f756eb8dd25976d16465ecb9a81486b6c9edbbcd3148817368e1c7ac4715bd0"
+        }
+      ],
+      "yukon:refutes": [
+        {
+          "@id": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:d2f67926222ee41acc58f96291e8e4f32b54e7fc95573f6f56ffd0a341574547",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Yukon Outcome Class: Hosted Initial Review Failure",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:4f0cb8d784567c53ca122b52214e32185846e8e23241a6bb1ce0efbd41f6c5ff"
+        }
+      ],
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-initial-review-failure.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4063b805e88c9d5d1f2ab735eecd082a3b2fa1e41b25eb4ea44fdc274050df63"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4f0cb8d784567c53ca122b52214e32185846e8e23241a6bb1ce0efbd41f6c5ff"
+        },
+        {
+          "@id": "urn:rc:sha256:4063b805e88c9d5d1f2ab735eecd082a3b2fa1e41b25eb4ea44fdc274050df63"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:742774e2948d77262ec86a8e9b54c829afb3bb6a7f9a1e2b8df0b1e50a26da5d",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Yukon Outcome Class: No Code Changes at Intake",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-no-code-changes.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4063b805e88c9d5d1f2ab735eecd082a3b2fa1e41b25eb4ea44fdc274050df63"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4063b805e88c9d5d1f2ab735eecd082a3b2fa1e41b25eb4ea44fdc274050df63"
         }
       ]
     },
@@ -2100,7 +2367,7 @@
           "@id": "urn:rc:sha256:61b6a65e29be56dc7a2f25b8d500b79cc7092422e5a67dbf64aaa01ccc10f8c5"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "negatives/snf-single-invariant-factor-blocks-batch-2adic.md",
       "rc:relations": [
@@ -2141,7 +2408,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Negative Result: The Transitivity-Isolation Dichotomy for Equivariant Incidence Algebras (Direction 2)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "negatives/transitive-association-scheme-isolation-dichotomy.md",
       "rc:relations": [
@@ -2221,7 +2488,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "overview/00-contract-and-thresholds.md",
       "rc:relations": [
@@ -2277,9 +2544,17 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:11f8022633ee62066906594cce72b6e5c981306989b659368ead584eca915954",
+      "@id": "urn:rc:sha256:dc537e0be9613c4208c08d5e1af75905b211607733538bd8395b4a50ff48a474",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:384921fc151b4a3c7e18511cd60923cb6db10237d7b90492d2f1f240e5f4e89d"
+        },
+        {
+          "@id": "urn:rc:sha256:abbd9c2f47bd443c0288c2ba6050633b3880715b757edb711cbc1dd48fc73556"
+        }
+      ],
       "dct:title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
       "prov:wasDerivedFrom": [
         {
@@ -2287,9 +2562,18 @@
         },
         {
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        },
+        {
+          "@id": "urn:rc:sha256:a81a2df14009bac9e123c5415a711fb01c42d5542fc173a1f3faebf9f5206ccb"
+        },
+        {
+          "@id": "urn:rc:sha256:030274ff7dd5a34ba5bff324d833b1516b8021fe5555fae1897561b78f8deaf5"
+        },
+        {
+          "@id": "urn:rc:sha256:4f0cb8d784567c53ca122b52214e32185846e8e23241a6bb1ce0efbd41f6c5ff"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "overview/01-frontier-chronicle.md",
       "rc:relations": [
@@ -2323,7 +2607,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
@@ -2371,11 +2655,19 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749"
+          "target": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb"
+          "target": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:384921fc151b4a3c7e18511cd60923cb6db10237d7b90492d2f1f240e5f4e89d"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:abbd9c2f47bd443c0288c2ba6050633b3880715b757edb711cbc1dd48fc73556"
         }
       ],
       "rc:role": "overview",
@@ -2427,6 +2719,15 @@
         },
         {
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
+        },
+        {
+          "@id": "urn:rc:sha256:a81a2df14009bac9e123c5415a711fb01c42d5542fc173a1f3faebf9f5206ccb"
+        },
+        {
+          "@id": "urn:rc:sha256:030274ff7dd5a34ba5bff324d833b1516b8021fe5555fae1897561b78f8deaf5"
+        },
+        {
+          "@id": "urn:rc:sha256:4f0cb8d784567c53ca122b52214e32185846e8e23241a6bb1ce0efbd41f6c5ff"
         }
       ],
       "yukon:extends": [
@@ -2460,7 +2761,7 @@
           "@id": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
         },
         {
-          "@id": "urn:rc:sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e"
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
         },
         {
           "@id": "urn:rc:sha256:31127f6251a56904a8eb82fae6b3d3733b36ab006f9d9de4f5d7f4384f839b95"
@@ -2472,10 +2773,10 @@
           "@id": "urn:rc:sha256:d032a535fae24c6188854f04fb8b9362046c947dce155c092458942265364f05"
         },
         {
-          "@id": "urn:rc:sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749"
+          "@id": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0"
         },
         {
-          "@id": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb"
+          "@id": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
         }
       ],
       "yukon:refutes": [
@@ -2504,7 +2805,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Unconditional Self-Contained Fixed-Tape Las Vegas Proof of (8, 4)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "overview/02-unconditional-las-vegas-8-4-proof.md",
       "rc:relations": [
@@ -2564,13 +2865,13 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Literature Map & Actionable Transfer Matrix (79 Verified Primary Works)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "overview/03-literature-map-and-transfer-matrix.md",
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:11f8022633ee62066906594cce72b6e5c981306989b659368ead584eca915954"
+          "target": "urn:rc:sha256:dc537e0be9613c4208c08d5e1af75905b211607733538bd8395b4a50ff48a474"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -2590,11 +2891,11 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749"
+          "target": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb"
+          "target": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
         }
       ],
       "rc:role": "overview",
@@ -2840,7 +3141,7 @@
       ],
       "yukon:extends": [
         {
-          "@id": "urn:rc:sha256:11f8022633ee62066906594cce72b6e5c981306989b659368ead584eca915954"
+          "@id": "urn:rc:sha256:dc537e0be9613c4208c08d5e1af75905b211607733538bd8395b4a50ff48a474"
         },
         {
           "@id": "urn:rc:sha256:1f756eb8dd25976d16465ecb9a81486b6c9edbbcd3148817368e1c7ac4715bd0"
@@ -2857,10 +3158,10 @@
           "@id": "urn:rc:sha256:d032a535fae24c6188854f04fb8b9362046c947dce155c092458942265364f05"
         },
         {
-          "@id": "urn:rc:sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749"
+          "@id": "urn:rc:sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0"
         },
         {
-          "@id": "urn:rc:sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb"
+          "@id": "urn:rc:sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e"
         }
       ]
     },
@@ -2869,7 +3170,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Adleman & Huang (1999) — Function field sieve method for discrete logarithms over finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/adleman1999ffs.md",
       "rc:relations": [
@@ -2912,7 +3213,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Alder & Strassen (1981) — Algorithmic complexity of associative algebras",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/alder1981algorithmic.md",
       "rc:relations": [
@@ -2950,7 +3251,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Alman, Duan, Vassilevska Williams, Xu, Xu & Zhou (2025) — Asymmetric laser method FMM",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/alman2025asymmetry.md",
       "rc:relations": [
@@ -2997,7 +3298,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/amanov2026polynomials.md",
       "rc:relations": [
@@ -3051,7 +3352,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Barbulescu, Gaudry, Joux & Thome (2014) — Heuristic quasi-polynomial DLP in small characteristic",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/barbulescu2014heuristic.md",
       "rc:relations": [
@@ -3087,7 +3388,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Beckermann & Labahn (1994) — Fast minimal approximant bases (PM-Basis)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/beckermann1994uniform.md",
       "rc:relations": [
@@ -3121,7 +3422,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Bini (1980) — Exact and approximate (border-rank) bilinear algorithms",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/bini1980relations.md",
       "rc:relations": [
@@ -3157,7 +3458,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Bluestein (1970) — Chirp-z / Bluestein FFT for arbitrary cyclic groups",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/bluestein1970linear.md",
       "rc:relations": [
@@ -3186,7 +3487,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Bostan, Lecerf & Schost (2003) — Transposition principle for bilinear & dual evaluation maps",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/bostan2003tellegen.md",
       "rc:relations": [
@@ -3220,7 +3521,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Bostan, Jeannerod & Schost (2008) — Fast structured linear systems via displacement rank",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/bostan2008displacement.md",
       "rc:relations": [
@@ -3259,7 +3560,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Burgisser, Clausen & Shokrollahi (1997) — Algebraic Complexity Theory",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/burgisser1997algebraic.md",
       "rc:relations": [
@@ -3314,7 +3615,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Cantor (1987) — Computing in the Jacobian of a hyperelliptic curve",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/cantor1987jacobian.md",
       "rc:relations": [
@@ -3343,7 +3644,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Casacuberta & Kyng (2022) — Faster sparse matrix inversion and rank in finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/casacuberta2022faster.md",
       "rc:relations": [
@@ -3392,7 +3693,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Cheng, Wan & Zhuang (2014) — Traps to the BGJT-Algorithm for Discrete Logarithms",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/cheng2014traps.md",
       "rc:relations": [
@@ -3442,7 +3743,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Chudnovsky & Chudnovsky (1988) — Bilinear multiplication via algebraic curves over finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/chudnovsky1988algebraic.md",
       "rc:relations": [
@@ -3485,7 +3786,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Coppersmith (1984) — Fast evaluation of logarithms in fields of characteristic two",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/coppersmith1984fast.md",
       "rc:relations": [
@@ -3526,7 +3827,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Coppersmith & Winograd (1990) — CW tensor and laser method (omega < 2.3755)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/coppersmith1990matrix.md",
       "rc:relations": [
@@ -3582,7 +3883,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Coppersmith (1994) — Block Wiedemann algorithm over GF(2)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/coppersmith1994solving.md",
       "rc:relations": [
@@ -3625,7 +3926,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Cosset & Robert (2015) — Polynomial-time (l, l)-isogenies on genus-2 Jacobians",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/cosset2015isogenies.md",
       "rc:relations": [
@@ -3661,7 +3962,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Couveignes & Lercier (2008) — Galois invariant smoothness basis",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/couveignes2008galois.md",
       "rc:relations": [
@@ -3704,7 +4005,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Couveignes & Lercier (2009) — Elliptic periods for finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/couveignes2009elliptic.md",
       "rc:relations": [
@@ -3747,7 +4048,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Couveignes & Lercier (2013) — Fast construction of irreducible polynomials over finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/couveignes2013fast.md",
       "rc:relations": [
@@ -3789,7 +4090,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Delsarte (1973) — Association schemes and Bose-Mesner algebras",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/delsarte1973association.md",
       "rc:relations": [
@@ -3818,7 +4119,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Denef & Vercauteren (2006) — Fast point counting on binary hyperelliptic curves",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/denef2006kedlaya.md",
       "rc:relations": [
@@ -3857,7 +4158,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Diem (2011) — Plane-curve index calculus for elliptic curve DLP",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/diem2011elliptic.md",
       "rc:relations": [
@@ -3893,7 +4194,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Dixon (1982) — Exact solution of linear equations using p-adic expansions",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/dixon1982exact.md",
       "rc:relations": [
@@ -3931,7 +4232,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Duan, Wu & Zhou (2023) — Faster Matrix Multiplication via Asymmetric Hashing (FOCS 2023)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/duan2023asymmetric.md",
       "rc:relations": [
@@ -3970,7 +4271,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Eberly et al. (2006) — Solving sparse rational linear systems",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/eberly2006sparse.md",
       "rc:relations": [
@@ -4028,7 +4329,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Eberly et al. (2007) — Faster black-box inversion via block projections",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/eberly2007faster.md",
       "rc:relations": [
@@ -4074,7 +4375,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Enge & Gaudry (2002) — General framework for subexponential DLP on curves",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/enge2002general.md",
       "rc:relations": [
@@ -4118,7 +4419,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/forbes2013wronskian.md",
       "rc:relations": [
@@ -4161,7 +4462,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Gaudry (2000) — Discrete log index calculus on hyperelliptic curves",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/gaudry2000hyperelliptic.md",
       "rc:relations": [
@@ -4200,7 +4501,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Gaudry (2007) — Fast genus 2 arithmetic based on theta functions",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/gaudry2007theta.md",
       "rc:relations": [
@@ -4234,7 +4535,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Giorgi, Jeannerod & Villard (2003) — O~(m^omega d) polynomial matrix approximants",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/giorgi2003complexity.md",
       "rc:relations": [
@@ -4280,7 +4581,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Gologlu, Granger, McGuire & Zumbragel (2013) — Higher Splitting Probabilities in Binary FFS",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/gologlu2013ffs.md",
       "rc:relations": [
@@ -4323,7 +4624,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Gonzalez-Hernandez (2026) — Explicit Kummer surfaces in characteristic two",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/gonzalezhernandez2026kummer.md",
       "rc:relations": [
@@ -4362,7 +4663,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Granger, Kleinjung & Zumbragel (2014) — Breaking '128-bit Secure' Supersingular Binary Curves",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/granger2014breaking.md",
       "rc:relations": [
@@ -4404,7 +4705,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Granger, Kleinjung & Zumbragel (2018) — DLP in finite fields of fixed characteristic",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/granger2018discrete.md",
       "rc:relations": [
@@ -4440,7 +4741,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Harvey & van der Hoeven (2021) — Integer multiplication in time O(n log n)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/harvey2021integer.md",
       "rc:relations": [
@@ -4478,7 +4779,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Higman (1987) — Coherent algebras and multi-fiber configurations",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/higman1987coherent.md",
       "rc:relations": [
@@ -4523,7 +4824,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Honda (1968) — Isogeny classes of abelian varieties over finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/honda1968isogeny.md",
       "rc:relations": [
@@ -4566,7 +4867,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Howe, Nart & Ritzenthaler (2009) — Jacobians in isogeny classes of abelian surfaces over finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/howe2009jacobians.md",
       "rc:relations": [
@@ -4626,7 +4927,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/jeannerod2018approximant.md",
       "rc:relations": [
@@ -4667,7 +4968,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Joux (2014) — A new index calculus algorithm with complexity L(1/4+o(1)) in small characteristic",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/joux2014index.md",
       "rc:relations": [
@@ -4701,7 +5002,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Joux & Pierrot (2014) — Simplified Frobenius-Representation Precomputation",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/joux2014precomputation.md",
       "rc:relations": [
@@ -4740,7 +5041,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Joux & Pierrot (2016) — Nearly sparse linear algebra for discrete logarithms",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/joux2016nearly.md",
       "rc:relations": [
@@ -4782,7 +5083,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Kailath, Kung & Morf (1979) — Displacement rank of structured matrices",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/kailath1979displacement.md",
       "rc:relations": [
@@ -4811,7 +5112,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Kaltofen & Saunders (1991) — Randomized preconditioning for Wiedemann's sparse solver",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/kaltofen1991wiedemann.md",
       "rc:relations": [
@@ -4850,7 +5151,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Kaltofen (1995) — Analysis of Coppersmith's block Wiedemann algorithm",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/kaltofen1995analysis.md",
       "rc:relations": [
@@ -4886,7 +5187,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Kaltofen & Villard (2005) — Baby-step/giant-step space-time tradeoffs for determinants",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/kaltofen2005determinants.md",
       "rc:relations": [
@@ -4938,7 +5239,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Kedlaya & Umans (2011) — Fast polynomial factorization and modular composition",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/kedlaya2011fast.md",
       "rc:relations": [
@@ -4965,7 +5266,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Kleinjung & Wesolowski (2022) — Discrete logarithms in quasi-polynomial time in finite fields of fixed characteristic",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/kleinjung2021quasipoly.md",
       "rc:relations": [
@@ -4979,7 +5280,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:11f8022633ee62066906594cce72b6e5c981306989b659368ead584eca915954"
+          "target": "urn:rc:sha256:dc537e0be9613c4208c08d5e1af75905b211607733538bd8395b4a50ff48a474"
         }
       ],
       "rc:role": "paper-note",
@@ -4994,7 +5295,7 @@
       ],
       "yukon:extends": [
         {
-          "@id": "urn:rc:sha256:11f8022633ee62066906594cce72b6e5c981306989b659368ead584eca915954"
+          "@id": "urn:rc:sha256:dc537e0be9613c4208c08d5e1af75905b211607733538bd8395b4a50ff48a474"
         }
       ],
       "yukon:motivates": [
@@ -5011,7 +5312,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Koblitz (1989) — Hyperelliptic cryptosystems",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/koblitz1989hyperelliptic.md",
       "rc:relations": [
@@ -5054,7 +5355,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Le Gall (2012) — Faster algorithms for rectangular matrix multiplication",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/legall2012rectangular.md",
       "rc:relations": [
@@ -5090,7 +5391,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Le Gall & Urrutia (2018) — Improved rectangular matrix multiplication",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/legall2018improved.md",
       "rc:relations": [
@@ -5136,7 +5437,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Lenstra (1991) — Deterministic polynomial-time finite-field isomorphisms",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/lenstra1991isomorphisms.md",
       "rc:relations": [
@@ -5172,7 +5473,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Lido (2026) — Provably quasi-polynomial DLP in small characteristic via elliptic curves",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/lido2026provably.md",
       "rc:relations": [
@@ -5224,7 +5525,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Maisner & Nart (2002) — Abelian surfaces over finite fields as Jacobians",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/maisner2002abelian.md",
       "rc:relations": [
@@ -5270,7 +5571,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Massey (1969) — Berlekamp-Massey minimal linear recurrence synthesis",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/massey1969shift.md",
       "rc:relations": [
@@ -5299,7 +5600,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Peng & Vempala (2021) — Solving sparse linear systems faster than matrix multiplication",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/peng2021solving.md",
       "rc:relations": [
@@ -5344,7 +5645,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Pila (1990) — Deterministic polynomial-time point counting on abelian varieties",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/pila1990frobenius.md",
       "rc:relations": [
@@ -5391,7 +5692,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/pohlig1978improved.md",
       "rc:relations": [
@@ -5428,7 +5729,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Ruck (1990) — Abelian surfaces and Jacobian varieties over finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/ruck1990abelian.md",
       "rc:relations": [
@@ -5477,7 +5778,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Ruck & Stichtenoth (1994) — Characterization of Hermitian function fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/ruck1994hermitian.md",
       "rc:relations": [
@@ -5506,7 +5807,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Schoof (1985) — Deterministic polynomial-time point counting on elliptic curves",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/schoof1985elliptic.md",
       "rc:relations": [
@@ -5540,7 +5841,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Shoup (1990) — Deterministic & Las Vegas construction of irreducible polynomials",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/shoup1990irreducible.md",
       "rc:relations": [
@@ -5569,7 +5870,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Shparlinski, Tsfasman & Vladut (1992) — Curves with many points and bilinear multiplication",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/shparlinski1992curves.md",
       "rc:relations": [
@@ -5608,7 +5909,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Storjohann (2003) — High-order p-adic lifting and integrality certification",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/storjohann2003highorder.md",
       "rc:relations": [
@@ -5654,7 +5955,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Storjohann (2005) — The shifted number system for fast linear algebra on integer matrices",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/storjohann2005shifted.md",
       "rc:relations": [
@@ -5699,7 +6000,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Strassen (1969) — Sub-cubic matrix multiplication and block inversion",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/strassen1969gaussian.md",
       "rc:relations": [
@@ -5735,7 +6036,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Strassen (1988) — The asymptotic spectrum of tensors",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/strassen1988asymptotic.md",
       "rc:relations": [
@@ -5774,7 +6075,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Tate (1966) — Endomorphisms of abelian varieties over finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/tate1966endomorphisms.md",
       "rc:relations": [
@@ -5810,7 +6111,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Vassilevska Williams (2012) — Multiplying matrices faster than Coppersmith-Winograd",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/vassilevskawilliams2012multiplying.md",
       "rc:relations": [
@@ -5853,7 +6154,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Villard (1997) — Further analysis of Coppersmith's block Wiedemann algorithm",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/villard1997further.md",
       "rc:relations": [
@@ -5892,7 +6193,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Voloch (1988) — A note on elliptic curves over finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/voloch1988cyclic.md",
       "rc:relations": [
@@ -5928,7 +6229,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Waterhouse (1969) — Abelian varieties over finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/waterhouse1969abelian.md",
       "rc:relations": [
@@ -5959,7 +6260,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Wiedemann (1986) — Solving sparse linear equations over finite fields",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/wiedemann1986solving.md",
       "rc:relations": [
@@ -5998,7 +6299,7 @@
           "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84"
         }
       ],
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/zhang2026binarydlog.md",
       "rc:relations": [
@@ -6070,7 +6371,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Zhou, Labahn & Storjohann (2012) — Deterministic O~(m^omega d) polynomial-matrix nullspace bases",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "papers/zhou2012nullspace.md",
       "rc:relations": [
@@ -6116,7 +6417,7 @@
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Submission 322d7551 — Selected-Row Black-Box Reduction (66/5, 4)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "submissions/322d7551.md",
       "rc:relations": [
@@ -6170,11 +6471,69 @@
       ]
     },
     {
+      "@id": "urn:rc:sha256:030274ff7dd5a34ba5bff324d833b1516b8021fe5555fae1897561b78f8deaf5",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Submission 5d94c711 — Las Vegas Fastest Frontier Point (6589/1000, 6)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/5d94c711.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:407f0cab6a26c184b2d79105e049d341a25d353c570eb04f0eb146f664907d3d"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:2bb03b6036bd78d4226629d35e1028c33379cbc1af5ffd9379e5096af529f94c"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:abbd9c2f47bd443c0288c2ba6050633b3880715b757edb711cbc1dd48fc73556"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "unaccepted-lead",
+      "yukon:bounds": [
+        {
+          "@id": "urn:rc:sha256:2bb03b6036bd78d4226629d35e1028c33379cbc1af5ffd9379e5096af529f94c"
+        },
+        {
+          "@id": "urn:rc:sha256:abbd9c2f47bd443c0288c2ba6050633b3880715b757edb711cbc1dd48fc73556"
+        }
+      ],
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "@id": "urn:rc:sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f"
+        }
+      ],
+      "yukon:implements": [
+        {
+          "@id": "urn:rc:sha256:407f0cab6a26c184b2d79105e049d341a25d353c570eb04f0eb146f664907d3d"
+        }
+      ],
+      "yukon:motivates": [
+        {
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
+        }
+      ]
+    },
+    {
       "@id": "urn:rc:sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Submission 6604a380 — Kernel Black-Box Reduction (48309/5000, 4243/500)",
-      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
       "rc:mediaType": "text/markdown",
       "rc:path": "submissions/6604a380.md",
       "rc:relations": [
@@ -6232,12 +6591,132 @@
           "@id": "urn:rc:sha256:cf39cf242b5a546f9874968c3b6e8e3139477888a90580ca3970afba228a341a"
         }
       ]
+    },
+    {
+      "@id": "urn:rc:sha256:a81a2df14009bac9e123c5415a711fb01c42d5542fc173a1f3faebf9f5206ccb",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Submission 80cb3f7b — Las Vegas Lowest-Space Frontier Anchor (8, 4)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/80cb3f7b.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:36b8e023c36cc58f540e99794d3b4db654eb1feef73f30e4ae83986773a40dbf"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "unaccepted-lead",
+      "yukon:bounds": [
+        {
+          "@id": "urn:rc:sha256:36b8e023c36cc58f540e99794d3b4db654eb1feef73f30e4ae83986773a40dbf"
+        }
+      ],
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        }
+      ],
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb"
+        }
+      ],
+      "yukon:implements": [
+        {
+          "@id": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931"
+        }
+      ],
+      "yukon:motivates": [
+        {
+          "@id": "urn:rc:sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:4f0cb8d784567c53ca122b52214e32185846e8e23241a6bb1ce0efbd41f6c5ff",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Submission a812fbf9 — Failed Unconditional (8, 4) Proof (Verifier Output-Token Limit)",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/a812fbf9.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d2f67926222ee41acc58f96291e8e4f32b54e7fc95573f6f56ffd0a341574547"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "unaccepted-lead",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:bf0f3cedf006622d71a4c2d07062d21b3c4d86b49d1ff1eb780b05e8cfdf83fd"
+        },
+        {
+          "@id": "urn:rc:sha256:d50f1071760f4a2fee56f59b1700e073b0d69d509fbbe5e9a608b08980a293da"
+        },
+        {
+          "@id": "urn:rc:sha256:fcb7a8778522d060c04f7086a85f205a743ee3f45f22b2876743ab53d9cd843a"
+        },
+        {
+          "@id": "urn:rc:sha256:d046fd45bd44c944ca4fae3b53f4415c3cfeadb66a0d19e4f288bfe354a71651"
+        },
+        {
+          "@id": "urn:rc:sha256:929a0a593eacaf928722d0676d575ca4d9f230ec0bf1eed3d43c8c7ae7074925"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:d2f67926222ee41acc58f96291e8e4f32b54e7fc95573f6f56ffd0a341574547"
+        }
+      ],
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:55d26965305758bc0a406df2a9984dd0ce606b56460e2c6237e6472fe3bc1931"
+        }
+      ],
+      "yukon:implements": [
+        {
+          "@id": "urn:rc:sha256:7f2b55750a79caa904cd3e81879e774f21f62d111be69f07cc9e069db06ddbeb"
+        }
+      ]
     }
   ],
-  "captured_at": "2026-12-22T09:01:49Z",
-  "challenge": "eigenlabs/binary-field-discrete-log/main",
+  "captured_at": "2026-12-22T11:40:00Z",
+  "challenge": "eigenlabs/binary-field-discrete-log",
   "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-010"
+  "tag": "edition-011"
 }

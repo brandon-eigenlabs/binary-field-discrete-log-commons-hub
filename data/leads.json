@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/binary-field-discrete-log/main",
-  "as_of": "2026-12-22T09:01:49Z",
+  "as_of": "2026-12-22T11:40:00Z",
   "licence": "CC0-1.0",
   "leads": [
     {
@@ -97,7 +97,7 @@
       "title": "Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
       "state": "active-lead",
       "hypothesis": "Following Holindauer's 8 accepted white-box multi-file Las Vegas submissions establishing (7, 5), (34/5, 26/5), (269/40, 211/40), and (6589/1000, 6) via short top-bit binary jumps in the O(q^2)-dimensional returning-operator algebra S and blocked tensor powers (refuting Barrier 2 whenever S > 4 while leaving (8, 4) undefeated at S = 4), two major Las Vegas Pareto gaps remain wide open: Gap A in S in (4, 5), T in (7, 8) via m in (0, 1/2) row-block carry-table jumps (T = 8 - 2m, S = 4 + 2m), and Gap B in S > 6, T < 6.589 via larger space budgets with blocked tensor powers.",
-      "test_protocol": "Completed 378,788/378,788 verified AST 0-float exact assertions across 17 suites: Direction 1 (19,541 PASS, NO-GO), Direction 2 (317,131 PASS, NO-GO), Direction 3 (825 PASS, NO-GO), plus forensic audit of Holindauer's 8 submissions (GPT-6.3 Astra / Codex, 78-min Zhang-only white-box blitz, unresolved Chart-01 c_B caveat). Active probes narrowed to Option A (multi-translation Kummer + LV decoding) and Option B (implicit returning algebra + batched folds).",
+      "test_protocol": "Completed 392,931/392,931 verified AST 0-float exact assertions across 19 suites: Direction 1 (19,541 PASS, NO-GO), Direction 2 (317,131 PASS, NO-GO), Direction 3 (825 PASS, NO-GO), Option A (2,403 PASS, NO-GO), Option B (11,740 PASS, NO-GO), plus forensic audit of Holindauer's 8 submissions (GPT-6.3 Astra / Codex, 78-min Zhang-only white-box blitz, Chart-01 / odd-part P c_B claim refuted by Option B).",
       "proof_or_resource_obligation": "Deliver a 100% self-contained modular multi-file proof under submission/ (<= 65,536 B/file, <= 262,144 B total, zero black-box LV/D/S/R14/K premises, zero unproved AVZ) handling arbitrary bases, n = 1, non-squarefree L, exact order on nonmembership, and joint fixed-tape expectations.",
       "stop_criteria": "Submit live via yukon submit --wait to eigenlabs/binary-field-discrete-log-las-vegas/main as soon as Gap A or Gap B passes all Python verification suites and adversarial review; update Commons Hub after hosted verdict.",
       "cites": [
@@ -199,11 +199,11 @@
     {
       "id": "multi-translation-kummer-and-lv-decoding",
       "title": "Option A: Multi-Translation Char-2 Kummer Polarities & Las Vegas Target Decoding Below q = n",
-      "state": "active-lead",
+      "state": "refuted-negative",
       "hypothesis": "Combining multiple translations m D_0 (or non-multiples / 2-torsion twists) in the Char-2 Kummer Polarity Factorization may break the single-polarity N/2 Q-nullity wall on Pi(F_{q^2}), and unconditional Las Vegas randomized target decoding at q = n^{2/3}-n^{3/4} would unlock plain Dixon (16/3, 8/3) to (6, 3).",
-      "test_protocol": "Active parallel subagent (test_optA_kummer.py): Exp A1 tests stacked multi-translation polarities on live Lang lifts (q=2 d=7 L=127, q=4 d=5 L=31, q=4 d=11); Exp A2 proves exact unconditional Weil/Deligne/Katz Las Vegas target-decoding threshold alpha_min.",
+      "test_protocol": "COMPLETED (2,403/2,403 AST 0-float PASS in test_optA_kummer.py, NO-GO): Proved Trope Characterization Theorem (3-pair split iff D in Theta + T_h; mD_0 leaves trope), Frobenius-power variable blowup for m >= 2, Exact Hermitian-Unital Q-Nullity Formula (q^4+3q^2)/4 verified live on q=2,d=7,L=127 (14/21, nullity 7) and q=4,d=5,L=31 (197/273, nullity 76), failure of all m=1 rescues, and Three-Tier Unconditional Decoding Wall (alpha_min(F_{q^2}) = 1, alpha_min(F_q) = 2 => N >= n^4).",
       "proof_or_resource_obligation": "Prove both rank N-1 mod L on Pi(F_{q^2}) and unconditional polynomial expected-time target decoding at q = n^alpha with alpha < 1.",
-      "stop_criteria": "Promote to Las Vegas proof construction if BOTH Exp A1 and Exp A2 pass; otherwise archive as negative result in Edition 011.",
+      "stop_criteria": "REFUTED in Edition 011 (negatives/option-a-multi-translation-kummer-and-decoding-wall.md); revisit only if an asymmetric higher-genus system simultaneously breaks symmetric-polarity nullity and the Q = Omega~(n^2) decoding floor.",
       "cites": [
         "howe2009jacobians",
         "couveignes2009elliptic",
@@ -222,11 +222,11 @@
     {
       "id": "implicit-returning-algebra-and-batched-folds",
       "title": "Option B: Matrix-Free Returning-Algebra Arithmetic, Odd-Part P Audit & Batched Signed-Fold Matvecs",
-      "state": "active-lead",
+      "state": "refuted-negative",
       "hypothesis": "Avoiding coordinate recovery Phi_l^{-1} and dense Psi via (1) Holindauer's odd-part P mixed-word ambient projections, (2) low displacement/Kronecker rank or batched signed-fold matvec M_i * V in o(q^{2+beta}) for Block Wiedemann mod 2, or (3) implicit mod-2^J representations of d^{-1} mod 2^J could unlock sub-n^8 Las Vegas time without Obstruction 1.",
-      "test_protocol": "Active parallel subagent (test_optB_implicit.py): Exp B1 audits odd mixed-word module P on E_1/F_8 and E_1/F_{16}; Exp B2 measures displacement/Kronecker ranks and batched signed-fold complexity; Exp B3 audits mod-2^J polynomial & short-word implicit chains.",
+      "test_protocol": "COMPLETED (11,740/11,740 AST 0-float PASS in test_optB_implicit.py, NO-GO): Proved Odd-Part Reduction Theorem refuting Holindauer's Chart-01 / odd-part P claim (P_{10} = M_0 S_U rank-1 free, 0/81 smooth; S_{V01} ~= Q x K'_72 multi-shift dim 77 > 73 and unique size-1 orbit blows up with 44/73 entries > 10^{12} + primes 10831, 14449 on GF(16) |G|=20), full Theta(q^2) displacement/Kronecker/Tucker ranks + Block-Wiedemann beta-cancellation, and mod-2^J non-membership & 98.7-100% density without Psi.",
       "proof_or_resource_obligation": "Exhibit an exact O(q^{2+m})-space, o(q^4)-time verified implicit application of B = d^{-1} mod 2^J or batched M_i * V on E_1/F_{16}.",
-      "stop_criteria": "Promote to proof construction if any of Exp B1-B3 beats the q^4 wall on E_1/F_{16}; otherwise close Zhang's returning-algebra framework in Edition 011.",
+      "stop_criteria": "REFUTED in Edition 011 (negatives/option-b-implicit-returning-algebra-and-batched-matvec-wall.md); closes Zhang's four-chart returning-algebra framework for unconditionally beating (8, 4).",
       "cites": [
         "zhang2026binarydlog",
         "bostan2008displacement",

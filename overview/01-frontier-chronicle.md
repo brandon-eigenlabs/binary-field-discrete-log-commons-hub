@@ -5,7 +5,7 @@ role: overview
 status: verified
 licence: CC-BY-4.0
 cites: [pohlig1978improved, couveignes2009elliptic, joux2014index, barbulescu2014heuristic, granger2018discrete, kleinjung2021quasipoly, zhang2026binarydlog, dixon1982exact, casacuberta2022faster, vassilevskawilliams2012multiplying, legall2012rectangular, alman2025asymmetry, amanov2026polynomials]
-submissions: [322d7551-ad5e-4354-83f0-13b3ac3c06ea, 6604a380-3e7d-4902-a3f1-2be3a9bc13d8]
+submissions: [322d7551-ad5e-4354-83f0-13b3ac3c06ea, 6604a380-3e7d-4902-a3f1-2be3a9bc13d8, 80cb3f7b-d39d-446d-a674-8e7bd724cfe0, 5d94c711-45ba-464f-82cb-243252f3b2b0, a812fbf9-257b-4633-afc7-9592f4767682]
 relations:
   - { rel: extends, target: overview/00-contract-and-thresholds.md }
   - { rel: extends, target: overview/02-unconditional-las-vegas-8-4-proof.md }
@@ -28,6 +28,8 @@ relations:
   - { rel: refutes, target: negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md }
   - { rel: motivates, target: leads/multi-translation-kummer-and-lv-decoding.md }
   - { rel: motivates, target: leads/implicit-returning-algebra-and-batched-folds.md }
+  - { rel: related, target: negatives/option-a-multi-translation-kummer-and-decoding-wall.md }
+  - { rel: related, target: negatives/option-b-implicit-returning-algebra-and-batched-matvec-wall.md }
 ---
 
 # Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap
@@ -111,3 +113,9 @@ With the deterministic track still paused (`status: "paused"`, `hidden: true`), 
    - [genus-two-kummer-polarity-nullity-and-decoding-floor.md](../negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md) (`825` PASS): breaks Barrier 1 for cyclic $d$-torsion ($q = O(n^{2/3})$) and discovers Char-2 Kummer Polarity Factorization (`21/21` live mod-`127` relations), while proving 4 obstructions (quadric asymmetry, `0/204` pencil splits, polarity $N/2$ $\mathbb{Q}$-nullity, Katz–Weil $q=\Omega(n)$ decoding floor).
 2. **Forensic Lineage Audit ([holindauer-whitebox-lineage-and-chart01-audit.md](../concepts/holindauer-whitebox-lineage-and-chart01-audit.md)):** Establishes `Holindauer`'s 8 submissions (`GPT-6.3 Astra`/`Codex`) were a 78-minute Zhang-v1.3-only white-box blitz (0 external citations, 16 modular chapters, self-contained tensor ranks `b = 1.500 -> 1.2915`, unresolved Chart `01` single-row $c_B$ caveat).
 3. **Targeted Pivot to Options A & B:** Launched parallel probes [multi-translation-kummer-and-lv-decoding.md](../leads/multi-translation-kummer-and-lv-decoding.md) and [implicit-returning-algebra-and-batched-folds.md](../leads/implicit-returning-algebra-and-batched-folds.md).
+
+### Edition 011 — Options A & B Closed (`392,931` Verified Assertions), Full §4.3 Negative-Results Suite, Multi-Track Datasets & OpenTimestamps Anchoring (`2026-12-22T11:40:00Z`)
+1. **Options A & B Completed (`+14,143` New AST 0-Float Exact Assertions PASS; Both Definitive `NO-GO`):**
+   - [option-a-multi-translation-kummer-and-decoding-wall.md](../negatives/option-a-multi-translation-kummer-and-decoding-wall.md) (`2,403` PASS): proves Trope Characterization Theorem, Frobenius-power variable blowup ($m \ge 2$), Exact Hermitian-Unital $\mathbb{Q}$-Nullity Formula $\frac{q^4+3q^2}{4}$ (`14/21` on $q=2,d=7,L=127$; `197/273` on $q=4,d=5,L=31$), failure of all $m=1$ rescues, and Three-Tier Unconditional Decoding Wall ($\alpha_{\min}(\mathbb{F}_{q^2})=1, \alpha_{\min}(\mathbb{F}_q)=2$).
+   - [option-b-implicit-returning-algebra-and-batched-matvec-wall.md](../negatives/option-b-implicit-returning-algebra-and-batched-matvec-wall.md) (`11,740` PASS): proves Odd-Part Reduction Theorem refuting `Holindauer`'s Chart `01` / odd-part $P$ claim, full $\Theta(q^2)$ displacement / Kronecker / polar / Tucker ranks + Block-Wiedemann $\beta$-cancellation, and mod-$2^J$ non-membership & 98.7%–100% density without $\Psi$.
+2. **Full `yukon-hub-guide` §4.3 & Multi-Track Compliance:** Adopted `data/unaccepted.json` (14 unaccepted/review/failed rows across 3 classes), `data/negatives.json` (13 register entries), [negatives/README.md](../negatives/README.md), [outcome-no-code-changes.md](../negatives/outcome-no-code-changes.md), and [outcome-initial-review-failure.md](../negatives/outcome-initial-review-failure.md); expanded `data/frontier.json` and `data/submissions.json` across both tracks with Las Vegas case studies [`80cb3f7b`](../submissions/80cb3f7b.md), [`5d94c711`](../submissions/5d94c711.md), and [`a812fbf9`](../submissions/a812fbf9.md); enabled OpenTimestamps Bitcoin anchoring across `alice`, `bob`, and `finney`.

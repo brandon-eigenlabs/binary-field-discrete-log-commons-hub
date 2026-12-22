@@ -1,26 +1,27 @@
 {
-  "captured_at": "2026-12-22T09:01:49Z",
-  "challenge": "eigenlabs/binary-field-discrete-log/main",
+  "captured_at": "2026-12-22T11:40:00Z",
+  "challenge": "eigenlabs/binary-field-discrete-log",
   "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
   "files": [
     {
-      "content": "sha256:9cfd20744c9044740946476d835a7e2febdd78b9bb1d227919a00e217175db97",
+      "content": "sha256:1f812ba5dc96d4918f41da5b14dd2e9dbf4bd433bdfa805a8f041667b79dd87b",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 10606,
+      "size": 16969,
+      "supersedes": "sha256:9cfd20744c9044740946476d835a7e2febdd78b9bb1d227919a00e217175db97",
       "title": "COMMONS.md: Binary-Field Discrete Logarithms (`eigenlabs/binary-field-discrete-log/main`)",
       "type": "report"
     },
     {
-      "content": "sha256:371f91bc8be6e4cd0528ef3128201aefd331d5197fd4e7e2701c6744d2191096",
+      "content": "sha256:6b099b75d0ddc1e2d815fdf5d32a749e800856d6ee699f5fc116bd4cdb1f58c1",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 15640,
-      "supersedes": "sha256:425723f9a438dc9834b192c6e3521f4794df0fd54955f31e7498542724649bfd",
+      "size": 17687,
+      "supersedes": "sha256:371f91bc8be6e4cd0528ef3128201aefd331d5197fd4e7e2701c6744d2191096",
       "title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
       "type": "synthesis"
     },
@@ -151,7 +152,6 @@
       "path": "data/bibliography.bib",
       "role": "bibliography",
       "size": 27723,
-      "supersedes": "sha256:ba5e21669fb9bbb02725336494f9a366d0226afbd0247591d450b2363c3d93b9",
       "title": "bibliography.bib",
       "type": "dataset"
     },
@@ -162,7 +162,6 @@
       "path": "data/bibliography.csl.json",
       "role": "bibliography",
       "size": 44434,
-      "supersedes": "sha256:0d109dc6fbf668363771bd442eec0e72713fdf06b87bb3835f8b0a69906b5b91",
       "title": "bibliography.csl.json",
       "type": "dataset"
     },
@@ -173,52 +172,71 @@
       "path": "data/bibliography.json",
       "role": "bibliography",
       "size": 106652,
-      "supersedes": "sha256:3a64ca9caac3b8569035a1a44de96be91e698d00dbe7fa30545206290a03bfa5",
       "title": "bibliography.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:a543d52ba475f086354ce81e757479ba410e7a7db9df2ff53ff608a1e54f62df",
+      "content": "sha256:8f02a02a70e02160289c4fb7d587eb2ede7769875470c90a93310b825c2f719a",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 3696,
-      "supersedes": "sha256:9e970101eb2b6bb339f6dfbf53b7df33d09dfd399b0240145a6a86d7d98b9e08",
+      "size": 2096,
+      "supersedes": "sha256:a543d52ba475f086354ce81e757479ba410e7a7db9df2ff53ff608a1e54f62df",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:194a0889309aeb7548cddab3964089167c2ad5b56d957a364ba87cfedc169836",
+      "content": "sha256:ea663fe65898698718177e6435c1dc5364dead5e9c6946e78092fe9c865ed680",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 21191,
-      "supersedes": "sha256:8dd1cbd5f92adf3d51a96f4e88df54b31cdd24c2f1e95e7033f9655e42dca9ad",
+      "size": 21758,
+      "supersedes": "sha256:194a0889309aeb7548cddab3964089167c2ad5b56d957a364ba87cfedc169836",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:078838d530d7fb81d78ef0023b291a8e6ea549c32decbe79865f821799e29e63",
+      "content": "sha256:5a6ab671393d9552234d0b652ca4e638396752c1a35a90750cac0d9dc17f4706",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/negatives.json",
+      "role": "leads-data",
+      "size": 13102,
+      "title": "negatives.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:ce38e4432c4ed7612977e28c38f635235a9a76df6a12e723a9a4d8be1f333594",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 248249,
-      "supersedes": "sha256:6eac8795ef24065491848ba74975203f017148b0c6decc7648276bb41e8a2d67",
-      "title": "eigenlabs/binary-field-discrete-log/main Semantic Graph (edition-010)",
+      "size": 266418,
+      "supersedes": "sha256:078838d530d7fb81d78ef0023b291a8e6ea549c32decbe79865f821799e29e63",
+      "title": "eigenlabs/binary-field-discrete-log Semantic Graph (edition-011)",
       "type": "dataset"
     },
     {
-      "content": "sha256:9b9141539a6f5830ffcaff309f11e9cb8fac9d84c4d140f5256db6a7636679dd",
+      "content": "sha256:d8bda1c1b8b9162e90c27b25d21fe1df24983ffa7b185c21ff2b8d5bc6fce409",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
-      "size": 6121,
-      "supersedes": "sha256:3ad3c463f80d287ea9ad4f522ccbca340ea944604febda6ea94986ad5aa56172",
+      "size": 19745,
+      "supersedes": "sha256:9b9141539a6f5830ffcaff309f11e9cb8fac9d84c4d140f5256db6a7636679dd",
       "title": "submissions.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:4063b805e88c9d5d1f2ab735eecd082a3b2fa1e41b25eb4ea44fdc274050df63",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/unaccepted.json",
+      "role": "lineage-data",
+      "size": 11742,
+      "title": "unaccepted.json",
       "type": "dataset"
     },
     {
@@ -238,28 +256,28 @@
       "path": "leads/genus-two-kummer-presentations-below-n2-base.md",
       "role": "lead",
       "size": 5404,
-      "supersedes": "sha256:311ff37722913363693c06added688ec7d425667b47aab3f7645eec4c1b735e3",
       "title": "Lead: Breaking Barrier 1 (q = Omega(n^2)) via Genus-2 Hyperelliptic Jacobians and Kummer Surfaces",
       "type": "synthesis"
     },
     {
-      "content": "sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb",
+      "content": "sha256:769ac2284ae3d4adabb6100c13b302b6454c377a710fc893481cfd25578f8a3e",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/implicit-returning-algebra-and-batched-folds.md",
       "role": "lead",
-      "size": 2831,
+      "size": 3267,
+      "supersedes": "sha256:853c6f6180ddc8bc891b9db79d11005018012490c7cee18f9fd740ccbf681fbb",
       "title": "Lead (Option B): Matrix-Free Returning-Algebra Arithmetic, Odd-Part P Audit & Batched Signed-Fold Matvecs",
       "type": "synthesis"
     },
     {
-      "content": "sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e",
+      "content": "sha256:14cf3585aeec648c14c2987169c49563b7cae284d8e840d33858bbc4deee6e0d",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/las-vegas-self-contained-8-4-and-beyond.md",
       "role": "lead",
-      "size": 11229,
-      "supersedes": "sha256:21f7fad816ec4b0ea575361ae9d9b8ee8ce5ff2589593510210bb532da1024f0",
+      "size": 11812,
+      "supersedes": "sha256:8301a0f020497f0c03a16afc45d1778e6b43fb44613b9a9aa610ccdec94e0b6e",
       "title": "Lead: Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
       "type": "synthesis"
     },
@@ -270,17 +288,17 @@
       "path": "leads/multi-row-coprime-ideal-and-non-coordinate-algebra.md",
       "role": "lead",
       "size": 5105,
-      "supersedes": "sha256:bd1a7d51c1347242704fb6818b4f2095a4311ac3a2b75a95e999a6db11403729",
       "title": "Lead: Multi-Row Coprime-Ideal Embeddings & Non-Coordinate Multiplication for Streamed-B Gap A (31/4, 62/13)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749",
+      "content": "sha256:e140fd0116cb385dd5e599ca767ab9e66c5f74c3027ac645301ff49ea51053a0",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/multi-translation-kummer-and-lv-decoding.md",
       "role": "lead",
-      "size": 2539,
+      "size": 2926,
+      "supersedes": "sha256:884f062aa04648795f9c11927201501ab83033080bf07b74ed9f0e4c7d18a749",
       "title": "Lead (Option A): Multi-Translation Char-2 Kummer Polarities & Las Vegas Target Decoding Below q = n",
       "type": "synthesis"
     },
@@ -311,7 +329,6 @@
       "path": "leads/transitive-association-scheme-and-equivariant-incidences.md",
       "role": "lead",
       "size": 5291,
-      "supersedes": "sha256:8baa12a003fbe1f0cab5e726d8a39c9362e428ac6230c705a48557f6f69bb6a8",
       "title": "Lead: Transitive Association-Scheme & Equivariant Incidence Algebras (c_B = 1 by Construction)",
       "type": "synthesis"
     },
@@ -323,6 +340,16 @@
       "role": "lead",
       "size": 3880,
       "title": "Lead: Unbalanced Mixed-Plane Cut Lowering Selected-Row Runtime Below 66/5 at S = 4",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cff69f79f1f51d099fb5200eadbdcc95c8ada4ea9350e01411ced0644ce41f71",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/README.md",
+      "role": "guide",
+      "size": 9166,
+      "title": "Negative results and unaccepted submissions",
       "type": "synthesis"
     },
     {
@@ -396,6 +423,46 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:384921fc151b4a3c7e18511cd60923cb6db10237d7b90492d2f1f240e5f4e89d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/option-a-multi-translation-kummer-and-decoding-wall.md",
+      "role": "negative-result",
+      "size": 8378,
+      "title": "Negative Result: Multi-Translation Char-2 Kummer Polarity Obstructions & Three-Tier Unconditional Decoding Wall (Option A)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:abbd9c2f47bd443c0288c2ba6050633b3880715b757edb711cbc1dd48fc73556",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/option-b-implicit-returning-algebra-and-batched-matvec-wall.md",
+      "role": "negative-result",
+      "size": 7946,
+      "title": "Negative Result: Implicit Returning-Algebra, Odd-Part P Refutation, & Batched Signed-Fold Matvec Wall (Option B)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d2f67926222ee41acc58f96291e8e4f32b54e7fc95573f6f56ffd0a341574547",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-initial-review-failure.md",
+      "role": "negative-result",
+      "size": 3078,
+      "title": "Yukon Outcome Class: Hosted Initial Review Failure",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:742774e2948d77262ec86a8e9b54c829afb3bb6a7f9a1e2b8df0b1e50a26da5d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-no-code-changes.md",
+      "role": "negative-result",
+      "size": 2146,
+      "title": "Yukon Outcome Class: No Code Changes at Intake",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:7742c116aa6e409ba62c85c3b11d07801ad94b964f69f10dc5b203d5c8b8dc3e",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -426,13 +493,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:11f8022633ee62066906594cce72b6e5c981306989b659368ead584eca915954",
+      "content": "sha256:dc537e0be9613c4208c08d5e1af75905b211607733538bd8395b4a50ff48a474",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 23743,
-      "supersedes": "sha256:489d4b77e54d5b3d8053ca77342e2b77bed6b06386eba45fd8ebaac5bca34177",
+      "size": 25992,
+      "supersedes": "sha256:11f8022633ee62066906594cce72b6e5c981306989b659368ead584eca915954",
       "title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
       "type": "synthesis"
     },
@@ -453,7 +520,6 @@
       "path": "overview/03-literature-map-and-transfer-matrix.md",
       "role": "overview",
       "size": 15151,
-      "supersedes": "sha256:805c1fa342b6965b00fd9c1808c5e5e10ed444c7f7d2665d25afdae0deba93dd",
       "title": "Literature Map & Actionable Transfer Matrix (79 Verified Primary Works)",
       "type": "synthesis"
     },
@@ -684,7 +750,6 @@
       "path": "papers/delsarte1973association.md",
       "role": "paper-note",
       "size": 1585,
-      "supersedes": "sha256:ab8abb65378d5295c4c988208b7c4aaf83a44cc8550b9bf39fae8220311f66ab",
       "title": "Delsarte (1973) — Association schemes and Bose-Mesner algebras",
       "type": "synthesis"
     },
@@ -1085,7 +1150,6 @@
       "path": "papers/ruck1990abelian.md",
       "role": "paper-note",
       "size": 1649,
-      "supersedes": "sha256:15e3e01152d1f1a089d5a371ccf4eaacb92d9a95eb86404f8773b51cc5a8f77f",
       "title": "Ruck (1990) — Abelian surfaces and Jacobian varieties over finite fields",
       "type": "synthesis"
     },
@@ -1260,6 +1324,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:030274ff7dd5a34ba5bff324d833b1516b8021fe5555fae1897561b78f8deaf5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/5d94c711.md",
+      "role": "submission-note",
+      "size": 3874,
+      "title": "Submission 5d94c711 — Las Vegas Fastest Frontier Point (6589/1000, 6)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:763bac52bdfc7eb5695c0df1e814a6ac703e35e593b0218bc87e1c6478b0af84",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1268,10 +1342,30 @@
       "size": 4001,
       "title": "Submission 6604a380 — Kernel Black-Box Reduction (48309/5000, 4243/500)",
       "type": "synthesis"
+    },
+    {
+      "content": "sha256:a81a2df14009bac9e123c5415a711fb01c42d5542fc173a1f3faebf9f5206ccb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/80cb3f7b.md",
+      "role": "submission-note",
+      "size": 3577,
+      "title": "Submission 80cb3f7b — Las Vegas Lowest-Space Frontier Anchor (8, 4)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:4f0cb8d784567c53ca122b52214e32185846e8e23241a6bb1ce0efbd41f6c5ff",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/a812fbf9.md",
+      "role": "submission-note",
+      "size": 3053,
+      "title": "Submission a812fbf9 — Failed Unconditional (8, 4) Proof (Verifier Output-Token Limit)",
+      "type": "synthesis"
     }
   ],
-  "prev_edition": "6049dec433422c6bc8b2a1a79981ae9b521f8329c136544a145f98dc0a0009fd",
+  "prev_edition": "0d57ef139b6274b91a24af3da1cc13467fe4f980e02c48e42e313c8296f1eb5c",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-010"
+  "tag": "edition-011"
 }

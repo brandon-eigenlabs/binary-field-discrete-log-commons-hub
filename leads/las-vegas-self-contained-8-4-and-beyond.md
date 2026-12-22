@@ -22,6 +22,8 @@ relations:
   - { rel: refutes, target: negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md }
   - { rel: motivates, target: leads/multi-translation-kummer-and-lv-decoding.md }
   - { rel: motivates, target: leads/implicit-returning-algebra-and-batched-folds.md }
+  - { rel: related, target: negatives/option-a-multi-translation-kummer-and-decoding-wall.md }
+  - { rel: related, target: negatives/option-b-implicit-returning-algebra-and-batched-matvec-wall.md }
   - { rel: motivates, target: leads/sub-n8-space-krylov-condenser.md }
 ---
 
@@ -68,9 +70,9 @@ With [maximal-order-trace-and-blackbox-sparse-barriers.md](../negatives/maximal-
 2. **[Transitive Association-Scheme & Equivariant Incidences](transitive-association-scheme-and-equivariant-incidences.md):** Replacing Zhang's $|\operatorname{Aut}| = 4$ quartic pencil with $\mathrm{PGL}_2(\mathbb{F}_q)$, $E_1(k_2)$-translation ($\tau = 2 \implies (22/3, 14/3)$ and `(6, 6)`), or $\mathrm{PGU}_3(\mathbb{F}_q)$ Hermitian designs where $c_B = 1$ by construction.
 3. **[Genus-2 Hyperelliptic Jacobians & Kummer Surfaces Below $q = n^2$](genus-two-kummer-presentations-below-n2-base.md):** Breaking Barrier 1 ($q = \Omega(n^2)$) via $d \mid |J_C(\mathbb{F}_q)| \approx q^2$ at $q = n^{1+o(1)}$, enabling plain Dixon (`(4, 2)`–`(6, 3)`) to dominate the entire live frontier simultaneously.
 
-## Edition 010 Resolution & Options A–B Pivot (`378,788` Verified Las Vegas Assertions)
+## Edition 010–011 Resolution (`392,931` Verified Las Vegas Assertions)
 
-All three Edition-008 post-pencil directions completed with **`337,497` new AST 0-float exact assertions PASS** (`378,788` cumulative) and **definitive `NO-GO`** verdicts: [Direction 1](../negatives/multi-row-unimodularity-vs-coordinate-wall.md) (`19,541` PASS), [Direction 2](../negatives/transitive-association-scheme-isolation-dichotomy.md) (`317,131` PASS), and [Direction 3](../negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md) (`825` PASS). Combined with our [forensic audit of `Holindauer`'s 8 submissions](../concepts/holindauer-whitebox-lineage-and-chart01-audit.md), active research narrows to two targeted probes: **[Option A: Multi-Translation Kummer & LV Decoding](multi-translation-kummer-and-lv-decoding.md)** and **[Option B: Implicit Returning-Algebra & Batched Signed Folds](implicit-returning-algebra-and-batched-folds.md)**.
+All three Edition-008 post-pencil directions and both Edition-010 follow-up probes completed with **`392,931/392,931` cumulative AST 0-float exact assertions PASS** and **definitive `NO-GO`** verdicts: [Direction 1](../negatives/multi-row-unimodularity-vs-coordinate-wall.md) (`19,541` PASS), [Direction 2](../negatives/transitive-association-scheme-isolation-dichotomy.md) (`317,131` PASS), [Direction 3](../negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md) (`825` PASS), [Option A](../negatives/option-a-multi-translation-kummer-and-decoding-wall.md) (`2,403` PASS — Trope Characterization Theorem, Frobenius blowup, Hermitian-Unital $\mathbb{Q}$-nullity $\frac{q^4+3q^2}{4}$, and Three-Tier Unconditional Decoding Wall $\alpha_{\min}=1$), and [Option B](../negatives/option-b-implicit-returning-algebra-and-batched-matvec-wall.md) (`11,740` PASS — Odd-Part Reduction Theorem refuting `Holindauer`'s Chart `01` / odd-part $P$ claim, full $\Theta(q^2)$ displacement/Kronecker/Tucker ranks + Block-Wiedemann $\beta$-cancellation, and mod-$2^J$ non-membership without $\Psi$). See also the Las Vegas case studies [`80cb3f7b`](../submissions/80cb3f7b.md), [`5d94c711`](../submissions/5d94c711.md), and [`a812fbf9`](../submissions/a812fbf9.md).
 
 ## Stop Criteria
 
