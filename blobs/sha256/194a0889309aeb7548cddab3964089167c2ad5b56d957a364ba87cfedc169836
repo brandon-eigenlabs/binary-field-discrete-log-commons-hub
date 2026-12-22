@@ -1,0 +1,247 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "eigenlabs/binary-field-discrete-log/main",
+  "as_of": "2026-12-22T09:01:49Z",
+  "licence": "CC0-1.0",
+  "leads": [
+    {
+      "id": "continuous-wronskian-schedule-25-over-3",
+      "title": "Continuous Power-of-Two Wronskian Schedule Achieving (127/12, 25/3)",
+      "state": "benchmark-ready",
+      "hypothesis": "Replacing Zhang v1.3's two-step schedule (tau = 0.486) with a continuous power-of-two block count t0(lambda) = Theta(lambda^(1/2) n^(1/6)) anchored at the sharp fixed point tau = 1/3, paired with explicit-kernel Walsh-Hadamard Stage 2 and classical square matrix multiplication omega_Q < 19/8 (Vassilevska Williams 2012), establishes a self-contained strictly non-dominated Pareto point (127/12, 25/3) = (10.5833..., 8.3333...) without citing AVZ arXiv:2610.30054.",
+      "test_protocol": "Completed local verification: (1) 64,644-byte self-contained proof.md and 2-claim submission.json passed pinned llm-verifier@d36b758e87801cb8c8c014d03f8564e29db702af check/intake/experiments and yukon setup; (2) independent Python suite passed 33/33 composite-ring generalized-inverse checks, 14/14 two-extraction composite/prime-power runs, 24/24 Hankel-lifted CRT matches, 284-point E_1(F_256) transfer checks, and 0-float exact Fraction proofs across all 9 space and 14 time terms; (3) two rounds of adversarial referee audit closed 4 critical proof gaps and verified PASS. Live submission awaits server unpause (eigenlabs/binary-field-discrete-log/main was paused and hidden at 2026-12-16T05:02:39Z).",
+      "proof_or_resource_obligation": "Provide a 100% self-contained proof in submission/proof.md (geometric quartic system, CM existence, odd-determinant transfer, Bluestein/carry single-transfer action, folded Wronskian projector over Z/DZ, uniform rational bilinear formula search with denominators < 12c, and fixed-tape accounting) within the 65,536-byte llm-verifier limit and with zero reliance on unproved external preprints.",
+      "stop_criteria": "Submit via yukon submit as soon as eigenlabs/binary-field-discrete-log/main unpauses (target: hosted llm-verifier valid=true with scores [127/12, 25/3]), or adapt for the sister Las Vegas track eigenlabs/binary-field-discrete-log-las-vegas/main launched at 2026-12-16T05:02:03Z.",
+      "cites": [
+        "zhang2026binarydlog",
+        "vassilevskawilliams2012multiplying",
+        "forbes2013wronskian",
+        "jeannerod2018approximant",
+        "harvey2021integer"
+      ],
+      "submissions": [
+        "322d7551-ad5e-4354-83f0-13b3ac3c06ea",
+        "6604a380-3e7d-4902-a3f1-2be3a9bc13d8"
+      ],
+      "concepts": [
+        "two-extraction-folded-wronskian-projector",
+        "block-toeplitz-approximant-generalized-inverse",
+        "odd-determinant-transfer-and-split-rule"
+      ]
+    },
+    {
+      "id": "rectangular-convexity-1445-over-138",
+      "title": "Classical Rectangular FMM Upgrade Achieving (31/3, 25/3) and Bonus (2561/250, 42/5)",
+      "state": "benchmark-ready",
+      "hypothesis": "Unifying Regime 1 around direct-mod-D0 Lemma 7.3 (dropping Regime-1 max time from 21/2 to 61/6) and replacing square-blocked displacement expansion in Regime 2 with stacked rectangular displacement sliced into S_sl = O(c^(1/6)/t0) strips via one fixed uniform rational formula <v^6, v^5, v^6> (r^2 <= v^27, eta_0 <= 9/4 from Le Gall FOCS 2012 Table 1 k in {4/5, 17/20} + Bini 1980 + VW12, zero AVZ) cancels t0 identically in G_* * S_sl = Theta(n^(1/3)) and establishes the self-contained deterministic Pareto point (31/3, 25/3) = (10.3333..., 8.3333...) \u2014 strictly beating (127/12, 25/3) by 0.25 in runtime at unchanged sharp space 25/3 \u2014 plus a bonus second classical point (2561/250, 42/5) at sigma = 2/5.",
+      "test_protocol": "Completed Edition-005 local verification: (1) 65,421-byte single-file self-contained submission/proof.md and 2-claim submission.json (31/3, 25/3) passed pinned llm-verifier@d36b758e87801cb8c8c014d03f8564e29db702af check/intake/experiments; (2) AST 0-float exact Fraction suite passed 17,812/17,812 assertions across Farey-24 grid, all finite n in [4, 200] coprimality/prime bounds, and all 5 rectangular configs; (3) independent adversarial referee audit caught and closed one zero-block column alignment bug in V plus two clarity nits, confirming clean PASS. Live submission awaits server unpause.",
+      "proof_or_resource_obligation": "Maintain single-file submission/proof.md <= 65,536 bytes with zero black-box premises (D, S, R14, K) and zero AVZ dependence; optionally stage (2561/250, 42/5) as a second submission once (31/3, 25/3) lands.",
+      "stop_criteria": "Submit (31/3, 25/3) via yukon submit --track main --no-dependencies immediately upon unpause of eigenlabs/binary-field-discrete-log/main.",
+      "cites": [
+        "zhang2026binarydlog",
+        "vassilevskawilliams2012multiplying",
+        "legall2012rectangular"
+      ],
+      "submissions": [
+        "6604a380-3e7d-4902-a3f1-2be3a9bc13d8"
+      ],
+      "concepts": [
+        "two-extraction-folded-wronskian-projector",
+        "block-toeplitz-approximant-generalized-inverse"
+      ]
+    },
+    {
+      "id": "unbalanced-mixed-plane-cut-below-66-over-5",
+      "title": "Unbalanced Mixed-Plane Cut Lowering Selected-Row Runtime Below 66/5 at S = 4",
+      "state": "proof-obligation",
+      "hypothesis": "In Zhang v1.3 Lemma 14.1 / Corollary 14.2, the equal-tail partition x = 3/5, y = z = 1/5 is suboptimal under AVZ's rectangular exponent formula f(a,b,c) = u + v + max(0, (u+v)w - uv)^2 / (4uvw). Shifting the first cut to x = (2 - 1/sqrt(13))/3 (~0.5742) with y = z = (1 - x)/2 (~0.2129) reduces the single-stream exponent from 13/10 to 1 + (7 + sqrt(13))/36 (~1.2946), lowering total O~(n^4)-space runtime from 66/5 = 13.2 to 40/3 - (5 - sqrt(13))/9 (~13.1784).",
+      "test_protocol": "Verify numerically and symbolically that c1 = 1 + x/2, c2 = 3x/2 + f(1 - 3x/2, y, z), c3 = 1 + z, and table-prep 1 + y are all <= 1.29460 at x = (2 - 1/sqrt(13))/3 while fixing the first x/3 * ell + C_* sqrt(ell) log ell steps preserves O~(Q) = O~(n^4) working space.",
+      "proof_or_resource_obligation": "Because R14 is only granted as a black box at (66/5, 4) in rules.md, realizing ~13.1784 at S = 4 requires proving BOTH the mixed-plane bitstream algorithm AND the AVZ polynomial-degeneration matrix-multiplication theorem (arXiv:2610.30054) self-contained inside submission/proof.md.",
+      "stop_criteria": "Pursue only if a compact, self-contained proof of AVZ Theorem 1.2 (or an alternative classical sub-13/10 selected-row incidence algorithm) fits within the 256 KiB submission budget and passes binary-dlog-validity-v1.",
+      "cites": [
+        "zhang2026binarydlog",
+        "amanov2026polynomials"
+      ],
+      "submissions": [
+        "322d7551-ad5e-4354-83f0-13b3ac3c06ea"
+      ],
+      "concepts": [
+        "two-adic-bitstream-and-mixed-plane-lifts"
+      ]
+    },
+    {
+      "id": "sub-n8-space-krylov-condenser",
+      "title": "Breaking the S = 8 Working-Space Barrier via Matrix-Free Krylov Condensers",
+      "state": "active-lead",
+      "hypothesis": "Every variant of the two-extraction folded Wronskian projector hits an S = 8 wall because storing either the h x h pivot inverse U1^(-1) or the explicit kernel basis Z (c x k_D with k_D lambda_D = O~(n^4)) requires O~(c * k_D * lambda_D) = O~(n^8) working bits (plus O~(n^(8+tau)) for auxiliary panels). A matrix-free 1-parameter Krylov / Wiedemann condenser that streams rows of R F2 without materializing U1^(-1) or c x c panels could open the empty Pareto region S in (4, 8) with T < 13.2.",
+      "test_protocol": "Analyze whether block-Wiedemann / Hankel-structured evaluation of U1^(-1) v or 2-adic streaming with batched low-rank updates (respecting Smith normal form multiplicity bounds) can keep peak live state at O~(n^s) for some s in [5, 7.5] with bit time O~(n^t), t < 13.2.",
+      "proof_or_resource_obligation": "Overcome two structural barriers: (1) determinant-growth/rank-deficiency over non-reduced composite rings Z/DZ where v_ell(det P) = p can occur with corank_F_ell = 1 (blocking naive p-column batching), and (2) avoiding O(h^2 lambda) = O(n^(8+tau)) storage for Schur-complement inverses.",
+      "stop_criteria": "Promote to proof construction if a concrete deterministic schedule achieves (t, s) with s < 8 and t < 13.2 using only classical primitives; otherwise document any newly discovered space-time lower bound as a negative result.",
+      "cites": [
+        "zhang2026binarydlog",
+        "forbes2013wronskian",
+        "jeannerod2018approximant"
+      ],
+      "submissions": [
+        "322d7551-ad5e-4354-83f0-13b3ac3c06ea",
+        "6604a380-3e7d-4902-a3f1-2be3a9bc13d8"
+      ],
+      "concepts": [
+        "two-extraction-folded-wronskian-projector",
+        "two-adic-bitstream-and-mixed-plane-lifts",
+        "odd-determinant-transfer-and-split-rule"
+      ]
+    },
+    {
+      "id": "las-vegas-self-contained-8-4-and-beyond",
+      "title": "Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
+      "state": "active-lead",
+      "hypothesis": "Following Holindauer's 8 accepted white-box multi-file Las Vegas submissions establishing (7, 5), (34/5, 26/5), (269/40, 211/40), and (6589/1000, 6) via short top-bit binary jumps in the O(q^2)-dimensional returning-operator algebra S and blocked tensor powers (refuting Barrier 2 whenever S > 4 while leaving (8, 4) undefeated at S = 4), two major Las Vegas Pareto gaps remain wide open: Gap A in S in (4, 5), T in (7, 8) via m in (0, 1/2) row-block carry-table jumps (T = 8 - 2m, S = 4 + 2m), and Gap B in S > 6, T < 6.589 via larger space budgets with blocked tensor powers.",
+      "test_protocol": "Completed 378,788/378,788 verified AST 0-float exact assertions across 17 suites: Direction 1 (19,541 PASS, NO-GO), Direction 2 (317,131 PASS, NO-GO), Direction 3 (825 PASS, NO-GO), plus forensic audit of Holindauer's 8 submissions (GPT-6.3 Astra / Codex, 78-min Zhang-only white-box blitz, unresolved Chart-01 c_B caveat). Active probes narrowed to Option A (multi-translation Kummer + LV decoding) and Option B (implicit returning algebra + batched folds).",
+      "proof_or_resource_obligation": "Deliver a 100% self-contained modular multi-file proof under submission/ (<= 65,536 B/file, <= 262,144 B total, zero black-box LV/D/S/R14/K premises, zero unproved AVZ) handling arbitrary bases, n = 1, non-squarefree L, exact order on nonmembership, and joint fixed-tape expectations.",
+      "stop_criteria": "Submit live via yukon submit --wait to eigenlabs/binary-field-discrete-log-las-vegas/main as soon as Gap A or Gap B passes all Python verification suites and adversarial review; update Commons Hub after hosted verdict.",
+      "cites": [
+        "zhang2026binarydlog",
+        "harvey2021integer",
+        "jeannerod2018approximant",
+        "pohlig1978improved",
+        "waterhouse1969abelian",
+        "voloch1988cyclic",
+        "vassilevskawilliams2012multiplying",
+        "legall2012rectangular"
+      ],
+      "submissions": [
+        "80cb3f7b-d39d-446d-a674-8e7bd724cfe0",
+        "85c319b6-508f-4ceb-afad-22c623284c26",
+        "1f2584d6-884f-4aa0-a59a-83814be7e9fd",
+        "a29dd095-35a2-43cd-92e8-d6a7b49256c5",
+        "5d94c711-45ba-464f-82cb-243252f3b2b0",
+        "a812fbf9-257b-4633-afc7-9592f4767682",
+        "594a53f3-059e-47ef-898e-1938cff04365"
+      ],
+      "concepts": [
+        "streamed-b-stored-r-gap-a-binary-jumps",
+        "blocked-carry-tables-and-tensor-power-jumps",
+        "folded-polynomial-indicator-and-2adic-las-vegas",
+        "quartic-circle-secant-pairing-mod-l2",
+        "odd-determinant-transfer-and-split-rule"
+      ]
+    },
+    {
+      "id": "multi-row-coprime-ideal-and-non-coordinate-algebra",
+      "title": "Multi-Row Coprime-Ideal Embeddings & Non-Coordinate Multiplication for Streamed-B Gap A (31/4, 62/13)",
+      "state": "refuted-negative",
+      "hypothesis": "Stacking k = O(1) independent rows Phi_{l_1,...,l_k} : O -> (Z^d)^k replaces the single-row principal ideal norm with gcd(Norm(alpha_1),...,Norm(alpha_k)), eliminating all single-row uncontrollable prime obstructions while keeping O(q^2) working space and plugging directly into our audited VW12-only Streamed-B/Stored-R Gap A engine at (31/4, 62/13).",
+      "test_protocol": "COMPLETED (19,541/19,541 AST 0-float PASS in test_dir1_multirow.py): 2-row [L_{x*} | L_{r1}] on O_End is unimodular (D_d = 1, c_B = 1 across ALL primes p >= 2 on GF(8) and GF(16) |G|=12, 20), BUT refuted algorithmically by 4 walls: 79% dense LLL left inverse Psi, 93-94% dense Bezout operators, 80-88% dense O_End tensor (Omega(q^4)), Theta(q^4 log q)-bit m_A(t) (1,254-digit index), Omega(q^5) CRT Krylov, and 0/85 smooth structured functionals (Norm Jump Theorem).",
+      "proof_or_resource_obligation": "Construct an explicit k=O(1)-row cleared bilinear evaluation formula in <= q^(27/8) time with poly(q) clearing factor c_B over Z, then pair with Streamed-B/Stored-R inside a modular multi-file proof.",
+      "stop_criteria": "Submit (31/4, 62/13) live to eigenlabs/binary-field-discrete-log-las-vegas/main if a k-row cleared formula passes GF(16)/GF(32) verification and referee audit; otherwise record as negative and focus on association schemes & genus-2 Kummer.",
+      "cites": [
+        "zhang2026binarydlog",
+        "alder1981algorithmic",
+        "bini1980relations",
+        "vassilevskawilliams2012multiplying",
+        "alman2025asymmetry",
+        "villard1997further",
+        "kedlaya2011fast"
+      ],
+      "submissions": [],
+      "concepts": [
+        "streamed-b-stored-r-gap-a-binary-jumps",
+        "blocked-carry-tables-and-tensor-power-jumps"
+      ]
+    },
+    {
+      "id": "transitive-association-scheme-and-equivariant-incidences",
+      "title": "Transitive Association-Scheme & Equivariant Incidence Algebras (c_B = 1 by Construction)",
+      "state": "refuted-negative",
+      "hypothesis": "Replacing Zhang's |Aut|=4 quartic pencil with a transitive-automorphism incidence system (PGL_2(F_q)-equivariant relations on P^1(F_{q^2}), E_1(F_{q^2})-translation group-algebra relations with tau=2 via 2D Bluestein FFT, or PGU_3(F_q) Hermitian unital designs) yields a Bose-Mesner / Schur-ring operator algebra with exact clearing factor c_B = 1 by construction, unlocking (22/3, 14/3) in Gap A and (6, 6) in Gap B (beating 5d94c711 by 589/1000).",
+      "test_protocol": "COMPLETED (317,131/317,131 AST 0-float PASS in test_dir2_equivariant.py): REFUTED (3/3 NO-GO) by the Transitivity-Isolation Dichotomy: PGL_2(F_q) has no 1D irreps (orbit dim 6, 3, 28) & Joux breaks |Aut|=1/504; E_1(k_2) translation hits Circulant-Rank floor dim ker >= |T_1| + Neron-Severi twist coupling; PGU_3 Hermitian unital has full-rank SNF, exponential q >= 2^{(n-1)/6}, and cube-size wall alpha < 6589/4500.",
+      "proof_or_resource_obligation": "Prove unconditional rank-1 isolation modulo arbitrary unfactored cofactor L (eliminating heuristic rank assumptions of Joux 2014 / BGJT 2014) together with an O~(q^2)-space c_B=1 multiplication algorithm.",
+      "stop_criteria": "Promote to full Las Vegas proof construction if an equivariant c_B=1 system passes certified rank-1 isolation on F_8 and F_16; otherwise archive the exact pairing obstruction as a negative result.",
+      "cites": [
+        "joux2014index",
+        "barbulescu2014heuristic",
+        "granger2018discrete",
+        "zhang2026binarydlog",
+        "alder1981algorithmic",
+        "strassen1988asymptotic"
+      ],
+      "submissions": [],
+      "concepts": [
+        "streamed-b-stored-r-gap-a-binary-jumps",
+        "quartic-circle-secant-pairing-mod-l2"
+      ]
+    },
+    {
+      "id": "genus-two-kummer-presentations-below-n2-base",
+      "title": "Breaking Barrier 1 (q = Omega(n^2)) via Genus-2 Hyperelliptic Jacobians and Kummer Surfaces",
+      "state": "refuted-negative",
+      "hypothesis": "Replacing genus-1 E_1(F_q) (where Waterhouse's Hasse interval 4 sqrt(q) > 4d forces q = Omega(n^2)) with a genus-2 hyperelliptic Jacobian J_C(F_q) (order ~ q^2, Weil interval width Theta(q^(3/2))) admits cyclic d=2n torsion already at q = n^(1+o(1)) (or q = n^(2/3+o(1))). Any certified N = Theta(q^2) linear system on the quartic Kummer surface K_C in P^3(F_q) immediately breaks BOTH S < 4 and T < 6.589 using plain Dixon 2-adic lifting ((4, 2) at q=n; (6, 3) at q=n^(3/2)) without needing Obstruction 1 at all.",
+      "test_protocol": "COMPLETED (825/825 AST 0-float PASS in test_dir3_kummer.py): broke Barrier 1 for cyclic d-torsion (q = O(n^{2/3})) & discovered Char-2 Kummer Polarity Factorization (353/353 pts; 21/21 mod-127 live Lang-lift relations), BUT refuted for single-translation/deterministic decoding by 4 obstructions: (2,3)/(3,3) quadric failure, 0/204 Hermitian k-planes containing Theta_D, polarity half-space Q-nullity q^2(q^2+1)/2 (zero rank drop mod L), and Katz-Weil / Zhang Thm 3.2 decoding floor (q = Omega(n) over F_{q^2} => N = q^4 >= n^4).",
+      "proof_or_resource_obligation": "Prove deterministic/Las-Vegas existence of a binary genus-2 curve with cyclic d-torsion at q = o(n^2), rigorous trace interpolation, and a certified N = O(q^2) linear system isolating common-unit scaled logarithms modulo L.",
+      "stop_criteria": "Promote to full proof construction if a genus-2 Kummer / abelian relation system certifies rank-1 recovery at q = n^(3/2) or smaller; otherwise document the exact higher-genus pairing obstruction.",
+      "cites": [
+        "couveignes2009elliptic",
+        "kleinjung2021quasipoly",
+        "waterhouse1969abelian",
+        "voloch1988cyclic",
+        "zhang2026binarydlog",
+        "dixon1982exact",
+        "storjohann2005shifted",
+        "casacuberta2022faster"
+      ],
+      "submissions": [],
+      "concepts": [
+        "elliptic-presentation-and-cm-existence",
+        "two-round-trace-interpolation"
+      ]
+    },
+    {
+      "id": "multi-translation-kummer-and-lv-decoding",
+      "title": "Option A: Multi-Translation Char-2 Kummer Polarities & Las Vegas Target Decoding Below q = n",
+      "state": "active-lead",
+      "hypothesis": "Combining multiple translations m D_0 (or non-multiples / 2-torsion twists) in the Char-2 Kummer Polarity Factorization may break the single-polarity N/2 Q-nullity wall on Pi(F_{q^2}), and unconditional Las Vegas randomized target decoding at q = n^{2/3}-n^{3/4} would unlock plain Dixon (16/3, 8/3) to (6, 3).",
+      "test_protocol": "Active parallel subagent (test_optA_kummer.py): Exp A1 tests stacked multi-translation polarities on live Lang lifts (q=2 d=7 L=127, q=4 d=5 L=31, q=4 d=11); Exp A2 proves exact unconditional Weil/Deligne/Katz Las Vegas target-decoding threshold alpha_min.",
+      "proof_or_resource_obligation": "Prove both rank N-1 mod L on Pi(F_{q^2}) and unconditional polynomial expected-time target decoding at q = n^alpha with alpha < 1.",
+      "stop_criteria": "Promote to Las Vegas proof construction if BOTH Exp A1 and Exp A2 pass; otherwise archive as negative result in Edition 011.",
+      "cites": [
+        "howe2009jacobians",
+        "couveignes2009elliptic",
+        "couveignes2013fast",
+        "gonzalezhernandez2026kummer",
+        "dixon1982exact",
+        "lido2026provably",
+        "zhang2026binarydlog"
+      ],
+      "submissions": [],
+      "concepts": [
+        "elliptic-presentation-and-cm-existence",
+        "two-round-trace-interpolation"
+      ]
+    },
+    {
+      "id": "implicit-returning-algebra-and-batched-folds",
+      "title": "Option B: Matrix-Free Returning-Algebra Arithmetic, Odd-Part P Audit & Batched Signed-Fold Matvecs",
+      "state": "active-lead",
+      "hypothesis": "Avoiding coordinate recovery Phi_l^{-1} and dense Psi via (1) Holindauer's odd-part P mixed-word ambient projections, (2) low displacement/Kronecker rank or batched signed-fold matvec M_i * V in o(q^{2+beta}) for Block Wiedemann mod 2, or (3) implicit mod-2^J representations of d^{-1} mod 2^J could unlock sub-n^8 Las Vegas time without Obstruction 1.",
+      "test_protocol": "Active parallel subagent (test_optB_implicit.py): Exp B1 audits odd mixed-word module P on E_1/F_8 and E_1/F_{16}; Exp B2 measures displacement/Kronecker ranks and batched signed-fold complexity; Exp B3 audits mod-2^J polynomial & short-word implicit chains.",
+      "proof_or_resource_obligation": "Exhibit an exact O(q^{2+m})-space, o(q^4)-time verified implicit application of B = d^{-1} mod 2^J or batched M_i * V on E_1/F_{16}.",
+      "stop_criteria": "Promote to proof construction if any of Exp B1-B3 beats the q^4 wall on E_1/F_{16}; otherwise close Zhang's returning-algebra framework in Edition 011.",
+      "cites": [
+        "zhang2026binarydlog",
+        "bostan2008displacement",
+        "kailath1979displacement",
+        "bostan2003tellegen",
+        "coppersmith1994solving",
+        "kaltofen2005determinants",
+        "legall2012rectangular",
+        "alman2025asymmetry"
+      ],
+      "submissions": [],
+      "concepts": [
+        "streamed-b-stored-r-gap-a-binary-jumps",
+        "holindauer-whitebox-lineage-and-chart01-audit"
+      ]
+    }
+  ]
+}

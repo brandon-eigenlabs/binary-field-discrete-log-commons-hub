@@ -1,0 +1,883 @@
+@unpublished{zhang2026binarydlog,
+  author = {Zhang, Kaiyi},
+  title = {A deterministic polynomial-time algorithm for discrete logarithms in binary fields},
+  year = {2026},
+  month = dec,
+  note = {Preprint v1.3, Tsinghua University, 16 December 2026, commit 50ed6776ed8af0c3823a7fe0f94edb66f8f244a2 in kzoacn/math},
+  url = {https://github.com/kzoacn/math/blob/50ed6776ed8af0c3823a7fe0f94edb66f8f244a2/preprints/A-deterministic-polynomial-time-algorithm-for-discrete-logarithms-in-binary-fields-December-14-2026/paper.pdf}
+}
+
+@article{kleinjung2021quasipoly,
+  author = {Kleinjung, Thorsten and Wesolowski, Benjamin},
+  title = {Discrete logarithms in quasi-polynomial time in finite fields of fixed characteristic},
+  journal = {Journal of the American Mathematical Society},
+  volume = {35},
+  number = {2},
+  pages = {581--624},
+  year = {2022},
+  doi = {10.1090/jams/985},
+  eprint = {1906.10668},
+  archivePrefix = {arXiv}
+}
+
+@article{waterhouse1969abelian,
+  author = {Waterhouse, William C.},
+  title = {Abelian varieties over finite fields},
+  journal = {Annales scientifiques de l'\'Ecole Normale Sup\'erieure},
+  series = {4},
+  volume = {2},
+  number = {4},
+  pages = {521--560},
+  year = {1969},
+  doi = {10.24033/asens.1183}
+}
+
+@article{voloch1988cyclic,
+  author = {Voloch, Jos\'e Felipe},
+  title = {A note on elliptic curves over finite fields},
+  journal = {Bulletin de la Soci\'et\'e Math\'ematique de France},
+  volume = {116},
+  number = {4},
+  pages = {455--458},
+  year = {1988},
+  doi = {10.24033/bsmf.2107}
+}
+
+@inproceedings{vassilevskawilliams2012multiplying,
+  author = {Vassilevska Williams, Virginia},
+  title = {Multiplying matrices faster than Coppersmith--Winograd},
+  booktitle = {Proceedings of the 44th Annual ACM Symposium on Theory of Computing (STOC 2012)},
+  pages = {887--898},
+  year = {2012},
+  publisher = {ACM},
+  doi = {10.1145/2213977.2214056}
+}
+
+@inproceedings{legall2012rectangular,
+  author = {Le Gall, Fran\c{c}ois},
+  title = {Faster algorithms for rectangular matrix multiplication},
+  booktitle = {Proceedings of the 53rd Annual IEEE Symposium on Foundations of Computer Science (FOCS 2012)},
+  pages = {514--523},
+  year = {2012},
+  publisher = {IEEE},
+  doi = {10.1109/FOCS.2012.80},
+  eprint = {1204.1111},
+  archivePrefix = {arXiv}
+}
+
+@misc{amanov2026polynomials,
+  author = {Amanov, Alimzhan and van den Berg, Maxim and Zuiddam, Jeroen},
+  title = {Multiplying matrices via polynomials: exposition and barriers},
+  year = {2026},
+  month = oct,
+  eprint = {2610.30054},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2610.30054}
+}
+
+@inproceedings{forbes2013wronskian,
+  author = {Forbes, Michael A. and Shpilka, Amir},
+  title = {Explicit {Noether} normalization for simultaneous conjugation via polynomial identity testing},
+  booktitle = {Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques (APPROX-RANDOM 2013)},
+  series = {Lecture Notes in Computer Science},
+  volume = {8096},
+  pages = {527--542},
+  year = {2013},
+  publisher = {Springer},
+  doi = {10.1007/978-3-642-40328-6_37},
+  eprint = {1303.0084},
+  archivePrefix = {arXiv}
+}
+
+@article{jeannerod2018approximant,
+  author = {Jeannerod, Claude-Pierre and Neiger, Vincent and Villard, Gilles},
+  title = {Fast computation of approximant bases in canonical form},
+  journal = {Journal of Symbolic Computation},
+  volume = {98},
+  pages = {192--224},
+  year = {2020},
+  doi = {10.1016/j.jsc.2019.07.011},
+  eprint = {1801.04553},
+  archivePrefix = {arXiv}
+}
+
+@article{pohlig1978improved,
+  author = {Pohlig, Stephen C. and Hellman, Martin E.},
+  title = {An improved algorithm for computing logarithms over {GF($p$)} and its cryptographic significance},
+  journal = {IEEE Transactions on Information Theory},
+  volume = {24},
+  number = {1},
+  pages = {106--110},
+  year = {1978},
+  doi = {10.1109/TIT.1978.1055817}
+}
+
+@article{harvey2021integer,
+  author = {Harvey, David and van der Hoeven, Joris},
+  title = {Integer multiplication in time {$O(n \log n)$}},
+  journal = {Annals of Mathematics},
+  volume = {193},
+  number = {2},
+  pages = {563--617},
+  year = {2021},
+  doi = {10.4007/annals.2021.193.2.4}
+}
+
+@article{couveignes2009elliptic,
+  author = {Couveignes, Jean-Marc and Lercier, Reynald},
+  title = {Elliptic periods for finite fields},
+  journal = {Finite Fields and Their Applications},
+  volume = {15},
+  number = {1},
+  pages = {1--22},
+  year = {2009},
+  doi = {10.1016/j.ffa.2008.07.004}
+}
+
+@inproceedings{joux2014index,
+  author = {Joux, Antoine},
+  title = {A new index calculus algorithm with complexity L(1/4+o(1)) in small characteristic},
+  booktitle = {Selected Areas in Cryptography -- SAC 2013},
+  series = {Lecture Notes in Computer Science},
+  volume = {8282},
+  pages = {355--379},
+  publisher = {Springer},
+  year = {2014},
+  doi = {10.1007/978-3-642-54116-2_21}
+}
+
+@inproceedings{barbulescu2014heuristic,
+  author = {Barbulescu, Razvan and Gaudry, Pierrick and Joux, Antoine and Thom{\'e}, Emmanuel},
+  title = {A heuristic quasi-polynomial algorithm for discrete logarithm in finite fields of small characteristic},
+  booktitle = {Advances in Cryptology -- EUROCRYPT 2014},
+  series = {Lecture Notes in Computer Science},
+  volume = {8441},
+  pages = {1--16},
+  publisher = {Springer},
+  year = {2014},
+  doi = {10.1007/978-3-642-55220-5_1}
+}
+
+@article{granger2018discrete,
+  author = {Granger, Robert and Kleinjung, Thorsten and Zumbr{\"a}gel, Jens},
+  title = {On the discrete logarithm problem in finite fields of fixed characteristic},
+  journal = {Transactions of the American Mathematical Society},
+  volume = {370},
+  number = {5},
+  pages = {3129--3145},
+  year = {2018},
+  doi = {10.1090/tran/7027}
+}
+
+@article{dixon1982exact,
+  author = {Dixon, John D.},
+  title = {Exact solution of linear equations using p-adic expansions},
+  journal = {Numerische Mathematik},
+  volume = {40},
+  number = {1},
+  pages = {137--141},
+  year = {1982},
+  doi = {10.1007/BF01459082}
+}
+
+@article{wiedemann1986solving,
+  author = {Wiedemann, Douglas H.},
+  title = {Solving sparse linear equations over finite fields},
+  journal = {IEEE Transactions on Information Theory},
+  volume = {32},
+  number = {1},
+  pages = {54--62},
+  year = {1986},
+  doi = {10.1109/TIT.1986.1057137}
+}
+
+@article{coppersmith1994solving,
+  author = {Coppersmith, Don},
+  title = {Solving homogeneous linear equations over GF(2) via block Wiedemann algorithm},
+  journal = {Mathematics of Computation},
+  volume = {62},
+  number = {205},
+  pages = {333--350},
+  year = {1994},
+  doi = {10.2307/2153413}
+}
+
+@article{kaltofen1995analysis,
+  author = {Kaltofen, Erich},
+  title = {Analysis of Coppersmith's block Wiedemann algorithm for the parallel solution of sparse linear systems},
+  journal = {Mathematics of Computation},
+  volume = {64},
+  number = {210},
+  pages = {777--806},
+  year = {1995},
+  doi = {10.1090/S0025-5718-1995-1287668-3}
+}
+
+@inproceedings{villard1997further,
+  author = {Villard, Gilles},
+  title = {Further analysis of Coppersmith's block Wiedemann algorithm for the solution of sparse linear systems},
+  booktitle = {Proceedings of the 1997 International Symposium on Symbolic and Algebraic Computation (ISSAC '97)},
+  pages = {32--39},
+  publisher = {ACM},
+  year = {1997},
+  doi = {10.1145/258726.258741}
+}
+
+@article{storjohann2005shifted,
+  author = {Storjohann, Arne},
+  title = {The shifted number system for fast linear algebra on integer matrices},
+  journal = {Journal of Complexity},
+  volume = {21},
+  number = {4},
+  pages = {609--650},
+  year = {2005},
+  doi = {10.1016/j.jco.2005.04.002}
+}
+
+@inproceedings{eberly2006sparse,
+  author = {Eberly, Wayne and Giesbrecht, Mark and Giorgi, Pascal and Storjohann, Arne and Villard, Gilles},
+  title = {Solving sparse rational linear systems},
+  booktitle = {Proceedings of the 2006 International Symposium on Symbolic and Algebraic Computation (ISSAC 2006)},
+  pages = {63--70},
+  publisher = {ACM},
+  year = {2006},
+  doi = {10.1145/1145768.1145785},
+  eprint = {cs/0603082},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{eberly2007faster,
+  author = {Eberly, Wayne and Giesbrecht, Mark and Giorgi, Pascal and Storjohann, Arne and Villard, Gilles},
+  title = {Faster inversion and other black box matrix computations using efficient block projections},
+  booktitle = {Proceedings of the 2007 International Symposium on Symbolic and Algebraic Computation (ISSAC '07)},
+  pages = {143--150},
+  publisher = {ACM},
+  year = {2007},
+  doi = {10.1145/1277548.1277569},
+  eprint = {cs/0701188},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{peng2021solving,
+  author = {Peng, Richard and Vempala, Santosh},
+  title = {Solving sparse linear systems faster than matrix multiplication},
+  booktitle = {Proceedings of the 2021 ACM-SIAM Symposium on Discrete Algorithms (SODA 2021)},
+  pages = {504--521},
+  publisher = {SIAM},
+  year = {2021},
+  doi = {10.1137/1.9781611976465.31},
+  eprint = {2007.10254},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{casacuberta2022faster,
+  author = {Casacuberta, S{\'i}lvia and Kyng, Rasmus},
+  title = {Faster sparse matrix inversion and rank computation in finite fields},
+  booktitle = {13th Innovations in Theoretical Computer Science Conference (ITCS 2022)},
+  year = {2022},
+  eprint = {2106.09830},
+  archivePrefix = {arXiv}
+}
+
+@article{bini1980relations,
+  author = {Bini, Dario},
+  title = {Relations between exact and approximate bilinear algorithms. Applications},
+  journal = {Calcolo},
+  volume = {17},
+  number = {1},
+  pages = {87--97},
+  year = {1980},
+  doi = {10.1007/BF02575865}
+}
+
+@article{alder1981algorithmic,
+  author = {Alder, Antonio and Strassen, Volker},
+  title = {On the algorithmic complexity of associative algebras},
+  journal = {Theoretical Computer Science},
+  volume = {15},
+  number = {2},
+  pages = {201--211},
+  year = {1981},
+  doi = {10.1016/0304-3975(81)90117-7}
+}
+
+@article{strassen1988asymptotic,
+  author = {Strassen, Volker},
+  title = {The asymptotic spectrum of tensors},
+  journal = {Journal f{\"u}r die reine und angewandte Mathematik},
+  volume = {384},
+  pages = {102--152},
+  year = {1988},
+  doi = {10.1515/crll.1988.384.102}
+}
+
+@inproceedings{legall2018improved,
+  author = {Le Gall, Fran{\c{c}}ois and Urrutia, Florent},
+  title = {Improved rectangular matrix multiplication using powers of the Coppersmith-Winograd tensor},
+  booktitle = {Proceedings of the Twenty-Ninth Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2018)},
+  pages = {1029--1046},
+  publisher = {SIAM},
+  year = {2018},
+  doi = {10.1137/1.9781611975031.67},
+  eprint = {1708.05622},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{alman2025asymmetry,
+  author = {Alman, Josh and Duan, Ran and Vassilevska Williams, Virginia and Xu, Yinzhan and Xu, Zixuan and Zhou, Renfei},
+  title = {More asymmetry yields faster matrix multiplication},
+  booktitle = {Proceedings of the 2025 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2025)},
+  pages = {2005--2039},
+  publisher = {SIAM},
+  year = {2025},
+  doi = {10.1137/1.9781611978322.63},
+  eprint = {2404.16349},
+  archivePrefix = {arXiv}
+}
+
+@article{kedlaya2011fast,
+  author = {Kedlaya, Kiran S. and Umans, Christopher},
+  title = {Fast polynomial factorization and modular composition},
+  journal = {SIAM Journal on Computing},
+  volume = {40},
+  number = {6},
+  pages = {1767--1802},
+  year = {2011},
+  doi = {10.1137/08073408X}
+}
+
+@article{coppersmith1984fast,
+  author = {Coppersmith, Don},
+  title = {Fast evaluation of logarithms in fields of characteristic two},
+  journal = {IEEE Transactions on Information Theory},
+  volume = {IT-30},
+  number = {4},
+  pages = {587--594},
+  year = {1984},
+  doi = {10.1109/TIT.1984.1056941}
+}
+
+@article{adleman1999ffs,
+  author = {Adleman, Leonard M. and Huang, Ming-Deh},
+  title = {Function field sieve method for discrete logarithms over finite fields},
+  journal = {Information and Computation},
+  volume = {151},
+  number = {1-2},
+  pages = {5--16},
+  year = {1999},
+  doi = {10.1006/inco.1998.2761}
+}
+
+@incollection{couveignes2008galois,
+  author = {Couveignes, Jean-Marc and Lercier, Reynald},
+  title = {Galois invariant smoothness basis},
+  booktitle = {Algebraic Geometry and Its Applications: Dedicated to Gilles Lachaud on His 60th Birthday},
+  series = {Series on Number Theory and Its Applications},
+  volume = {5},
+  pages = {142--167},
+  publisher = {World Scientific},
+  year = {2008},
+  doi = {10.1142/6761},
+  eprint = {0802.0282},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{gologlu2013ffs,
+  author = {G{\"o}lo{\u{g}}lu, Faruk and Granger, Robert and McGuire, Gary and Zumbr{\"a}gel, Jens},
+  title = {On the Function Field Sieve and the Impact of Higher Splitting Probabilities: Application to Discrete Logarithms in F_{2^{1971}} and F_{2^{3164}}},
+  booktitle = {Advances in Cryptology -- CRYPTO 2013},
+  series = {Lecture Notes in Computer Science},
+  volume = {8043},
+  pages = {109--128},
+  publisher = {Springer},
+  year = {2013},
+  doi = {10.1007/978-3-642-40084-1_7}
+}
+
+@inproceedings{granger2014breaking,
+  author = {Granger, Robert and Kleinjung, Thorsten and Zumbr{\"a}gel, Jens},
+  title = {Breaking '128-bit Secure' Supersingular Binary Curves (or how to solve discrete logarithms in F_{2^{4*1223}} and F_{2^{12*367}})},
+  booktitle = {Advances in Cryptology -- CRYPTO 2014},
+  series = {Lecture Notes in Computer Science},
+  volume = {8617},
+  pages = {126--145},
+  publisher = {Springer},
+  year = {2014},
+  doi = {10.1007/978-3-662-44381-1_8},
+  note = {IACR Cryptology ePrint Archive 2014/119}
+}
+
+@article{cheng2014traps,
+  author = {Cheng, Qi and Wan, Daqing and Zhuang, Jincheng},
+  title = {Traps to the BGJT-Algorithm for Discrete Logarithms},
+  journal = {LMS Journal of Computation and Mathematics},
+  volume = {17},
+  number = {A},
+  pages = {218--229},
+  year = {2014},
+  doi = {10.1112/s1461157014000242},
+  eprint = {1310.5124},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{joux2014precomputation,
+  author = {Joux, Antoine and Pierrot, C{\'e}cile},
+  title = {Improving the Polynomial Time Precomputation of Frobenius Representation Discrete Logarithm Algorithms - Simplified Setting for Small Characteristic Finite Fields},
+  booktitle = {Advances in Cryptology -- ASIACRYPT 2014},
+  series = {Lecture Notes in Computer Science},
+  volume = {8873},
+  pages = {378--397},
+  publisher = {Springer},
+  year = {2014},
+  doi = {10.1007/978-3-662-45611-8_20}
+}
+
+@incollection{joux2016nearly,
+  author = {Joux, Antoine and Pierrot, C{\'e}cile},
+  title = {Nearly sparse linear algebra and application to discrete logarithms computations},
+  booktitle = {Contemporary Developments in Finite Fields and Applications},
+  pages = {119--144},
+  publisher = {World Scientific},
+  year = {2016},
+  doi = {10.1142/9789814719261_0008}
+}
+
+@article{lido2026provably,
+  author = {Lido, Guido},
+  title = {A provably quasi-polynomial algorithm for the discrete logarithm problem in finite fields of small characteristic},
+  journal = {Finite Fields and Their Applications},
+  volume = {111},
+  pages = {102753},
+  year = {2026},
+  doi = {10.1016/j.ffa.2025.102753},
+  eprint = {2206.10327},
+  archivePrefix = {arXiv}
+}
+
+@article{couveignes2013fast,
+  author = {Couveignes, Jean-Marc and Lercier, Reynald},
+  title = {Fast construction of irreducible polynomials over finite fields},
+  journal = {Israel Journal of Mathematics},
+  volume = {194},
+  number = {1},
+  pages = {77--105},
+  year = {2013},
+  doi = {10.1007/s11856-012-0070-8},
+  eprint = {0905.1642},
+  archivePrefix = {arXiv}
+}
+
+@article{tate1966endomorphisms,
+  author = {Tate, John},
+  title = {Endomorphisms of abelian varieties over finite fields},
+  journal = {Inventiones mathematicae},
+  volume = {2},
+  pages = {134--144},
+  year = {1966},
+  doi = {10.1007/BF01404549}
+}
+
+@article{honda1968isogeny,
+  author = {Honda, Taira},
+  title = {Isogeny classes of abelian varieties over finite fields},
+  journal = {Journal of the Mathematical Society of Japan},
+  volume = {20},
+  number = {1-2},
+  pages = {83--95},
+  year = {1968},
+  doi = {10.2969/jmsj/02010083}
+}
+
+@article{ruck1990abelian,
+  author = {R{\"u}ck, Hans-Georg},
+  title = {Abelian surfaces and Jacobian varieties over finite fields},
+  journal = {Compositio Mathematica},
+  volume = {76},
+  number = {3},
+  pages = {351--366},
+  year = {1990},
+  url = {https://www.numdam.org/item?id=CM_1990__76_3_351_0}
+}
+
+@article{maisner2002abelian,
+  author = {Maisner, Daniel and Nart, Enric},
+  title = {Abelian surfaces over finite fields as Jacobians},
+  journal = {Experimental Mathematics},
+  volume = {11},
+  number = {3},
+  pages = {321--337},
+  year = {2002},
+  doi = {10.1080/10586458.2002.10504478}
+}
+
+@article{howe2009jacobians,
+  author = {Howe, Everett W. and Nart, Enric and Ritzenthaler, Christophe},
+  title = {Jacobians in isogeny classes of abelian surfaces over finite fields},
+  journal = {Annales de l'Institut Fourier},
+  volume = {59},
+  number = {1},
+  pages = {239--289},
+  year = {2009},
+  doi = {10.5802/aif.2430},
+  eprint = {math/0607515},
+  archivePrefix = {arXiv}
+}
+
+@article{cantor1987jacobian,
+  author = {Cantor, David G.},
+  title = {Computing in the Jacobian of a hyperelliptic curve},
+  journal = {Mathematics of Computation},
+  volume = {48},
+  number = {177},
+  pages = {95--101},
+  year = {1987},
+  doi = {10.1090/S0025-5718-1987-0866101-0}
+}
+
+@article{koblitz1989hyperelliptic,
+  author = {Koblitz, Neal},
+  title = {Hyperelliptic cryptosystems},
+  journal = {Journal of Cryptology},
+  volume = {1},
+  number = {3},
+  pages = {139--150},
+  year = {1989},
+  doi = {10.1007/BF02252872}
+}
+
+@inproceedings{gaudry2000hyperelliptic,
+  author = {Gaudry, Pierrick},
+  title = {An algorithm for solving the discrete log problem on hyperelliptic curves},
+  booktitle = {Advances in Cryptology -- EUROCRYPT 2000},
+  series = {Lecture Notes in Computer Science},
+  volume = {1807},
+  pages = {19--34},
+  publisher = {Springer},
+  year = {2000},
+  doi = {10.1007/3-540-45539-6_2}
+}
+
+@article{enge2002general,
+  author = {Enge, Andreas and Gaudry, Pierrick},
+  title = {A general framework for subexponential discrete logarithm algorithms},
+  journal = {Acta Arithmetica},
+  volume = {102},
+  number = {1},
+  pages = {83--103},
+  year = {2002},
+  doi = {10.4064/aa102-1-6}
+}
+
+@article{gaudry2007theta,
+  author = {Gaudry, Pierrick},
+  title = {Fast genus 2 arithmetic based on theta functions},
+  journal = {Journal of Mathematical Cryptology},
+  volume = {1},
+  number = {3},
+  pages = {243--265},
+  year = {2007},
+  doi = {10.1515/JMC.2007.013}
+}
+
+@article{cosset2015isogenies,
+  author = {Cosset, Romain and Robert, Damien},
+  title = {Computing (l, l)-isogenies in polynomial time on Jacobians of genus 2 curves},
+  journal = {Mathematics of Computation},
+  volume = {84},
+  number = {294},
+  pages = {1953--1975},
+  year = {2015},
+  doi = {10.1090/S0025-5718-2014-02899-8}
+}
+
+@article{gonzalezhernandez2026kummer,
+  author = {Gonzalez-Hernandez, Alvaro},
+  title = {Explicit desingularisation of Kummer surfaces in characteristic two via specialisation},
+  journal = {Journal of Symbolic Computation},
+  volume = {135},
+  pages = {102541},
+  year = {2026},
+  doi = {10.1016/j.jsc.2025.102541},
+  eprint = {2409.04532},
+  archivePrefix = {arXiv}
+}
+
+@article{diem2011elliptic,
+  author = {Diem, Claus},
+  title = {On the discrete logarithm problem in elliptic curves},
+  journal = {Compositio Mathematica},
+  volume = {147},
+  number = {1},
+  pages = {75--104},
+  year = {2011},
+  doi = {10.1112/S0010437X10005075}
+}
+
+@article{schoof1985elliptic,
+  author = {Schoof, Ren{\'e}},
+  title = {Elliptic curves over finite fields and the computation of square roots mod p},
+  journal = {Mathematics of Computation},
+  volume = {44},
+  number = {170},
+  pages = {483--494},
+  year = {1985},
+  doi = {10.1090/S0025-5718-1985-0777280-6}
+}
+
+@article{pila1990frobenius,
+  author = {Pila, Jonathan},
+  title = {Frobenius maps of abelian varieties and finding roots of unity in finite fields},
+  journal = {Mathematics of Computation},
+  volume = {55},
+  number = {192},
+  pages = {745--763},
+  year = {1990},
+  doi = {10.1090/S0025-5718-1990-1035941-X}
+}
+
+@article{denef2006kedlaya,
+  author = {Denef, Jan and Vercauteren, Frederik},
+  title = {An extension of Kedlaya's algorithm for hyperelliptic curves in characteristic 2},
+  journal = {Journal of Cryptology},
+  volume = {19},
+  number = {1},
+  pages = {1--25},
+  year = {2006},
+  doi = {10.1007/s00145-005-0310-1}
+}
+
+@article{shoup1990irreducible,
+  author = {Shoup, Victor},
+  title = {New algorithms for finding irreducible polynomials over finite fields},
+  journal = {Mathematics of Computation},
+  volume = {54},
+  number = {189},
+  pages = {435--447},
+  year = {1990},
+  doi = {10.1090/S0025-5718-1990-0993933-0}
+}
+
+@article{lenstra1991isomorphisms,
+  author = {Lenstra, Jr., Hendrik W.},
+  title = {Finding isomorphisms between finite fields},
+  journal = {Mathematics of Computation},
+  volume = {56},
+  number = {193},
+  pages = {329--347},
+  year = {1991},
+  doi = {10.1090/S0025-5718-1991-1052099-2}
+}
+
+@misc{delsarte1973association,
+  author = {Delsarte, Philippe},
+  title = {An algebraic approach to the association schemes of coding theory},
+  howpublished = {Philips Research Reports Supplements, No. 10 (1973)},
+  publisher = {Philips Research Laboratories},
+  year = {1973},
+  url = {https://hdl.handle.net/2078.5/58922}
+}
+
+@article{higman1987coherent,
+  author = {Higman, Donald G.},
+  title = {Coherent algebras},
+  journal = {Linear Algebra and its Applications},
+  volume = {93},
+  pages = {209--239},
+  year = {1987},
+  doi = {10.1016/S0024-3795(87)90326-0}
+}
+
+@article{ruck1994hermitian,
+  author = {R{\"u}ck, Hans-Georg and Stichtenoth, Henning},
+  title = {A characterization of Hermitian function fields over finite fields},
+  journal = {Journal f{\"u}r die reine und angewandte Mathematik},
+  volume = {457},
+  pages = {185--188},
+  year = {1994},
+  doi = {10.1515/crll.1994.457.185}
+}
+
+@article{bluestein1970linear,
+  author = {Bluestein, Leo I.},
+  title = {A linear filtering approach to the computation of discrete Fourier transform},
+  journal = {IEEE Transactions on Audio and Electroacoustics},
+  volume = {18},
+  number = {4},
+  pages = {451--455},
+  year = {1970},
+  doi = {10.1109/TAU.1970.1162132}
+}
+
+@article{strassen1969gaussian,
+  author = {Strassen, Volker},
+  title = {Gaussian elimination is not optimal},
+  journal = {Numerische Mathematik},
+  volume = {13},
+  pages = {354--356},
+  year = {1969},
+  doi = {10.1007/BF02165411}
+}
+
+@article{coppersmith1990matrix,
+  author = {Coppersmith, Don and Winograd, Shmuel},
+  title = {Matrix multiplication via arithmetic progressions},
+  journal = {Journal of Symbolic Computation},
+  volume = {9},
+  number = {3},
+  pages = {251--280},
+  year = {1990},
+  doi = {10.1016/S0747-7171(08)80013-2}
+}
+
+@inproceedings{duan2023asymmetric,
+  author = {Duan, Ran and Wu, Hongxun and Zhou, Renfei},
+  title = {Faster Matrix Multiplication via Asymmetric Hashing},
+  booktitle = {Proceedings of the 64th IEEE Symposium on Foundations of Computer Science (FOCS 2023)},
+  pages = {2129--2138},
+  publisher = {IEEE},
+  year = {2023},
+  doi = {10.1109/FOCS57990.2023.00130},
+  eprint = {2210.10173},
+  archivePrefix = {arXiv}
+}
+
+@book{burgisser1997algebraic,
+  author = {B{\"u}rgisser, Peter and Clausen, Michael and Shokrollahi, Mohammad Amin},
+  title = {Algebraic Complexity Theory},
+  series = {Grundlehren der mathematischen Wissenschaften},
+  volume = {315},
+  publisher = {Springer-Verlag},
+  year = {1997},
+  doi = {10.1007/978-3-662-03338-7}
+}
+
+@article{chudnovsky1988algebraic,
+  author = {Chudnovsky, David V. and Chudnovsky, Gregory V.},
+  title = {Algebraic complexities and algebraic curves over finite fields},
+  journal = {Journal of Complexity},
+  volume = {4},
+  number = {4},
+  pages = {285--316},
+  year = {1988},
+  doi = {10.1016/0885-064X(88)90012-X}
+}
+
+@inproceedings{shparlinski1992curves,
+  author = {Shparlinski, Igor E. and Tsfasman, Michael A. and Vl{\u{a}}du{\c{t}}, Sergey G.},
+  title = {Curves with many points and multiplication in finite fields},
+  booktitle = {Coding Theory and Algebraic Geometry (AGCT-3)},
+  series = {Lecture Notes in Mathematics},
+  volume = {1518},
+  pages = {145--169},
+  publisher = {Springer},
+  year = {1992},
+  doi = {10.1007/BFb0087999}
+}
+
+@article{kailath1979displacement,
+  author = {Kailath, Thomas and Kung, Sun-Yuan and Morf, Martin},
+  title = {Displacement ranks of matrices and linear equations},
+  journal = {Journal of Mathematical Analysis and Applications},
+  volume = {68},
+  number = {2},
+  pages = {395--407},
+  year = {1979},
+  doi = {10.1016/0022-247X(79)90124-0}
+}
+
+@article{bostan2008displacement,
+  author = {Bostan, Alin and Jeannerod, Claude-Pierre and Schost, {\'E}ric},
+  title = {Solving structured linear systems with large displacement rank},
+  journal = {Theoretical Computer Science},
+  volume = {407},
+  number = {1-3},
+  pages = {155--181},
+  year = {2008},
+  doi = {10.1016/j.tcs.2008.05.014}
+}
+
+@article{beckermann1994uniform,
+  author = {Beckermann, Bernhard and Labahn, George},
+  title = {A uniform approach for the fast computation of matrix-type Pade approximants},
+  journal = {SIAM Journal on Matrix Analysis and Applications},
+  volume = {15},
+  number = {3},
+  pages = {804--823},
+  year = {1994},
+  doi = {10.1137/S0895479892230031}
+}
+
+@inproceedings{giorgi2003complexity,
+  author = {Giorgi, Pascal and Jeannerod, Claude-Pierre and Villard, Gilles},
+  title = {On the complexity of polynomial matrix computations},
+  booktitle = {Proceedings of the 2003 International Symposium on Symbolic and Algebraic Computation (ISSAC '03)},
+  pages = {135--142},
+  publisher = {ACM},
+  year = {2003},
+  doi = {10.1145/860854.860889}
+}
+
+@inproceedings{zhou2012nullspace,
+  author = {Zhou, Wei and Labahn, George and Storjohann, Arne},
+  title = {Computing minimal nullspace bases},
+  booktitle = {Proceedings of the 2012 International Symposium on Symbolic and Algebraic Computation (ISSAC '12)},
+  pages = {366--373},
+  publisher = {ACM},
+  year = {2012},
+  doi = {10.1145/2442829.2442881}
+}
+
+@article{storjohann2003highorder,
+  author = {Storjohann, Arne},
+  title = {High-order lifting and integrality certification},
+  journal = {Journal of Symbolic Computation},
+  volume = {36},
+  number = {3-4},
+  pages = {613--648},
+  year = {2003},
+  doi = {10.1016/S0747-7171(03)00097-X}
+}
+
+@inproceedings{bostan2003tellegen,
+  author = {Bostan, Alin and Lecerf, Gr{\'e}goire and Schost, {\'E}ric},
+  title = {Tellegen's principle into practice},
+  booktitle = {Proceedings of the 2003 International Symposium on Symbolic and Algebraic Computation (ISSAC '03)},
+  pages = {37--44},
+  publisher = {ACM},
+  year = {2003},
+  doi = {10.1145/860854.860870}
+}
+
+@inproceedings{kaltofen1991wiedemann,
+  author = {Kaltofen, Erich and Saunders, B. David},
+  title = {On Wiedemann's method of solving sparse linear systems},
+  booktitle = {Applied Algebra, Algebraic Algorithms and Error-Correcting Codes (AAECC-9)},
+  series = {Lecture Notes in Computer Science},
+  volume = {539},
+  pages = {29--38},
+  publisher = {Springer},
+  year = {1991},
+  doi = {10.1007/3-540-54522-0_93}
+}
+
+@article{kaltofen2005determinants,
+  author = {Kaltofen, Erich and Villard, Gilles},
+  title = {On the complexity of computing determinants},
+  journal = {computational complexity},
+  volume = {13},
+  number = {3-4},
+  pages = {91--130},
+  year = {2005},
+  doi = {10.1007/s00037-004-0185-3}
+}
+
+@article{massey1969shift,
+  author = {Massey, James L.},
+  title = {Shift-register synthesis and BCH decoding},
+  journal = {IEEE Transactions on Information Theory},
+  volume = {IT-15},
+  number = {1},
+  pages = {122--127},
+  year = {1969},
+  doi = {10.1109/TIT.1969.1054260}
+}
