@@ -17,6 +17,11 @@ relations:
   - { rel: motivates, target: leads/multi-row-coprime-ideal-and-non-coordinate-algebra.md }
   - { rel: motivates, target: leads/transitive-association-scheme-and-equivariant-incidences.md }
   - { rel: motivates, target: leads/genus-two-kummer-presentations-below-n2-base.md }
+  - { rel: refutes, target: negatives/multi-row-unimodularity-vs-coordinate-wall.md }
+  - { rel: refutes, target: negatives/transitive-association-scheme-isolation-dichotomy.md }
+  - { rel: refutes, target: negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md }
+  - { rel: motivates, target: leads/multi-translation-kummer-and-lv-decoding.md }
+  - { rel: motivates, target: leads/implicit-returning-algebra-and-batched-folds.md }
   - { rel: motivates, target: leads/sub-n8-space-krylov-condenser.md }
 ---
 
@@ -24,7 +29,7 @@ relations:
 
 > **Navigation:** [Home](../README.md) · [Leads Data](../data/leads.json) · [Streamed-B Gap A](../concepts/streamed-b-stored-r-gap-a-binary-jumps.md) · [Blocked Carry Tables](../concepts/blocked-carry-tables-and-tensor-power-jumps.md) · [Archived Unconditional Proof](../overview/02-unconditional-las-vegas-8-4-proof.md) · [Revised Barriers](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md) · [Returning-Algebra & Pencil Barriers](../negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 
-## Live Standings on `eigenlabs/binary-field-discrete-log-las-vegas/main` (`2026-12-22T08:15:00Z`)
+## Live Standings on `eigenlabs/binary-field-discrete-log-las-vegas/main` (`2026-12-22T09:01:49Z`)
 
 `eigenlabs/binary-field-discrete-log-las-vegas/main` remains **`open`** (`promotionMode: "manual"`, **zero promotions** across all 12 submissions; `sourceRef` updated on `2026-12-16T21:44:12Z` to `1dc3ae92ca7dc4511f07020ba6ca8e028a3f717f`, `activeEvaluationId: 16184340-3e9d-4f70-9fdc-1e032d22aa47`). Ten submissions hold `status: "review"` with `judgment.valid = true`, defining a **5-point Pareto frontier**:
 
@@ -62,6 +67,10 @@ With [maximal-order-trace-and-blackbox-sparse-barriers.md](../negatives/maximal-
 1. **[Multi-Row Coprime-Ideal Embeddings & Non-Coordinate Multiplication](multi-row-coprime-ideal-and-non-coordinate-algebra.md):** Already verified in `test9` that stacking just 2 generic rows `[L_{x_*} | L_1]` kills `655273, 2939, 184409` (`73/73` full rank) and 3 rows `[L_{x_*} | L_{0,\infty} | L_1]` matches `ALL_73_rows` identically across all 10 tested primes — unlocking our audited VW12-only Streamed-$B$/Stored-$R$ Gap A engine at **`(31/4, 62/13)`**.
 2. **[Transitive Association-Scheme & Equivariant Incidences](transitive-association-scheme-and-equivariant-incidences.md):** Replacing Zhang's $|\operatorname{Aut}| = 4$ quartic pencil with $\mathrm{PGL}_2(\mathbb{F}_q)$, $E_1(k_2)$-translation ($\tau = 2 \implies (22/3, 14/3)$ and `(6, 6)`), or $\mathrm{PGU}_3(\mathbb{F}_q)$ Hermitian designs where $c_B = 1$ by construction.
 3. **[Genus-2 Hyperelliptic Jacobians & Kummer Surfaces Below $q = n^2$](genus-two-kummer-presentations-below-n2-base.md):** Breaking Barrier 1 ($q = \Omega(n^2)$) via $d \mid |J_C(\mathbb{F}_q)| \approx q^2$ at $q = n^{1+o(1)}$, enabling plain Dixon (`(4, 2)`–`(6, 3)`) to dominate the entire live frontier simultaneously.
+
+## Edition 010 Resolution & Options A–B Pivot (`378,788` Verified Las Vegas Assertions)
+
+All three Edition-008 post-pencil directions completed with **`337,497` new AST 0-float exact assertions PASS** (`378,788` cumulative) and **definitive `NO-GO`** verdicts: [Direction 1](../negatives/multi-row-unimodularity-vs-coordinate-wall.md) (`19,541` PASS), [Direction 2](../negatives/transitive-association-scheme-isolation-dichotomy.md) (`317,131` PASS), and [Direction 3](../negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md) (`825` PASS). Combined with our [forensic audit of `Holindauer`'s 8 submissions](../concepts/holindauer-whitebox-lineage-and-chart01-audit.md), active research narrows to two targeted probes: **[Option A: Multi-Translation Kummer & LV Decoding](multi-translation-kummer-and-lv-decoding.md)** and **[Option B: Implicit Returning-Algebra & Batched Signed Folds](implicit-returning-algebra-and-batched-folds.md)**.
 
 ## Stop Criteria
 

@@ -2,11 +2,12 @@
 id: genus-two-kummer-presentations-below-n2-base
 title: "Lead: Breaking Barrier 1 (q = Omega(n^2)) via Genus-2 Hyperelliptic Jacobians and Kummer Surfaces"
 role: lead
-status: active-lead
+status: refuted-negative
 licence: CC-BY-4.0
 cites: [couveignes2009elliptic, kleinjung2021quasipoly, waterhouse1969abelian, voloch1988cyclic, zhang2026binarydlog, dixon1982exact, storjohann2005shifted, casacuberta2022faster]
 submissions: []
 relations:
+  - { rel: related, target: negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md }
   - { rel: extends, target: concepts/elliptic-presentation-and-cm-existence.md }
   - { rel: derives-from, target: negatives/maximal-order-trace-and-blackbox-sparse-barriers.md }
   - { rel: bounds, target: negatives/las-vegas-8-4-barriers-n4-n2-tisp.md }
@@ -39,3 +40,7 @@ Because Barrier 1 is the **only** reason plain [dixon1982exact](../papers/dixon1
 1. **Genus-2 Abelian Period & Trace Interpolation:** Construct an explicit $\mathbb{F}_{q^d}$ embedding via $d$-torsion translation on $J_C(\mathbb{F}_q)$ (extending [couveignes2009elliptic](../papers/couveignes2009elliptic.md)) at $q = n^{1+o(1)}$ and verify two-round trace interpolation still isolates a generating sample set of size $O(q)$.
 2. **Quartic Kummer / $(2,2)$-Isogeny Relation System:** Construct sparse degree-$O(1)$ relations on $\mathcal{K}_C(\mathbb{F}_q)$ (or $C(\mathbb{F}_{q^2})$) of dimension $N = \Theta(q^2)$ and test whether a $\bmod L^2$ secant/Weil-pairing identity certifies rank-1 projection onto the true discrete logarithms without heuristic independence assumptions.
 3. **Stop Criteria:** Verify on small binary genus-2 curves over $\mathbb{F}_8, \mathbb{F}_{16}$ whether the Kummer hyperplane relation system has certified rank 1 mod $L$ and $O(q^2)$ sparse matvec cost; record any structural obstructions (e.g., lack of a $\bmod L^2$ Gram symmetry on quartic surfaces vs. quadric intersections) as a quantified negative result.
+
+## Edition 010 Resolution — `refuted-negative`
+
+Direction 3 (`825/825` AST 0-float PASS): broke Barrier 1 for cyclic $d$-torsion ($q = O(n^{2/3})$) and discovered Char-2 Kummer Polarity Factorization, but **REFUTED** for single-translation/deterministic decoding by 4 obstructions (quadric asymmetry, `0/204` pencil splits, polarity $N/2$ $\mathbb{Q}$-nullity, Katz–Weil $q=\Omega(n)$ floor). Narrow residual crack tracked in [multi-translation-kummer-and-lv-decoding.md](multi-translation-kummer-and-lv-decoding.md). See [genus-two-kummer-polarity-nullity-and-decoding-floor.md](../negatives/genus-two-kummer-polarity-nullity-and-decoding-floor.md).

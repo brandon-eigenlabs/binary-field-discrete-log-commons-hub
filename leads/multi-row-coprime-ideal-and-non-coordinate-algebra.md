@@ -2,11 +2,12 @@
 id: multi-row-coprime-ideal-and-non-coordinate-algebra
 title: "Lead: Multi-Row Coprime-Ideal Embeddings & Non-Coordinate Multiplication for Streamed-B Gap A (31/4, 62/13)"
 role: lead
-status: active-lead
+status: refuted-negative
 licence: CC-BY-4.0
 cites: [zhang2026binarydlog, alder1981algorithmic, bini1980relations, vassilevskawilliams2012multiplying, alman2025asymmetry, villard1997further, kedlaya2011fast]
 submissions: []
 relations:
+  - { rel: related, target: negatives/multi-row-unimodularity-vs-coordinate-wall.md }
   - { rel: extends, target: concepts/streamed-b-stored-r-gap-a-binary-jumps.md }
   - { rel: extends, target: leads/las-vegas-self-contained-8-4-and-beyond.md }
   - { rel: derives-from, target: negatives/maximal-order-trace-and-blackbox-sparse-barriers.md }
@@ -35,3 +36,7 @@ On $E_1 / \mathbb{F}_{16}$ ($|G| = 12$, $\dim U_{++} = 73$):
 1. **Full SNF Audit of 2-Row / 3-Row Embeddings:** Compute the exact Smith Normal Form (or prime-torsion support via [villard1997further](../papers/villard1997further.md) block-projection bounds) of `[L_{x_*} | L_{0, \infty} | L_1]` on $E_1 / \mathbb{F}_{16}$ (`|G| = 12, 20`) to verify whether ANY prime outside $q \cdot \rho$ divides its invariant factors.
 2. **Explicit $k$-Row Cleared Bilinear Evaluation:** Given that a $k = 3$-row embedding occupies only $3 \times$ space ($O(q^2)$ words, zero change to space exponent $S$), investigate whether a **3-row bilinear contraction** $(u_1, u_2, u_3) \times (v_1, v_2, v_3) \mapsto (w_1, w_2, w_3)$ can be expressed as a cleared 2-input `lem:coded` formula (or via [alder1981algorithmic](../papers/alder1981algorithmic.md) / [kedlaya2011fast](../papers/kedlaya2011fast.md) evaluation over small CRT primes) in time $\le q^{27/8}$.
 3. **Stop Criteria:** If a $k = O(1)$-row cleared `lem:coded` multiplication formula with $c_B = \operatorname{poly}(q)$ and cost $\le q^{27/8}$ is verified on $\mathbb{F}_{16}$ and $\mathbb{F}_{32}$, immediately pair it with Streamed-$B$/Stored-$R$ and submit **`(31/4, 62/13)`** to `eigenlabs/binary-field-discrete-log-las-vegas/main`. If no explicit $\mathbb{F}_q^2$-indexed $k$-row bilinear formula exists, record the structural obstruction and pivot fully to Directions 2–3.
+
+## Edition 010 Resolution — `refuted-negative`
+
+Direction 1 (`19,541/19,541` AST 0-float PASS): algebraically unimodular ($c_B = 1$ across all $p \ge 2$), but algorithmically **REFUTED** by 4 complexity walls (79% dense LLL $\Psi$, 93–94% dense Bézout operators, $\Theta(q^4\log q)$-bit $m_A(t)$, $\Omega(q^5)$ CRT Krylov, `0/85` smooth structured functionals). See [multi-row-unimodularity-vs-coordinate-wall.md](../negatives/multi-row-unimodularity-vs-coordinate-wall.md).

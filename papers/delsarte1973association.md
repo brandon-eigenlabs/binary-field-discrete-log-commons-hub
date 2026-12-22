@@ -17,7 +17,7 @@ relations:
 
 - **Authors:** Philippe Delsarte
 - **Venue:** *Philips Research Reports Supplements, No. 10 (1973)* (1973)
-- **Identifiers:** URL http://hdl.handle.net/2078.5/58922
+- **Identifiers:** URL https://hdl.handle.net/2078.5/58922
 - **Domain:** `elliptic-curves` · **Transfer Status:** `foundational`
 
 ## Key Locators & Claims

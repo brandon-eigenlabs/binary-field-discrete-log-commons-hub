@@ -18,7 +18,7 @@ relations:
 
 - **Authors:** Hans-Georg Ruck
 - **Venue:** *Compositio Mathematica 76(3), 351-366* (1990)
-- **Identifiers:** URL http://www.numdam.org/item?id=CM_1990__76_3_351_0
+- **Identifiers:** URL https://www.numdam.org/item?id=CM_1990__76_3_351_0
 - **Domain:** `elliptic-curves` · **Transfer Status:** `foundational`
 
 ## Key Locators & Claims

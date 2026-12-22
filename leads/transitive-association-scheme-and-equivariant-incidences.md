@@ -2,11 +2,12 @@
 id: transitive-association-scheme-and-equivariant-incidences
 title: "Lead: Transitive Association-Scheme & Equivariant Incidence Algebras (c_B = 1 by Construction)"
 role: lead
-status: active-lead
+status: refuted-negative
 licence: CC-BY-4.0
 cites: [joux2014index, barbulescu2014heuristic, granger2018discrete, zhang2026binarydlog, alder1981algorithmic, strassen1988asymptotic]
 submissions: []
 relations:
+  - { rel: related, target: negatives/transitive-association-scheme-isolation-dichotomy.md }
   - { rel: extends, target: concepts/streamed-b-stored-r-gap-a-binary-jumps.md }
   - { rel: derives-from, target: negatives/maximal-order-trace-and-blackbox-sparse-barriers.md }
   - { rel: extends, target: leads/las-vegas-self-contained-8-4-and-beyond.md }
@@ -37,3 +38,7 @@ Edition 008's [Maximal-Order Trace Theorem](../negatives/maximal-order-trace-and
 
 - Prototype $\mathrm{PGL}_2(\mathbb{F}_q)$-equivariant and $E_1(k_2)$-equivariant relation matrices on $\mathbb{F}_8$ and $\mathbb{F}_{16}$, testing (a) whether the kernel isolates the true discrete logarithm vector $x^* \bmod L$ up to a common unit, and (b) whether an exact $\bmod L^2$ Gram pairing certifies rank $1$ unconditionally.
 - **Stop Criteria:** Promote to full Las Vegas proof construction if an equivariant $c_B = 1$ system achieves certified rank-1 isolation; otherwise document the exact kernel/pairing obstruction as a negative result.
+
+## Edition 010 Resolution — `refuted-negative`
+
+Direction 2 (`317,131/317,131` AST 0-float PASS): **REFUTED** (`3/3` NO-GO) by the Transitivity–Isolation Dichotomy across $\mathrm{PGL}_2(\mathbb{F}_q)$, $E_1(k_2)$-translation (Circulant-Rank Theorem), and $\mathrm{PGU}_3(\mathbb{F}_q)$ Hermitian unital designs. See [transitive-association-scheme-isolation-dichotomy.md](../negatives/transitive-association-scheme-isolation-dichotomy.md).

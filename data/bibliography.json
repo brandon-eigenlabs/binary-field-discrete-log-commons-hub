@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1",
   "challenge": "eigenlabs/binary-field-discrete-log/main",
-  "as_of": "2026-12-22T08:41:18Z",
+  "as_of": "2026-12-22T09:01:49Z",
   "licence": "CC0-1.0",
   "rights_notice": "Bibliographic metadata, theorem locators, and applicability annotations are dedicated under CC0-1.0. Cited preprints, journal articles, and code repositories remain under their respective authors' copyrights and licences.",
   "domains": [
@@ -1254,7 +1254,7 @@
       "venue": "Compositio Mathematica 76(3), 351-366",
       "domain": "elliptic-curves",
       "identifiers": {
-        "url": "http://www.numdam.org/item?id=CM_1990__76_3_351_0"
+        "url": "https://www.numdam.org/item?id=CM_1990__76_3_351_0"
       },
       "locators": [
         {
@@ -1678,7 +1678,7 @@
       "venue": "Philips Research Reports Supplements, No. 10 (1973)",
       "domain": "elliptic-curves",
       "identifiers": {
-        "url": "http://hdl.handle.net/2078.5/58922"
+        "url": "https://hdl.handle.net/2078.5/58922"
       },
       "locators": [
         {
