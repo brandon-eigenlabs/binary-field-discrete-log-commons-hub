@@ -217,6 +217,8 @@ for e in bib_doc["entries"]:
     assert ppath in members, f"Missing paper note {ppath}"
     ids = e.get("identifiers", {})
     url = ids.get("url", "")
+    if url.startswith("http://"):
+        url = "https://" + url[len("http://"):]
     if not url and ids.get("doi"):
         url = "https://doi.org/" + ids["doi"]
     elif not url and ids.get("arxiv"):
