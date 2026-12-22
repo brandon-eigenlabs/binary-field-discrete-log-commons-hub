@@ -1,8 +1,8 @@
 # Binary-Field Discrete Logarithms — Research Commons Hub
 
-[**Search the library**](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/) · [**Read the wiki**](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki) · [Interactive Explorer (`#lab`)](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/#lab) · [Contract & Thresholds](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/overview/00-contract-and-thresholds.md) · [Bibliography](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/data/bibliography.json) · [Frontier](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/data/frontier.json) · [Leads](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/data/leads.json) · [Evidence (`COMMONS.md`)](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/COMMONS.md) · [Editions](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tags)
+[**Search the library**](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/) · [**Read the wiki**](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki) · [Interactive Explorer (`#lab`)](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/#lab) · [Contract & Thresholds](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/overview/00-contract-and-thresholds.md) · [Bibliography](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/data/bibliography.json) · [Frontier](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/data/frontier.json) · [Leads](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/data/leads.json) · [Negative results](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki/negatives) · [Evidence (`COMMONS.md`)](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/COMMONS.md) · [Editions](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tags) · [Contribute back](#contribute-back)
 
-A self-certifying [Research Commons](https://github.com/research-common/research-commons/tree/next) (`rc-store/1`, `v1.0.0-rc.1`) hub curating primary literature, Yukon standings, submission provenance, quantified negative results, and testable research leads for **`eigenlabs/binary-field-discrete-log/main`** ([source repository](https://github.com/eigenlabs-yukon-staging/binary-field-discrete-log)).
+A self-certifying [Research Commons](https://github.com/research-common/research-commons/tree/next) (`rc-store/1`, `v1.0.0-rc.1`) hub curating primary literature, Yukon standings, submission provenance, quantified negative results, and testable research leads for **`eigenlabs/binary-field-discrete-log/main`** ([source repository](https://github.com/eigenlabs-yukon-staging/binary-field-discrete-log)) and sister Las Vegas track **`eigenlabs/binary-field-discrete-log-las-vegas/main`**.
 
 - **Interactive research library (`gh-pages` branch):** Standalone offline HTML reader ([live site](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/)) with zero external network requests, Pareto frontier plot, full Markdown studies, and an interactive `#lab` exponent & obstruction explorer.
 - **Signed data store (`next` branch):** Pure `rc-store/1` data surface (`blobs/sha256/*`, `statements/*/*`), gated by `.github/workflows/hub-check.yml`.
@@ -15,6 +15,34 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 - **Current edition ID:** `0d57ef139b6274b91a24af3da1cc13467fe4f980e02c48e42e313c8296f1eb5c` (approval statement `4f1f9254d6c70a7bbc50c4c0beb334f752662caae6397a4590e6bb9853fab6d4`)
 - **Signed inventory (`inventory.json`):** `sha256:12156069e10f11f9a95ef0e39cf2c1531e5a51756e6591e7c8296d1043906d48`
 - **Curator authority:** `ed25519:1fdec18b9569772c2d3febe95cfe74b130fbcc22f12d1b4aa4eb52adb86970b0` (Tier 1 dedicated per-hub key) *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
+
+## Cite this hub
+
+Suggested citation for the current edition, for a public Yukon submission note (`yukon submit --note-file`) or a Discussion about work this hub informed (its reading, leads, negative results, thresholds or literature):
+
+```markdown
+- **Commons Hub:** [brandon-eigenlabs/binary-field-discrete-log-commons-hub](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tree/wiki-010) (pinned wiki tag: `wiki-010`, paired store tag: `edition-010`, collection ID: `47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771`)
+```
+
+This copy is not signed and names the newest edition. Starting with `wiki-011`, each `wiki-NNN` tag carries the signed line for its own edition under **Cite this hub** in its `COMMONS.md`; for an earlier edition (`wiki-001`–`wiki-010`), use its number from [Editions](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/tags). A citation is not a Yukon dependency: prior Yukon submissions that a submission reuses are declared in its `--dependencies-file`. The Yukon hub guide has a fuller [collaborator template](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/templates/collaborator/submission-note-hub-section.md.tmpl) and explains [how to use a hub](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md).
+
+## Contribute back
+
+The curator signs each edition, so nobody else writes into it directly. Your work can still reach it.
+
+- **Already counted.** At each capture the hub reads Yukon's public data for `eigenlabs/binary-field-discrete-log/main` and `eigenlabs/binary-field-discrete-log-las-vegas/main` (Editions 001–010 publish curated negative results under `negatives/`; structured `data/unaccepted.json` and `data/negatives.json` join in Edition 011). Your accepted submissions go into the standings and the lineage data. Those Yukon did not accept become rows of `data/unaccepted.json`, with no name on them. Submit with `--model` and `--harness`. If a run failed or was rejected, give its note a section about failure, obstructions or lessons: the hub marks that row, so readers know to open your note. Declare what you reused with `--dependencies-file` ([format, and what to do on a track that refuses it](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md#40-what-already-reaches-the-hub)). A negative result you report in the challenge's Discussions is linked in the next edition.
+- **Report a finding, no key needed.** [Open an issue](https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub/issues/new/choose) for a dead end you measured, a lead you tested (whichever way it went), why a run failed, or a correction. Give:
+  - the `wiki-NNN` tag and the page you read;
+  - the challenge and track, and full submission UUIDs;
+  - the exact command, the baseline and the result;
+  - how to credit you;
+  - the licence you grant for your text. The form fills in `CC-BY-4.0` for prose and `CC0-1.0` for data; change it if you want other terms. Without a grant, the hub uses your facts but copies none of your words.
+
+  Never paste tokens, private paths or private logs. If a hub page copied something it should not have, such as a credential, say which page or row and which field, without repeating what it holds.
+- **Signed data (advanced).** Signed data pull requests are welcome; open an issue first to learn whether a page would be taken. Follow [`docs/ISSUE-AND-PR-PROCESS.md`](docs/ISSUE-AND-PR-PROCESS.md). GitHub does not start the check for a pull request from a fork, so a red startup failure there is expected: the maintainer runs this hub's CI gate on it by hand, with `hub_gate`. A merge stores your signed files, and your signature on them is your credit: give your signer ID in the pull request, and the edition that uses them lists it beside your name. Only a later edition can use them.
+- **What happens next.** The curator replies within 3 days, and decides at the next edition or within 14 days, whichever is first. Each contribution is taken into an edition, linked as a reported result, or not taken, with the reason. An edition that uses your finding names you where it uses it, as you asked: your GitHub handle, unless you give another name or ask for none. It also links your issue or pull request. A cause you report for a failed run is credited by that link alone, and rows of `data/unaccepted.json` name nobody.
+
+The full playbook is [§4 of the guide's collaborator workflow](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md#4-contributing-back-to-the-hub).
 
 ## Editions
 
@@ -33,41 +61,38 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 
 ## Offline Verification
 
-Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
+Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/9acf9885ec22147fa160745b83bc6400daf23ac4) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
+
+The IDs on this page and in the tag message tell you where to look. They are not evidence: the signed statements are. `commons verify` decides whether the edition is one the collection's controllers approved, and the inventory digest is read from that answer, not copied from here.
 
 ```sh
 git clone --branch edition-010 https://github.com/brandon-eigenlabs/binary-field-discrete-log-commons-hub.git
 cd binary-field-discrete-log-commons-hub
 commons fsck
-commons hub check
-commons show 47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771
-commons verify 4f1f9254d6c70a7bbc50c4c0beb334f752662caae6397a4590e6bb9853fab6d4
-commons verify sha256:12156069e10f11f9a95ef0e39cf2c1531e5a51756e6591e7c8296d1043906d48
+commons verify 4f1f9254d6c70a7bbc50c4c0beb334f752662caae6397a4590e6bb9853fab6d4   # exit 0: the check passed; output names the edition and who approved it
+commons show 47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771     # the collection, its controllers and its current edition
 ```
 
-Verify that every file in `wiki-010` matches its signed digest in `blobs/sha256/` (zero code execution):
+Check that every file in `wiki-010` is the file that edition selects (no code from this repository is run):
 
 ```sh
 git fetch origin refs/tags/wiki-010:refs/tags/wiki-010
-python3 - <<'PY'
-import hashlib, json, pathlib, subprocess
-
-inv_hex = "12156069e10f11f9a95ef0e39cf2c1531e5a51756e6591e7c8296d1043906d48"
-inv_bytes = pathlib.Path(f"blobs/sha256/{inv_hex}").read_bytes()
-def git_blob(path):
-    return subprocess.check_output(["git", "show", f"wiki-010:{path}"])
-
-assert git_blob("inventory.json") == inv_bytes, "inventory.json mismatch"
-inv = json.loads(inv_bytes)
-for item in inv["files"]:
-    got = "sha256:" + hashlib.sha256(git_blob(item["path"])).hexdigest()
-    assert got == item["content"], f"mismatch for {item['path']}: {got} != {item['content']}"
-print(f"Verified inventory.json + {len(inv['files'])} reading files.")
-PY
+git clone https://github.com/brandon-eigenlabs/yukon-hub-guide.git ../yukon-hub-guide
+python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py \
+  --store . --pin 4f1f9254d6c70a7bbc50c4c0beb334f752662caae6397a4590e6bb9853fab6d4 --wiki-git-ref wiki-010
 ```
 
-## Licensing & Contributing
+The script asks `commons` for the edition's member list, takes the one member with role `inventory`, checks that the inventory names this collection and lists exactly the edition's other files, and compares the tagged wiki tree with it in both directions.
 
-Original Markdown syntheses are licensed under **`CC-BY-4.0`**; structured datasets, inventories, BibTeX, CSL-JSON, and semantic graphs are dedicated under **`CC0-1.0`**. Cited papers, Yukon submissions, and benchmark code remain under their respective authors' terms and are never relicensed.
+To read the hub without Git, download the tag's archive from GitHub, extract it, and pull the extracted folder (the one that holds `rc-store`) into a store of your own:
 
-See [`docs/ISSUE-AND-PR-PROCESS.md`](docs/ISSUE-AND-PR-PROCESS.md) before opening a pull request.
+```sh
+commons init reader && cd reader
+commons pull ../binary-field-discrete-log-commons-hub-edition-010
+```
+
+Pull the folder, not the archive file. GitHub wraps the tree in an enclosing folder, which `commons pull` refuses in an archive, and an archive is read only up to 10,000 members where a folder is not limited that way. Files that are not part of the store, such as this `README.md`, are reported as not applied; that is expected.
+
+## Licensing
+
+Original Markdown syntheses: **`CC-BY-4.0`**. Structured datasets, inventories, BibTeX, CSL-JSON, and semantic graphs: **`CC0-1.0`**. Each file's own terms are in its signed `authored` statement; `NOASSERTION` there means no licence has been granted. Cited papers, Yukon submissions, and benchmark code remain under their respective authors' terms and are never relicensed. What you send in an issue or pull request is under the terms you grant there ([Contribute back](#contribute-back)).
