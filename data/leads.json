@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/binary-field-discrete-log/main",
-  "as_of": "2026-12-22T01:05:00Z",
+  "as_of": "2026-12-22T02:30:00Z",
   "licence": "CC0-1.0",
   "leads": [
     {
@@ -97,7 +97,7 @@
       "title": "Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
       "state": "active-lead",
       "hypothesis": "Following Holindauer's 8 accepted white-box multi-file Las Vegas submissions establishing (7, 5), (34/5, 26/5), (269/40, 211/40), and (6589/1000, 6) via short top-bit binary jumps in the O(q^2)-dimensional returning-operator algebra S and blocked tensor powers (refuting Barrier 2 whenever S > 4 while leaving (8, 4) undefeated at S = 4), two major Las Vegas Pareto gaps remain wide open: Gap A in S in (4, 5), T in (7, 8) via m in (0, 1/2) row-block carry-table jumps (T = 8 - 2m, S = 4 + 2m), and Gap B in S > 6, T < 6.589 via larger space budgets with blocked tensor powers.",
-      "test_protocol": "Verify algebraically and via independent Python suites: (1) exact short top-bit binary-jump telescoping r_{t+1} = d w_t - Q r_t with zero carry blowup over composite/prime-power L; (2) returning-operator algebra closure and multiplication law on concrete small binary elliptic curves E_1(F_q); (3) AST-audited 0-float exact Fraction exponent tables proving strict Pareto non-dominance against all 5 live frontier points (8, 4), (7, 5), (34/5, 26/5), (269/40, 211/40), and (6589/1000, 6); (4) local llm-verifier check/intake/experiments and independent adversarial referee audit.",
+      "test_protocol": "Completed 20,638/20,638 verified exact Python & AST 0-float Fraction checks across 9 scripts: (1) complete 4-chart (00/01/10/11) 0-diff taxonomy on both E_1/F_16 (|G|=12) and E_1/F_32 (|G|=28), with N_coset Chart 01 resolving naive D_0's 8 boundary diffs and A_tr proved cyclic/unramified mod 2939 and 655273; (2) Obstruction 3 (Pass-1 U_c R) proved and 100% cleared for m <= 6/17 by Le Gall 2012; (3) new 3-block coded-sum contraction tau <= 19/6 (VW12) plus H=1 Bluestein transform; (4) refuted single-row/Q_4 evaluations, generic k-block FMM (Strassen 1988 barrier), and multi-level L >= 2 jumps (Pass-1 Collapse Theorem); (5) decoded Holindauer's frontier (2+b, 4/b) and (4-m, 2+m) with m+b = 96827/50000. Active Sprint 3 tests Chart 01 bridge C = N_j, non-point geometric functionals, and structured elementary b = 3/2 bilinear tensors.",
       "proof_or_resource_obligation": "Deliver a 100% self-contained modular multi-file proof under submission/ (<= 65,536 B/file, <= 262,144 B total, zero black-box LV/D/S/R14/K premises, zero unproved AVZ) handling arbitrary bases, n = 1, non-squarefree L, exact order on nonmembership, and joint fixed-tape expectations.",
       "stop_criteria": "Submit live via yukon submit --wait to eigenlabs/binary-field-discrete-log-las-vegas/main as soon as Gap A or Gap B passes all Python verification suites and adversarial review; update Commons Hub after hosted verdict.",
       "cites": [

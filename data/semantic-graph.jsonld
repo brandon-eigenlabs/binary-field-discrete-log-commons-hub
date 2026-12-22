@@ -27,7 +27,7 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:129ba91c756f250af873e38a0a25cb0c8c2b07a38c676df60b02fd068f38272d",
+      "@id": "urn:rc:sha256:0d6980bbc8ea1eb7a098602c057e6a0f2fd7f83856f51746eae1e21041e7ec84",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Binary-Field Discrete Logarithms — Research Commons Wiki",
@@ -130,7 +130,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:9ada8a9c37dcad23ec9919019c015f3465e7f5777351df28f08253c78098b6f8"
+          "target": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9"
         }
       ],
       "rc:role": "concept",
@@ -170,7 +170,7 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:9ada8a9c37dcad23ec9919019c015f3465e7f5777351df28f08253c78098b6f8"
+          "@id": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9"
         }
       ]
     },
@@ -326,7 +326,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:9ada8a9c37dcad23ec9919019c015f3465e7f5777351df28f08253c78098b6f8"
+          "target": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
@@ -381,7 +381,7 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:9ada8a9c37dcad23ec9919019c015f3465e7f5777351df28f08253c78098b6f8"
+          "@id": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9"
         }
       ]
     },
@@ -696,7 +696,7 @@
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:680dd0ad49699bc608b13c77c88909bdffafd4c22b7ba9bfe230a62858e980d6",
+      "@id": "urn:rc:sha256:978c01536fdd2c229f79bee3e26da5c06892f71f9f0d29cb49ed5f81dad41895",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
@@ -706,7 +706,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:9102ad209d2b4d4ead602753d8c35063e4d82ebb6ad28ff705c57d69d8925b60",
+      "@id": "urn:rc:sha256:6d3536b289a081043a89a0f10dc0bb3bcffb7adb1cd30a00ab2b2a4727a33856",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "leads.json",
@@ -716,7 +716,7 @@
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:2d9c73bd7d3453aba2e70365a8a60f9855ed464e26983fb2f1a1161dae49e759",
+      "@id": "urn:rc:sha256:07ca139d72a2a501159bdef6bac149b8f394464b58937a7f607fdc9ba3ca1644",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "submissions.json",
@@ -807,7 +807,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:9ada8a9c37dcad23ec9919019c015f3465e7f5777351df28f08253c78098b6f8",
+      "@id": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Lead: Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
@@ -830,6 +830,10 @@
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
           "target": "urn:rc:sha256:36b8e023c36cc58f540e99794d3b4db654eb1feef73f30e4ae83986773a40dbf"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
+          "target": "urn:rc:sha256:c5f7c33a5d3215fb4c0c6798bf2910afdebdd615218172bef9843e1e77566e15"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -883,6 +887,11 @@
       "yukon:motivates": [
         {
           "@id": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
+        }
+      ],
+      "yukon:refutes": [
+        {
+          "@id": "urn:rc:sha256:c5f7c33a5d3215fb4c0c6798bf2910afdebdd615218172bef9843e1e77566e15"
         }
       ]
     },
@@ -970,14 +979,14 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:a4b89f08ca06e1b30bc2f59fcb241a5ac4dc40da0bcce874df29c409a7a09849"
+          "target": "urn:rc:sha256:3857f2c1b685bf25fbbce14cd6cb2f64e7c5f599fea567a364f1db694640a988"
         }
       ],
       "rc:role": "lead",
       "rc:status": "active-lead",
       "yukon:bounds": [
         {
-          "@id": "urn:rc:sha256:a4b89f08ca06e1b30bc2f59fcb241a5ac4dc40da0bcce874df29c409a7a09849"
+          "@id": "urn:rc:sha256:3857f2c1b685bf25fbbce14cd6cb2f64e7c5f599fea567a364f1db694640a988"
         }
       ],
       "yukon:cites": [
@@ -1188,7 +1197,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:9ada8a9c37dcad23ec9919019c015f3465e7f5777351df28f08253c78098b6f8"
+          "target": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9"
         }
       ],
       "rc:role": "negative-result",
@@ -1226,7 +1235,58 @@
       ],
       "yukon:motivates": [
         {
-          "@id": "urn:rc:sha256:9ada8a9c37dcad23ec9919019c015f3465e7f5777351df28f08253c78098b6f8"
+          "@id": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:c5f7c33a5d3215fb4c0c6798bf2910afdebdd615218172bef9843e1e77566e15",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Negative Result: Las Vegas Returning-Algebra Single-Row, Generic-FMM, and Multi-Level Barriers",
+      "rc:challenge": "eigenlabs/binary-field-discrete-log/main",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
+          "target": "urn:rc:sha256:407f0cab6a26c184b2d79105e049d341a25d353c570eb04f0eb146f664907d3d"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:36b8e023c36cc58f540e99794d3b4db654eb1feef73f30e4ae83986773a40dbf"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:06787094d09f4e8feb7d18abf26dde16f71d385cfdcb665612281e7f0218451f"
+        },
+        {
+          "@id": "urn:rc:sha256:51b77faf3ffc3b8307a5ba226b3516bc27895b3122816ce174fbdd682a7c2296"
+        },
+        {
+          "@id": "urn:rc:sha256:f36c6a5a2a35d866d2bca33fdd81b8b147d4c2313ec89367bd8241d4fb76134f"
+        }
+      ],
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:36b8e023c36cc58f540e99794d3b4db654eb1feef73f30e4ae83986773a40dbf"
+        }
+      ],
+      "yukon:motivates": [
+        {
+          "@id": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9"
+        }
+      ],
+      "yukon:refutes": [
+        {
+          "@id": "urn:rc:sha256:407f0cab6a26c184b2d79105e049d341a25d353c570eb04f0eb146f664907d3d"
         }
       ]
     },
@@ -1345,7 +1405,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:a4b89f08ca06e1b30bc2f59fcb241a5ac4dc40da0bcce874df29c409a7a09849",
+      "@id": "urn:rc:sha256:3857f2c1b685bf25fbbce14cd6cb2f64e7c5f599fea567a364f1db694640a988",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap",
@@ -1387,11 +1447,15 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:9ada8a9c37dcad23ec9919019c015f3465e7f5777351df28f08253c78098b6f8"
+          "target": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
           "target": "urn:rc:sha256:9d95074d20e2b05414069b2fcba4ac49a505f00dc195a03cf175b9b20a7ae4e3"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
+          "target": "urn:rc:sha256:c5f7c33a5d3215fb4c0c6798bf2910afdebdd615218172bef9843e1e77566e15"
         }
       ],
       "rc:role": "overview",
@@ -1446,12 +1510,15 @@
           "@id": "urn:rc:sha256:cb83df240eca37a62589cad767d9755ba8ae4ba84a42d1de32c6e66977f04bed"
         },
         {
-          "@id": "urn:rc:sha256:9ada8a9c37dcad23ec9919019c015f3465e7f5777351df28f08253c78098b6f8"
+          "@id": "urn:rc:sha256:7cd9d0fd4c7db0fcc252cbad7727ec7754fece3d464bdd175cb4cf3a102d18d9"
         }
       ],
       "yukon:refutes": [
         {
           "@id": "urn:rc:sha256:9d95074d20e2b05414069b2fcba4ac49a505f00dc195a03cf175b9b20a7ae4e3"
+        },
+        {
+          "@id": "urn:rc:sha256:c5f7c33a5d3215fb4c0c6798bf2910afdebdd615218172bef9843e1e77566e15"
         }
       ]
     },
@@ -1728,7 +1795,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:a4b89f08ca06e1b30bc2f59fcb241a5ac4dc40da0bcce874df29c409a7a09849"
+          "target": "urn:rc:sha256:3857f2c1b685bf25fbbce14cd6cb2f64e7c5f599fea567a364f1db694640a988"
         }
       ],
       "rc:role": "paper-note",
@@ -1743,7 +1810,7 @@
       ],
       "yukon:extends": [
         {
-          "@id": "urn:rc:sha256:a4b89f08ca06e1b30bc2f59fcb241a5ac4dc40da0bcce874df29c409a7a09849"
+          "@id": "urn:rc:sha256:3857f2c1b685bf25fbbce14cd6cb2f64e7c5f599fea567a364f1db694640a988"
         }
       ],
       "yukon:motivates": [
@@ -2149,10 +2216,10 @@
       ]
     }
   ],
-  "captured_at": "2026-12-22T01:05:00Z",
+  "captured_at": "2026-12-22T02:30:00Z",
   "challenge": "eigenlabs/binary-field-discrete-log/main",
   "collection": "47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-005"
+  "tag": "edition-006"
 }

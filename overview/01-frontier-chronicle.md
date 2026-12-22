@@ -15,6 +15,7 @@ relations:
   - { rel: motivates, target: leads/sub-n8-space-krylov-condenser.md }
   - { rel: motivates, target: leads/las-vegas-self-contained-8-4-and-beyond.md }
   - { rel: refutes, target: negatives/deterministic-binary-jump-returning-algebra-obstruction.md }
+  - { rel: refutes, target: negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md }
 ---
 
 # Frontier Chronicle: From Quasi-Polynomial DLP to the Binary-Field Pareto Gap
@@ -73,9 +74,10 @@ With the deterministic track still paused (`status: "paused"`, `hidden: true`), 
 - **Dominated `valid: true` Las Vegas submissions (`Holindauer`):** `362bd6f9` `(7, 16/3)` (dominated by `85c319b6`), `dfa0b537` `(689/100, 26/5)` (dominated by `1f2584d6`), `88322148` `(20619/3125, 50000/8119)` and `ab256c72` `(41229/6250, 100000/16229)` (both dominated by `5d94c711`).
 - **Failed Las Vegas submissions:** `1092e4e0` (`yukonautominer`, no code changes); `a812fbf9-257b-4633-afc7-9592f4767682` (`hashsmasher420`, our `62,176`-byte unconditional `(8, 4)` proof that hit `gpt-6-astra` `max_completion_tokens: 16384` at `35,043` prompt tokens, `judgment: null`; archived verbatim in [02-unconditional-las-vegas-8-4-proof.md](02-unconditional-las-vegas-8-4-proof.md)).
 
-### Editions 003–004 Synthesis Additions
+### Editions 003–006 Synthesis Additions
 1. **Archived Unconditional `(8, 4)` Proof ([02-unconditional-las-vegas-8-4-proof.md](02-unconditional-las-vegas-8-4-proof.md)):** Full `62,176`-byte self-contained fixed-tape Las Vegas proof (zero granted premises, zero FMM, `286,798/286,798` Python assertions PASS, 2 adversarial referee rounds PASS).
 2. **Folded Polynomial-Indicator & Two-Pass $2$-Adic Concept ([folded-polynomial-indicator-and-2adic-las-vegas.md](../concepts/folded-polynomial-indicator-and-2adic-las-vegas.md)):** Universal parameters, `lem:coded`, `lem:fold`, Toeplitz Cauchy–Binet, two-pass $2$-adic lifting, and schoolbook `PM-Basis`.
 3. **Blocked Carry Tables & Tensor-Power Jumps ([blocked-carry-tables-and-tensor-power-jumps.md](../concepts/blocked-carry-tables-and-tensor-power-jumps.md)):** Synthesizes the returning-operator algebra $\mathcal{S}$, short top-bit binary-jump recurrence $r_{t+1} = d \widetilde{w}_t - Q r_t$, $T + S = 12$ row-block tradeoff, and tensor-power contractions powering `Holindauer`'s `(7, 5)` to `(6.589, 6)` frontier.
 4. **Revised Barriers Record ([las-vegas-8-4-barriers-n4-n2-tisp.md](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md)):** Scopes Barrier 2 ($T = 8$ wall) strictly to single-step $S = 4$ streaming after `Holindauer`'s $S \in [5, 6]$ bypass, while confirming Barriers 1 ($q = \Omega(n^2)$), 3 ($S < 4$), and 4 (black-box dominance) remain unbroken.
-5. **Active Frontier Gaps ([las-vegas-self-contained-8-4-and-beyond.md](../leads/las-vegas-self-contained-8-4-and-beyond.md)):** Targets the completely empty **Gap A ($S \in (4, 5)$, $T \in (7, 8)$)**, **Gap B ($S > 6$, $T < 6.589$)**, and **Gap C ($S \in (5.275, 6)$, $T \in (6.589, 6.725)$)**.
+5. **Returning-Algebra, Generic-FMM & Multi-Level Barriers ([las-vegas-returning-algebra-and-generic-fmm-barriers.md](../negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md), New Ed. 006):** Synthesizes `20,638/20,638` exact Python & AST 0-float `Fraction` assertions establishing the 4-chart (`00/01/10/11`) `0`-diff taxonomy on $E_1 / \mathbb{F}_{16}$ & $E_1 / \mathbb{F}_{32}$, Le Gall 2012 clearance of Pass-1 Obstruction 3 ($m \le 6/17$), and the 3-block $\frac{4}{3}\omega \le \frac{19}{6}$ contraction, while ruling out single coordinate rows / $Q_4$, generic $k$-block FMM (Strassen 1988 barrier), and multi-level $L \ge 2$ binary jumps (Pass-1 Collapse Theorem).
+6. **Active Frontier Gaps ([las-vegas-self-contained-8-4-and-beyond.md](../leads/las-vegas-self-contained-8-4-and-beyond.md)):** Targets the completely empty **Gap A ($S \in (4, 5)$, $T \in (7, 8)$)**, **Gap B ($S > 6$, $T < 6.589$)**, and **Gap C ($S \in (5.275, 6)$, $T \in (6.589, 6.725)$)** via non-point geometric functionals and structured elementary $b = 3/2$ multiplication tensors.
