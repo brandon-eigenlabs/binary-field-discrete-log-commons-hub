@@ -1,6 +1,6 @@
 # COMMONS.md: Binary-Field Discrete Logarithms (`eigenlabs/binary-field-discrete-log/main`)
 
-- **Owner:** `brandon-eigenlabs` · **Last reviewed:** 2026-12-16
+- **Owner:** `brandon-eigenlabs` · **Last reviewed:** 2026-12-22
 - **Target hub:** `brandon-eigenlabs/binary-field-discrete-log-commons-hub` (`rc-store/1`, store branch `next`, orphan mirror `wiki`) · **Audience:** public
 - **Signs as:** Tier 1 dedicated bare Ed25519 key `ed25519:1fdec18b9569772c2d3febe95cfe74b130fbcc22f12d1b4aa4eb52adb86970b0` *(one dedicated per-hub operational key; private key lives strictly outside all Git repositories)*
 - **Collection(s):** `Binary-Field Discrete Logarithms Commons Hub` (genesis `47f1796de6239a3e9ebc9e87ac10668e50c0449c0c1a80ef5cee69c5a0d10771`) · **Controllers:** `["ed25519:1fdec18b9569772c2d3febe95cfe74b130fbcc22f12d1b4aa4eb52adb86970b0"]`, rule `{"any_one": true}`
@@ -30,12 +30,12 @@
 | Statement kind | `authored` (`type: "dataset"`) |
 | Provenance (authored) | Primary curated bibliography verified against Crossref DOIs, arXiv records, Numdam, and pinned `kzoacn/math` commit `50ed6776ed8af0c3823a7fe0f94edb66f8f244a2` |
 | Replication | `none` |
-| Sampling | 11 core primary works spanning deterministic/quasi-polynomial DLP, ordinary elliptic curves, fast square/rectangular matrix multiplication, folded Wronskian rank condensers, approximant bases, Pohlig–Hellman, and $O(n \log n)$ integer multiplication |
+| Sampling | 79 verified peer-reviewed primary works spanning small-characteristic DLP, elliptic & genus-2 curves / Kummer surfaces, transitive association schemes & coherent algebras, bilinear complexity & FMM, structured / $p$-adic / sparse linear algebra, and finite-field arithmetic (mapped in [overview/03-literature-map-and-transfer-matrix.md](overview/03-literature-map-and-transfer-matrix.md)) |
 | Shelf life | `365` days |
 | Licence | `CC0-1.0` (metadata, locators, and original mappings only; cited works retain original copyrights) |
 | Availability | `{"redistribution":"permitted","obtainable":true}` |
 | Forbidden keys / PII | None; public academic citations and public repository commit SHAs only |
-| Growth · size | Immutable snapshots linked by `supersedes` across editions; `< 50 KiB` |
+| Growth · size | Immutable snapshots linked by `supersedes` across editions; `~180 KiB` across JSON/BibTeX/CSL-JSON |
 | Known DQ issues / errata | Explicitly records arXiv-vs-journal publication years (e.g., Kleinjung–Wesolowski arXiv 2019 / J. AMS 2022; Jeannerod–Neiger–Villard arXiv 2018 / JSC 2020), distinguishes Le Gall FOCS 2012 ($\alpha > 0.30298$, Table 1) from Le Gall–Urrutia SODA 2018 ($\alpha > 0.31389$), and flags the verifier caution on Oct-2026 preprint `amanov2026polynomials`. |
 | Status | ready |
 
