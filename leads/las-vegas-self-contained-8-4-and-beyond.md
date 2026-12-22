@@ -9,6 +9,7 @@ submissions: []
 relations:
   - { rel: extends, target: concepts/folded-polynomial-indicator-and-2adic-las-vegas.md }
   - { rel: extends, target: concepts/blocked-carry-tables-and-tensor-power-jumps.md }
+  - { rel: extends, target: concepts/streamed-b-stored-r-gap-a-binary-jumps.md }
   - { rel: extends, target: overview/02-unconditional-las-vegas-8-4-proof.md }
   - { rel: bounds, target: negatives/las-vegas-8-4-barriers-n4-n2-tisp.md }
   - { rel: refutes, target: negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md }
@@ -17,9 +18,9 @@ relations:
 
 # Lead: Las Vegas 5-Point Frontier, Blocked-Jump Gap A ($4 < S < 5$), and $S > 6$ Below `6.589`
 
-> **Navigation:** [Home](../README.md) · [Leads Data](../data/leads.json) · [Blocked Carry Tables](../concepts/blocked-carry-tables-and-tensor-power-jumps.md) · [Archived Unconditional Proof](../overview/02-unconditional-las-vegas-8-4-proof.md) · [Revised Barriers](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md) · [Returning-Algebra & FMM Barriers](../negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
+> **Navigation:** [Home](../README.md) · [Leads Data](../data/leads.json) · [Streamed-B Gap A](../concepts/streamed-b-stored-r-gap-a-binary-jumps.md) · [Blocked Carry Tables](../concepts/blocked-carry-tables-and-tensor-power-jumps.md) · [Archived Unconditional Proof](../overview/02-unconditional-las-vegas-8-4-proof.md) · [Revised Barriers](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md) · [Returning-Algebra & Pencil Barriers](../negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 
-## Live Standings on `eigenlabs/binary-field-discrete-log-las-vegas/main` (`2026-12-22T02:30:00Z`)
+## Live Standings on `eigenlabs/binary-field-discrete-log-las-vegas/main` (`2026-12-22T03:25:00Z`)
 
 `eigenlabs/binary-field-discrete-log-las-vegas/main` remains **`open`** (`promotionMode: "manual"`, **zero promotions** across all 12 submissions; `sourceRef` updated on `2026-12-16T21:44:12Z` to `1dc3ae92ca7dc4511f07020ba6ca8e028a3f717f`, `activeEvaluationId: 16184340-3e9d-4f70-9fdc-1e032d22aa47`). Ten submissions hold `status: "review"` with `judgment.valid = true`, defining a **5-point Pareto frontier**:
 
@@ -39,15 +40,15 @@ relations:
 - **Staging repo access:** On `2026-12-21`, the GitHub staging repo `eigenlabs-yukon-staging/binary-field-discrete-log-las-vegas` returned HTTP `404` (`yukon sync --harness-only` could not `git fetch 1dc3ae92`), though `yukon submit` uploads tarballs directly to the Yukon API.
 - **Modular multi-file proofs:** `Holindauer`'s 8 accepted white-box submissions split large self-contained proofs across ~12–16 `.md` files under `submission/` (`<= 65,536` B/file, `<= 262,144` B total), enabling clean review without hitting single-file compression bottlenecks.
 
-## Active Open Pareto Targets & Edition 006 Research Progress
+## Active Open Pareto Targets & Edition 007 Research Progress
 
-1. **Gap A — $S \in (4, 5)$, $T \in (7, 8)$ (Completely Unpopulated):** Between `(8, 4)` and `(7, 5)` no point exists. Choosing $m \in (0, 1/2)$ in the returning-operator short top-bit binary-jump recurrence ([blocked-carry-tables-and-tensor-power-jumps.md](../concepts/blocked-carry-tables-and-tensor-power-jumps.md)) targets $(T, S) = (8 - 2m, 4 + 2m)$ — e.g., `(15/2, 9/2)` at $m = 1/4$ (with LG12 clearing Pass 1) or `(123/16, 9/2)` (VW12 only) — with strictly smaller precision $J = q^m < q^{1/2}$. *(Zero-FMM `(15/2, 32/7)` is ruled out by Obstruction 3 unless Pass 1 avoids `U_c R`.)*
+1. **Gap A — $S \in (4, 5)$, $T \in (7, 8)$ (Obstruction 2 CRACKED via Streamed-$B$ / Stored-$R$!):** Flipping $(J, K) = (q^{2-m}, q^m)$ ($M = 1$, [streamed-b-stored-r-gap-a-binary-jumps.md](../concepts/streamed-b-stored-r-gap-a-binary-jumps.md)) achieves strictly non-dominated Gap A points **`(31/4, 62/13) ≈ (7.750, 4.769)`**, **`(31/4, 24/5) = (7.75, 4.80)`**, and **`(249/32, 19/4) = (7.78125, 4.75)`** using **ONLY classical square VW12 ($\tau = 27/8$, zero tensor powers, zero Le Gall 2012)**, verified bit-for-bit (`20,795/20,795` PASS in `0.262s`) over genuine Fermat ring $M_0 = 2^{64} + 1$ with 6-prime CRT and composite non-squarefree $L \in \{441, 3575\}$ (plus bonus `(1662947/225000, 44/9) ≈ (7.391, 4.889)` if paired with $b = 3/2$ + LG12).
 2. **Gap B — $S > 6$, $T < 6.589$:** Single-level binary jumps require structured multiplication exponent $\tau < 2589/1000 = 2.589$ (since our Multi-Level Pass-1 Collapse Theorem collapses $L \ge 2$ back to $L = 1$).
 3. **Gap C — $S \in (5.275, 6)$, $T \in (6.589, 6.725)$:** Analyze continuous parameter optimization between `a29dd095` and `5d94c711`.
-4. **Edition 006 Verified Python Foundations (`20,638 / 20,638` PASS) & Refuted Detours ([las-vegas-returning-algebra-and-generic-fmm-barriers.md](../negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md)):**
-   - **Positive breakthroughs:** (a) Complete 4-chart (`00, 01, 10, 11`) `0`-diff taxonomy on BOTH $E_1 / \mathbb{F}_{16}$ (`|G| = 12`) and $E_1 / \mathbb{F}_{32}$ (`|G| = 28`), where $N_{\mathrm{coset}}$ Chart `01` completely resolves naive $\mathcal{D}_0$'s 8 boundary-branch diffs; (b) Zhang's `A_tr` is cyclic ($\dim \mathbb{Q}[A_{\mathrm{tr}}] = 73$) and separable mod `2939` and `655273`; (c) **Obstruction 3 (Pass-1 `U_c R`) 100% cleared** for all $m \le 6/17$ by Le Gall 2012 ($\alpha = 3/10$); (d) new 3-block coded-sum contraction improves generic 2-input `lem:coded` from `27/8` to $\tau = \frac{4}{3}\omega \le \frac{19}{6}$ (VW12 only), plus $H = 1$ Bluestein Teichmüller transform.
-   - **Refuted detours (`NO-GO`):** Single coordinate rows / $Q_4$ across all 4 charts (`655273`, `103`, `1278727`, `631`, `Y_00` `den > 10^8`); generic $k$-block FMM over `lem:coded` (Strassen 1988 $\frac{4}{3}\omega$ wall, `0` non-dominated hits even with precomputed $P$ + LG12 + VW12, `0` Gap A hits even at $\omega = 2$); and multi-level $L \ge 2$ binary jumps (Pass-1 Collapse Theorem).
-   - **Active Sprint-3 targets:** (1) Non-point geometric functionals $\ell \in Y^*$, Chart `01` bridge $C = N_j : Y \to V$, and 2-parameter geometric bases extending the clean `{I, A_g}` orbit (`dens = [1, 17]`); (2) isolating the exact structured elementary $b = 3/2$ bilinear tensor mechanism decoded from `Holindauer`'s `(2+b, 4/b)` and `(4-m, 2+m)` ($m + b = 96827/50000$) frontier.
+4. **Edition 007 Sole Remaining Blocker — Obstruction 1 Exhausted Across Entire 17-Quadric Pencil (`41,119 / 41,119` Cumulative PASS, [las-vegas-returning-algebra-and-generic-fmm-barriers.md](../negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md)):**
+   - **Proved irreducibility:** Cantor–Zassenhaus DDF proves $\mathcal{S} \cong \mathbb{Q} \times K_{72}$ ($K_{72}$ a single irreducible degree-72 number field) on both $E_1 / \mathbb{F}_{16}$ (`|G| = 12` and `|G| = 20`), with basis-independent `Tr(E_j)` prime norms (`655273`, `2939`, `184409`).
+   - **Exhausted pencil & variants (`0` smooth rows):** All `17` quadrics in the pencil of $\jmath(X) \subset \mathbb{P}^3(\mathbb{F}_{16})$ (`0/365` across all 5 non-split quadrics, `0/81` on `Y_{++}`, `0/72` on `Y_{+-}`, `0` on both cones), `0/73` on `tan10`-matched `N_coset` Chart `01`, `0/114` named/cell geometric + `0/18` non-single-row functionals, `c_Z = Q_4`, shifted $D_4 = 3[O]+[Z]$ (`bb = 4`), 2-isogeny $E_2 \cong E_1^{(2)}$, quadratic twist swap, and raw `U_{00}` 78–88% full-rank density.
+   - **What unlocks a live Gap A submission immediately:** Discovering ANY non-pencil / non-single-row cleared 2-input `lem:coded` multiplication tensor for $\mathcal{S}$ (which plugs straight into our already-audited VW12-only Streamed-$B$ / Stored-$R$ engine for `(31/4, 62/13)`).
 5. **Long-horizon barriers ($S < 4$ or $T < 8$ at $S = 4$):** Still gated by Barrier 1 ($q = \Omega(n^2)$ / $N = \Theta(n^4)$) and Barrier 3 (`DET` $\mathrm{TISP}(\operatorname{poly}(N), N^{1-\epsilon})$); see [las-vegas-8-4-barriers-n4-n2-tisp.md](../negatives/las-vegas-8-4-barriers-n4-n2-tisp.md).
 
 ## Stop Criteria

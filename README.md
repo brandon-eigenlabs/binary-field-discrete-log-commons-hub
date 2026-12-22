@@ -2,7 +2,7 @@
 
 [**Search the library**](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/) · [Interactive Explorer (`#lab`)](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/#lab) · [Contract & Thresholds](overview/00-contract-and-thresholds.md) · [Frontier Chronicle](overview/01-frontier-chronicle.md) · [Evidence (`COMMONS.md`)](COMMONS.md)
 
-> **Snapshot:** Edition 006 (`2026-12-22T02:30:00Z`) · **Deterministic Track:** `eigenlabs/binary-field-discrete-log/main` *(paused `2026-12-16T05:02:39Z`; staged `(31/3, 25/3)` audited PASS)* · **Las Vegas Track:** `eigenlabs/binary-field-discrete-log-las-vegas/main` *(open, 5-point frontier `(8, 4)` to `(6.589, 6)`, zero promotions; `20,638` exact assertions on Obstructions 1–3)* · **Standalone Reader:** [GitHub Pages Library](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/)
+> **Snapshot:** Edition 007 (`2026-12-22T03:25:00Z`) · **Deterministic Track:** `eigenlabs/binary-field-discrete-log/main` *(paused `2026-12-16T05:02:39Z`; staged `(31/3, 25/3)` audited PASS)* · **Las Vegas Track:** `eigenlabs/binary-field-discrete-log-las-vegas/main` *(open, 5-point frontier `(8, 4)` to `(6.589, 6)`, zero promotions; Streamed-$B$/Stored-$R$ Gap A `(31/4, 62/13)` audited PASS + `41,119` exact assertions)* · **Standalone Reader:** [GitHub Pages Library](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/)
 
 A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pareto benchmark on **deterministic classical polynomial-time discrete logarithms in arbitrary binary fields $\mathbb{F}_{2^n}$** — minimizing worst-case bit-time exponent $t$ and peak working-space exponent $s$ simultaneously on a fixed-tape Turing machine. Browse the offline standalone HTML reader and interactive exponent explorer (`#lab`) on [GitHub Pages](https://brandon-eigenlabs.github.io/binary-field-discrete-log-commons-hub/), or inspect every byte-identical Markdown page directly here on `wiki`.
 
@@ -36,7 +36,7 @@ A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pa
 - [overview/01-frontier-chronicle.md](overview/01-frontier-chronicle.md) — Chronological progression from quasi-polynomial DLP through the deterministic two-point frontier to the live Las Vegas track (Era 5)
 - [overview/02-unconditional-las-vegas-8-4-proof.md](overview/02-unconditional-las-vegas-8-4-proof.md) — Full archived `62,176`-byte unconditional self-contained fixed-tape Las Vegas proof of `(8, 4)` (zero granted premises, zero FMM, `286,798` Python assertions PASS)
 
-### Core Concepts (10 Atomic Pages)
+### Core Concepts (11 Atomic Pages)
 1. [Common-Unit Scaled Logarithms](concepts/common-unit-scaled-logarithms.md)
 2. [Two-Round Trace Interpolation](concepts/two-round-trace-interpolation.md)
 3. [Elliptic Presentation and CM Existence](concepts/elliptic-presentation-and-cm-existence.md)
@@ -47,6 +47,7 @@ A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pa
 8. [Two-Adic Bitstream and Mixed-Plane Lifts](concepts/two-adic-bitstream-and-mixed-plane-lifts.md)
 9. [Folded Polynomial-Indicator Compression and Two-Pass 2-Adic Las Vegas Lifting](concepts/folded-polynomial-indicator-and-2adic-las-vegas.md)
 10. [Blocked Carry Tables, Short Top-Bit Binary Jumps, and Tensor-Power Contractions](concepts/blocked-carry-tables-and-tensor-power-jumps.md)
+11. [Streamed-B / Stored-R Binary Jumps Cracking Las Vegas Gap A (New Ed. 007)](concepts/streamed-b-stored-r-gap-a-binary-jumps.md)
 
 ### Verified Primary Literature (11 Papers)
 - [zhang2026binarydlog](papers/zhang2026binarydlog.md) — Kaiyi Zhang (Preprint v1.3, Dec 2026)
@@ -70,7 +71,7 @@ A self-certifying Research Commons (`rc-store/1`) knowledge hub for the Yukon Pa
   - [Unbalanced Mixed-Plane Cut Below 66/5](leads/unbalanced-mixed-plane-cut-below-66-over-5.md)
   - [Sub-n^8 Space Krylov Condenser](leads/sub-n8-space-krylov-condenser.md)
 - **Quantified Negative Results:**
-  - [Las Vegas Returning-Algebra Single-Row, Generic-FMM & Multi-Level Barriers (New Ed. 006)](negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md)
+  - [Las Vegas Returning-Algebra Pencil-of-Quadrics, Generic-FMM & Multi-Level Barriers (Expanded Ed. 007)](negatives/las-vegas-returning-algebra-and-generic-fmm-barriers.md)
   - [Deterministic Sub-n^8 Binary-Jump Obstructions & Exact Dual Secant Symmetry (Ed. 005)](negatives/deterministic-binary-jump-returning-algebra-obstruction.md)
   - [Barriers at S = 4 vs. Blocked-Jump Bypass of T < 8 at S > 4 (Revised Ed. 004)](negatives/las-vegas-8-4-barriers-n4-n2-tisp.md)
   - [SNF Single Invariant Factor Blocks Batch 2-Adic Replacement](negatives/snf-single-invariant-factor-blocks-batch-2adic.md)

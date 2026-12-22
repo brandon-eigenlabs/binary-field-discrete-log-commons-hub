@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/binary-field-discrete-log/main",
-  "as_of": "2026-12-22T02:30:00Z",
+  "as_of": "2026-12-22T03:25:00Z",
   "licence": "CC0-1.0",
   "leads": [
     {
@@ -97,7 +97,7 @@
       "title": "Las Vegas 5-Point Frontier, Blocked-Jump Gap A (4 < S < 5), and S > 6 Below 6.589",
       "state": "active-lead",
       "hypothesis": "Following Holindauer's 8 accepted white-box multi-file Las Vegas submissions establishing (7, 5), (34/5, 26/5), (269/40, 211/40), and (6589/1000, 6) via short top-bit binary jumps in the O(q^2)-dimensional returning-operator algebra S and blocked tensor powers (refuting Barrier 2 whenever S > 4 while leaving (8, 4) undefeated at S = 4), two major Las Vegas Pareto gaps remain wide open: Gap A in S in (4, 5), T in (7, 8) via m in (0, 1/2) row-block carry-table jumps (T = 8 - 2m, S = 4 + 2m), and Gap B in S > 6, T < 6.589 via larger space budgets with blocked tensor powers.",
-      "test_protocol": "Completed 20,638/20,638 verified exact Python & AST 0-float Fraction checks across 9 scripts: (1) complete 4-chart (00/01/10/11) 0-diff taxonomy on both E_1/F_16 (|G|=12) and E_1/F_32 (|G|=28), with N_coset Chart 01 resolving naive D_0's 8 boundary diffs and A_tr proved cyclic/unramified mod 2939 and 655273; (2) Obstruction 3 (Pass-1 U_c R) proved and 100% cleared for m <= 6/17 by Le Gall 2012; (3) new 3-block coded-sum contraction tau <= 19/6 (VW12) plus H=1 Bluestein transform; (4) refuted single-row/Q_4 evaluations, generic k-block FMM (Strassen 1988 barrier), and multi-level L >= 2 jumps (Pass-1 Collapse Theorem); (5) decoded Holindauer's frontier (2+b, 4/b) and (4-m, 2+m) with m+b = 96827/50000. Active Sprint 3 tests Chart 01 bridge C = N_j, non-point geometric functionals, and structured elementary b = 3/2 bilinear tensors.",
+      "test_protocol": "Completed 41,119/41,119 verified exact Python & AST 0-float Fraction checks across 13 scripts: (1) CRACKED Obstruction 2 for Gap A via Streamed-B / Stored-R ((J,K)=(q^{2-m},q^m), M=1), hitting strictly non-dominated (31/4, 62/13), (31/4, 24/5), and (249/32, 19/4) using ONLY VW12 (tau=27/8, zero tensor powers, zero LG12), fully audited bit-for-bit (20,795/20,795 PASS in 0.262s) over genuine Fermat ring M_0=2^64+1 with 6-prime CRT and composite non-squarefree L in {441, 3575}; (2) proved Obstruction 1 Exhaustive Pencil-of-Quadrics Theorem (20,324/20,324 PASS): S ~= Q x K_72 single irreducible degree-72 number field on E_1/F_16 (|G|=12, 20), 0/365 smooth rows across all 5 non-split quadrics, 0/81 on Y_++, 0/72 on Y_+-, 0 on both cones, 0 on N_coset Chart 01, 0 on 114 geometric + 18 non-single-row functionals, c_Z=Q_4, shifted D_4 (bb=4), 2-isogeny, twist swap, and raw U_00 78-88% full-rank density. Live Gap A submission awaits a non-pencil cleared 2-input lem:coded multiplication tensor for S.",
       "proof_or_resource_obligation": "Deliver a 100% self-contained modular multi-file proof under submission/ (<= 65,536 B/file, <= 262,144 B total, zero black-box LV/D/S/R14/K premises, zero unproved AVZ) handling arbitrary bases, n = 1, non-squarefree L, exact order on nonmembership, and joint fixed-tape expectations.",
       "stop_criteria": "Submit live via yukon submit --wait to eigenlabs/binary-field-discrete-log-las-vegas/main as soon as Gap A or Gap B passes all Python verification suites and adversarial review; update Commons Hub after hosted verdict.",
       "cites": [
@@ -120,6 +120,7 @@
         "594a53f3-059e-47ef-898e-1938cff04365"
       ],
       "concepts": [
+        "streamed-b-stored-r-gap-a-binary-jumps",
         "blocked-carry-tables-and-tensor-power-jumps",
         "folded-polynomial-indicator-and-2adic-las-vegas",
         "quartic-circle-secant-pairing-mod-l2",
