@@ -1,0 +1,917 @@
+{
+  "schema": "yukon-commons-bibliography/1",
+  "challenge": "eigenlabs/binary-field-discrete-log/main",
+  "as_of": "2026-12-22T08:15:00Z",
+  "licence": "CC0-1.0",
+  "rights_notice": "Bibliographic metadata, theorem locators, and applicability annotations are dedicated under CC0-1.0. Cited preprints, journal articles, and code repositories remain under their respective authors' copyrights and licences.",
+  "domains": [
+    {
+      "id": "discrete-log",
+      "name": "Finite-Field Discrete Logarithms"
+    },
+    {
+      "id": "elliptic-curves",
+      "name": "Elliptic Curves & Complex Multiplication over Finite Fields"
+    },
+    {
+      "id": "linear-algebra",
+      "name": "Fast Matrix Multiplication, Approximant Bases & Rank Condensers"
+    },
+    {
+      "id": "arithmetic",
+      "name": "Fast Integer & Polynomial Arithmetic"
+    }
+  ],
+  "entries": [
+    {
+      "id": "zhang2026binarydlog",
+      "title": "A deterministic polynomial-time algorithm for discrete logarithms in binary fields",
+      "authors": [
+        "Kaiyi Zhang"
+      ],
+      "year": 2026,
+      "venue": "Preprint v1.3 (Tsinghua University / GitHub kzoacn/math, 117 pp.)",
+      "domain": "discrete-log",
+      "identifiers": {
+        "url": "https://github.com/kzoacn/math/blob/50ed6776ed8af0c3823a7fe0f94edb66f8f244a2/preprints/A-deterministic-polynomial-time-algorithm-for-discrete-logarithms-in-binary-fields-December-14-2026/paper.pdf",
+        "commit": "50ed6776ed8af0c3823a7fe0f94edb66f8f244a2"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1.1 & Sections 2-7 (interpolation.tex, parameters.tex, circles.tex, secants.tex, solution.tex, cost.tex)",
+          "claim": "Dense deterministic algorithm D achieving O~(n^14) bit time and O~(n^9) working bits via two-round trace interpolation, ordinary elliptic quartic plane sections, mod L^2 secant pairing, and batched composite-ring elimination."
+        },
+        {
+          "location": "Section 8 (fast.tex, Theorem 8.1 & Lemma 8.2)",
+          "claim": "Odd-determinant transfer matrix C0 = (q^3 + 1)I - qA == I (mod 2) with log2|det C0| = O~(n^4), Walsh-Hadamard all-circles action in O~(n^6 lambda) bit time, and prime-power digit recovery."
+        },
+        {
+          "location": "Section 10 (space.tex, Theorem 10.1)",
+          "claim": "Streaming 2-adic bitstream algorithm S achieving O~(n^14) bit time and O~(n^4) working bits via single-row determinant replacement."
+        },
+        {
+          "location": "Section 14 (mixed.tex, Lemma 14.1 & Corollary 14.2)",
+          "claim": "Selected-row mixed-plane multiplication R14 achieving n^(66/5 + o(1)) bit time and O~(n^4) working bits (or n^(40/3 + o(1)) without fast matrix multiplication)."
+        },
+        {
+          "location": "Sections 15-21 (adaptive.tex Theorem 15.1, dual.tex, blocks.tex, compact.tex, budget.tex, condense.tex Theorem 20.1, projector.tex Corollary 21.1)",
+          "claim": "Adaptive kernel solver K using block-Toeplitz shifted approximant generalized inverses and two-extraction folded Wronskian projectors achieving n^(9.6618 + o(1)) bit time and O~(n^8.486) working bits."
+        },
+        {
+          "location": "Section 27 (cm.tex, Proposition 27.1)",
+          "claim": "Elementary self-contained proof of existence of an ordinary elliptic curve over F_q with cyclic point group of prescribed order m = 4d(floor(q/(4d)) + 1)."
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "common-unit-scaled-logarithms",
+        "two-round-trace-interpolation",
+        "elliptic-presentation-and-cm-existence",
+        "quartic-circle-secant-pairing-mod-l2",
+        "odd-determinant-transfer-and-split-rule",
+        "block-toeplitz-approximant-generalized-inverse",
+        "two-extraction-folded-wronskian-projector",
+        "two-adic-bitstream-and-mixed-plane-lifts"
+      ],
+      "relevance": "Primary source defining the four granted reference routines (D, S, R14, K) in rules.md and the entire geometric/algebraic architecture open to self-contained improvement on the Pareto frontier.",
+      "limitations": "Preprint awaits external peer review; only single-tape polynomial existence (and a doubly-exponential explicit degree bound) is formally checked in Lean 4, while multitape exponents rely on mathematical derivation and Sections 14-21 depend on Amanov-van den Berg-Zuiddam (Oct 2026).",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "kleinjung2021quasipoly",
+      "title": "Discrete logarithms in quasi-polynomial time in finite fields of fixed characteristic",
+      "authors": [
+        "Thorsten Kleinjung",
+        "Benjamin Wesolowski"
+      ],
+      "year": 2022,
+      "venue": "Journal of the American Mathematical Society 35(2), 581-624 (arXiv:1906.10668, 2019)",
+      "domain": "discrete-log",
+      "identifiers": {
+        "doi": "10.1090/jams/985",
+        "arxiv": "1906.10668"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1.1 & Section 2",
+          "claim": "Proves expected quasi-polynomial time (p^n)^(2 log_2(n) + O(1)) for discrete logarithms in F_{p^n}^* of fixed characteristic p using elliptic-curve presentations and degree-2 descent traps."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "elliptic-presentation-and-cm-existence",
+        "quartic-circle-secant-pairing-mod-l2"
+      ],
+      "relevance": "Established the rigorous unconditional quasi-polynomial milestone for fixed-characteristic DLP via elliptic-curve presentations (embedding F_{q^d} via a Frobenius-translation fiber on an ordinary elliptic curve), directly motivating Zhang's deterministic quartic plane-section framework.",
+      "limitations": "Randomized expected quasi-polynomial time rather than deterministic polynomial time; does not directly transfer as a polynomial-time fixed-tape solver under rules.md.",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "waterhouse1969abelian",
+      "title": "Abelian varieties over finite fields",
+      "authors": [
+        "William C. Waterhouse"
+      ],
+      "year": 1969,
+      "venue": "Annales scientifiques de l'Ecole Normale Superieure (4) 2(4), 521-560",
+      "domain": "elliptic-curves",
+      "identifiers": {
+        "doi": "10.24033/asens.1183",
+        "url": "https://www.numdam.org/article/ASENS_1969_4_2_4_521_0.pdf"
+      },
+      "locators": [
+        {
+          "location": "Theorem 4.1 (pp. 536-539)",
+          "claim": "Classifies isogeny classes of elliptic curves over F_q by Frobenius trace t in the Hasse interval |t| <= 2 sqrt(q); in characteristic 2, every odd trace t with |t| < 2 sqrt(q) is realized by an ordinary elliptic curve over F_q."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "elliptic-presentation-and-cm-existence"
+      ],
+      "relevance": "Supplies the classical existence theorem guaranteeing an ordinary elliptic curve over F_q of target order m = q + 1 - t with odd Frobenius trace t in the Hasse interval.",
+      "limitations": "Proves existence of an isogeny class, not cyclicity of E(F_q) by itself (which requires Voloch 1988 or Zhang's self-contained CM lattice construction in Section 27).",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "voloch1988cyclic",
+      "title": "A note on elliptic curves over finite fields",
+      "authors": [
+        "Jose Felipe Voloch"
+      ],
+      "year": 1988,
+      "venue": "Bulletin de la Societe Mathematique de France 116(4), 455-458",
+      "domain": "elliptic-curves",
+      "identifiers": {
+        "doi": "10.24033/bsmf.2107",
+        "url": "https://www.numdam.org/item/10.24033/bsmf.2107.pdf"
+      },
+      "locators": [
+        {
+          "location": "Lemma 1 (p. 456)",
+          "claim": "An isogeny class of ordinary elliptic curves over F_q with trace t contains a curve whose rational point group E(F_q) is cyclic (corresponding to the maximal endomorphism order containing the Frobenius order)."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "elliptic-presentation-and-cm-existence"
+      ],
+      "relevance": "Combines with Waterhouse Theorem 4.1 to guarantee that the ordinary auxiliary curve E/F_q of prescribed order m = 4d(floor(q/(4d)) + 1) has cyclic group E(F_q), ensuring a point of exact order d and nontrivial 2-torsion structure.",
+      "limitations": "Non-constructive existence statement; in deterministic fixed-tape proofs, exhaustive search over F_q verifies the curve, or Section 27 (cm.tex) gives an elementary self-contained proof without invoking Deuring lifting.",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "vassilevskawilliams2012multiplying",
+      "title": "Multiplying matrices faster than Coppersmith-Winograd",
+      "authors": [
+        "Virginia Vassilevska Williams"
+      ],
+      "year": 2012,
+      "venue": "Proceedings of the 44th Annual ACM Symposium on Theory of Computing (STOC 2012), 887-898",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1145/2213977.2214056"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1 & Section 5",
+          "claim": "Proves the matrix multiplication exponent satisfies omega < 2.3727 (and in particular omega_Q < 2.3729 < 19/8 = 2.375 over Q) via higher tensor powers of the Coppersmith-Winograd tensor."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse",
+        "two-extraction-folded-wronskian-projector"
+      ],
+      "relevance": "Provides a universally accepted, peer-reviewed classical bound omega_Q < 19/8 that enables our self-contained (127/12, 25/3) Pareto frontier construction without relying on the Oct-2026 AVZ preprint.",
+      "limitations": "Yields border-rank/asymptotic bilinear existence over Q; fixed-tape uniformity requires converting border rank to exact rational bilinear rank (Bini) and bounding formula description length <= floor(log2 log2(n+4)) so denominators stay coprime to L and auxiliary primes > 12c.",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "legall2012rectangular",
+      "title": "Faster algorithms for rectangular matrix multiplication",
+      "authors": [
+        "Francois Le Gall"
+      ],
+      "year": 2012,
+      "venue": "Proceedings of the 53rd Annual IEEE Symposium on Foundations of Computer Science (FOCS 2012), 514-523",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1109/FOCS.2012.80",
+        "arxiv": "1204.1111"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1 & Table 1 (arXiv:1204.1111)",
+          "claim": "Establishes dual rectangular matrix multiplication exponent alpha > 0.30298 and direct upper bounds omega(1, 1, 0.80) < 2.224790 and omega(1, 1, 0.85) < 2.260830 (note: follow-up Le Gall & Urrutia SODA 2018, arXiv:1708.05622, raised alpha > 0.31389)."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "two-extraction-folded-wronskian-projector"
+      ],
+      "relevance": "Tightens the Regime-2 displacement product (n^4 x n^(10/3)) x (n^(10/3) x n^4) (aspect ratio beta = 5/6) at peak space S = 25/3: linear convexity at alpha >= 3/10 gives T <= 220/21 (~10.476), Le Gall-Urrutia alpha >= 31/100 (> 0.31389) gives T <= 1445/138 (~10.471), and direct Table 1 interpolation at beta = 5/6 reaches ~10.329.",
+      "limitations": "Distinguish FOCS 2012 (alpha > 0.30298, plus direct Table 1 values at k = 0.80, 0.85) from Le Gall & Urrutia SODA 2018 (alpha > 0.31389); as with square FMM, fixed-tape uniformity requires explicit rational bilinear search over rectangular tensors.",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "amanov2026polynomials",
+      "title": "Multiplying matrices via polynomials: exposition and barriers",
+      "authors": [
+        "Alimzhan Amanov",
+        "Maxim van den Berg",
+        "Jeroen Zuiddam"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2610.30054 (October 21, 2026)",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "arxiv": "2610.30054",
+        "url": "https://arxiv.org/abs/2610.30054"
+      },
+      "locators": [
+        {
+          "location": "Theorems 1.1 and 1.2 (p. 2)",
+          "claim": "Proves omega_F <= 9/4 and dual exponent alpha_F >= 1/2 over arbitrary fields, with rectangular exponent f(a,b,c) = u + v + max(0, (u+v)w - uv)^2 / (4uvw) for sorted dimensions u >= v >= w."
+        }
+      ],
+      "transfer_status": "context-only",
+      "concepts": [
+        "two-adic-bitstream-and-mixed-plane-lifts",
+        "two-extraction-folded-wronskian-projector"
+      ],
+      "relevance": "Used internally by Zhang v1.3 Sections 14-21 to obtain the granted premises R14 = (66/5, 4) and K = (9.6618, 8.486), and underlies the unbalanced mixed-plane cut improving 66/5 to 40/3 - (5 - sqrt(13))/9 (~13.1784).",
+      "limitations": "CRITICAL VERIFIER CAUTION: Because arXiv:2610.30054 is an October 2026 preprint outside the explicit premises D, S, R14, K of rules.md, citing it without a self-contained in-proof derivation risks rejection under binary-dlog-validity-v1 (the hosted judge cannot retrieve external sources).",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "forbes2013wronskian",
+      "title": "Explicit Noether normalization for simultaneous conjugation via polynomial identity testing",
+      "authors": [
+        "Michael A. Forbes",
+        "Amir Shpilka"
+      ],
+      "year": 2013,
+      "venue": "APPROX-RANDOM 2013, LNCS 8096, 527-542 (arXiv:1303.0084)",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1007/978-3-642-40328-6_37",
+        "arxiv": "1303.0084"
+      },
+      "locators": [
+        {
+          "location": "Section 3-4 (hitting sets & Wronskian rank preservation; cf. Forbes-Shpilka arXiv:1111.0663 & Forbes-Guruswami arXiv:1411.7455 Construction 2.7 / Section 6)",
+          "claim": "Develops explicit deterministic hitting-set and folded Wronskian rank-condenser constructions using powers of a high-order multiplicative element omega, preserving linear independence of low-rank subspaces over sufficiently large fields."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "two-extraction-folded-wronskian-projector"
+      ],
+      "relevance": "Provides the deterministic rank-condenser mechanism behind Zhang v1.3 Section 20 Lemma 20.2 (folded Wronskian windows V_l with order >= 12c element omega mod D) and our two-extraction projector in O~(n^(25/3)) space.",
+      "limitations": "Classical analysis assumes a field of characteristic 0 or large prime; over composite residue rings Z/DZ with prime powers, every prime divisor ell | D must exceed 12c and zero-divisor pivots must trigger the modulus-split rule.",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "jeannerod2018approximant",
+      "title": "Fast computation of approximant bases in canonical form",
+      "authors": [
+        "Claude-Pierre Jeannerod",
+        "Vincent Neiger",
+        "Gilles Villard"
+      ],
+      "year": 2020,
+      "venue": "Journal of Symbolic Computation 98, 192-224 (arXiv:1801.04553, 2018)",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1016/j.jsc.2019.07.011",
+        "arxiv": "1801.04553"
+      },
+      "locators": [
+        {
+          "location": "Section 3 (PM-Basis / divide-and-conquer shifted approximant basis)",
+          "claim": "Computes a shifted Popov/canonical approximant basis for an m x n polynomial matrix of precision order sigma in O~(m^(omega-1) n sigma) field operations using divide-and-conquer M-Basis recursion."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse"
+      ],
+      "relevance": "Directly underpins the shifted approximant basis solve for [F(T), -I_{b0}] v == 0 (mod T^(2t0 - 1)) in Zhang v1.3 Section 17 and our (127/12, 25/3) Stage-1 generalized inverse W0 G W0 = W0 without requiring nonsingular leading principal minors.",
+      "limitations": "Original algorithm is stated over a field; over composite rings Z/DZ, every pivot test either succeeds as a unit or exhibits a nontrivial gcd splitting D into coprime children.",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "pohlig1978improved",
+      "title": "An improved algorithm for computing logarithms over GF(p) and its cryptographic significance",
+      "authors": [
+        "Stephen C. Pohlig",
+        "Martin E. Hellman"
+      ],
+      "year": 1978,
+      "venue": "IEEE Transactions on Information Theory 24(1), 106-110",
+      "domain": "discrete-log",
+      "identifiers": {
+        "doi": "10.1109/TIT.1978.1055817"
+      },
+      "locators": [
+        {
+          "location": "Section II (pp. 106-108)",
+          "claim": "Reduces discrete logarithm computation in a cyclic group of order M = prod p_i^{e_i} to prime-power subgroups via digit-by-digit base-p extraction and Chinese Remainder Theorem reconstruction."
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "common-unit-scaled-logarithms"
+      ],
+      "relevance": "Deployed verbatim in the baseline (14, 9) and both live Yukon submissions (322d7551, 6604a380) to clear all small prime powers p <= 2q (or p <= 12c in our Stage-1 construction) without tables via deterministic O(p) linear scans.",
+      "limitations": "Requires knowing the factorization of the smooth part A and incurs O(p) linear scan cost per digit in deterministic small space; cannot factor or solve the large cofactor L.",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "harvey2021integer",
+      "title": "Integer multiplication in time O(n log n)",
+      "authors": [
+        "David Harvey",
+        "Joris van der Hoeven"
+      ],
+      "year": 2021,
+      "venue": "Annals of Mathematics 193(2), 563-617",
+      "domain": "arithmetic",
+      "identifiers": {
+        "doi": "10.4007/annals.2021.193.2.4",
+        "url": "https://annals.math.princeton.edu/2021/193-2/p04"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1.1 (p. 564)",
+          "claim": "Two b-bit integers can be multiplied in O(b log b) bit operations on a deterministic multitape Turing machine with a fixed number of tapes."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse",
+        "two-extraction-folded-wronskian-projector",
+        "two-adic-bitstream-and-mixed-plane-lifts"
+      ],
+      "relevance": "Establishes quasilinear O~(b) bit-level integer and polynomial multiplication on fixed-tape Turing machines (with Schonhage-Strassen O(b log b log log b) already sufficient up to polylog factors), grounding all O~(t^omega b) modular matrix multiplication and Kronecker-packed convolution costs.",
+      "limitations": "Hides large constant factors; affects only polylogarithmic factors, which do not alter the Big O polynomial growth exponents scored by binary-dlog-scoring-v1.",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "couveignes2009elliptic",
+      "title": "Elliptic periods for finite fields",
+      "authors": [
+        "Jean-Marc Couveignes",
+        "Reynald Lercier"
+      ],
+      "year": 2009,
+      "venue": "Finite Fields and Their Applications 15(1), 1-22",
+      "domain": "elliptic-curves",
+      "identifiers": {
+        "doi": "10.1016/j.ffa.2008.07.004"
+      },
+      "locators": [
+        {
+          "location": "Sections 2-4 (pp. 3-14)",
+          "claim": "Constructs explicit normal bases and cyclic degree-d extensions of F_q using torsion translations on an elliptic curve E/F_q with d | |E(F_q)|, laying the algebraic foundation for elliptic-curve presentations of finite fields."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "elliptic-presentation-and-cm-existence",
+        "two-round-trace-interpolation"
+      ],
+      "relevance": "Originates the elliptic-period construction of F_{q^d} via cyclic torsion translation on an elliptic curve over F_q, later adopted by Kleinjung-Wesolowski (2022) and Zhang (2026), and motivates higher-genus abelian/Kummer period models to break the genus-1 Hasse-interval bound q = Omega(n^2).",
+      "limitations": "Genus-1 elliptic periods require d | |E(F_q)|, which by Waterhouse's Hasse bound forces q = Omega(d^2) = Omega(n^2) for generic prime degrees n.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "joux2014index",
+      "title": "A new index calculus algorithm with complexity L(1/4+o(1)) in small characteristic",
+      "authors": [
+        "Antoine Joux"
+      ],
+      "year": 2014,
+      "venue": "Selected Areas in Cryptography (SAC 2013), LNCS 8282, Springer, 355-379",
+      "domain": "discrete-log",
+      "identifiers": {
+        "doi": "10.1007/978-3-642-54116-2_21"
+      },
+      "locators": [
+        {
+          "location": "Sections 2-4 (Frobenius representation & PGL_2 pinpointing)",
+          "claim": "Introduces the Frobenius representation and systematic PGL_2(F_q)-equivariant bilinear relation generation in small characteristic, breaking the L(1/3) barrier down to heuristic L(1/4 + o(1))."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "quartic-circle-secant-pairing-mod-l2"
+      ],
+      "relevance": "Introduced the Frobenius representation and PGL_2(F_q) rational-function relation generation that launched the modern small-characteristic DLP revolution and motivates PGL_2(F_q)-equivariant association-scheme incidence designs.",
+      "limitations": "Heuristic relation independence and subexponential L(1/4 + o(1)) runtime rather than rigorous polynomial time.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "barbulescu2014heuristic",
+      "title": "A heuristic quasi-polynomial algorithm for discrete logarithm in finite fields of small characteristic",
+      "authors": [
+        "Razvan Barbulescu",
+        "Pierrick Gaudry",
+        "Antoine Joux",
+        "Emmanuel Thome"
+      ],
+      "year": 2014,
+      "venue": "Advances in Cryptology - EUROCRYPT 2014, LNCS 8441, Springer, 1-16",
+      "domain": "discrete-log",
+      "identifiers": {
+        "doi": "10.1007/978-3-642-55220-5_1"
+      },
+      "locators": [
+        {
+          "location": "Sections 3-5 (pp. 5-14)",
+          "claim": "Achieves heuristic quasi-polynomial runtime n^(O(log n)) for discrete logarithms in F_{q^k} of small characteristic by combining Frobenius representation with recursive PGL_2(F_q) degree-2 descent."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "elliptic-presentation-and-cm-existence"
+      ],
+      "relevance": "First algorithm to break below subexponential complexity into quasi-polynomial time n^(O(log n)) in small characteristic via PGL_2(F_q) degree-2 descent.",
+      "limitations": "Depends on unproved heuristic assumptions regarding non-existence of descent traps and full rank of linear-factor-base relations.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "granger2018discrete",
+      "title": "On the discrete logarithm problem in finite fields of fixed characteristic",
+      "authors": [
+        "Robert Granger",
+        "Thorsten Kleinjung",
+        "Jens Zumbragel"
+      ],
+      "year": 2018,
+      "venue": "Transactions of the American Mathematical Society 370(5), 3129-3145",
+      "domain": "discrete-log",
+      "identifiers": {
+        "doi": "10.1090/tran/7027"
+      },
+      "locators": [
+        {
+          "location": "Sections 2-4 (pp. 3131-3143)",
+          "claim": "Develops an independent quasi-polynomial algorithm and the ZigZag / degree-2 elimination strategy for fixed-characteristic finite fields, rigorously eliminating several heuristic steps in the factor-base relation phase."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "elliptic-presentation-and-cm-existence"
+      ],
+      "relevance": "Provides an independent quasi-polynomial elimination framework (ZigZag descent) and rigorous relation-phase techniques bridging BGJT (2014) and Kleinjung-Wesolowski (2022).",
+      "limitations": "Still requires quasi-polynomial descent depth and does not yield polynomial-time fixed-tape bounds on its own.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "dixon1982exact",
+      "title": "Exact solution of linear equations using p-adic expansions",
+      "authors": [
+        "John D. Dixon"
+      ],
+      "year": 1982,
+      "venue": "Numerische Mathematik 40(1), 137-141",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1007/BF01459082"
+      },
+      "locators": [
+        {
+          "location": "Sections 2-3 (pp. 137-140)",
+          "claim": "Computes the exact rational solution x = A^(-1) b of an N x N nonsingular integer system by lifting one p-adic digit per step via r_{k+1} = (r_k - A x_k)/p and rational reconstruction."
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "two-adic-bitstream-and-mixed-plane-lifts",
+        "folded-polynomial-indicator-and-2adic-las-vegas",
+        "streamed-b-stored-r-gap-a-binary-jumps"
+      ],
+      "relevance": "The foundational p-adic lifting algorithm directly powering Zhang's streaming routine S = (14, 4), the Las Vegas baseline LV = (8, 4) (2-adic lifting on P == I mod 2 in O~(N^2) = O~(n^8) bit time and O~(N) = O~(n^4) bits), and Phase 1 of Streamed-B/Stored-R.",
+      "limitations": "Advances only one p-adic digit per matrix-vector product, hitting a sharp Omega(N^2) = Omega(n^8) bit-time wall on an N = q^2 = n^4 system unless paired with structured multi-bit jumps or smaller N.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "wiedemann1986solving",
+      "title": "Solving sparse linear equations over finite fields",
+      "authors": [
+        "Douglas H. Wiedemann"
+      ],
+      "year": 1986,
+      "venue": "IEEE Transactions on Information Theory 32(1), 54-62",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1109/TIT.1986.1057137"
+      },
+      "locators": [
+        {
+          "location": "Sections II-IV (pp. 55-60)",
+          "claim": "Solves an N x N sparse linear system over a finite field F in O(N) matrix-vector products and O(N) field elements of storage using scalar Krylov projections u^T A^k b and Berlekamp-Massey minimal polynomial recovery."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse"
+      ],
+      "relevance": "Establishes O(N)-space Krylov black-box linear algebra over finite fields; clarifies why black-box Krylov over Z/LZ (n = N^(1/4) bits per entry) costs O~(N^2 * n) = O~(n^9) bit time, strictly slower than 2-adic Dixon (8, 4).",
+      "limitations": "Over Z/LZ with log_2(L) = n = N^(1/4), scalar Wiedemann pays an extra factor of n per field operation (T = 9 > 8), and over F_2 it still requires 2N matvecs = O(N^2) = O(n^8).",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "coppersmith1994solving",
+      "title": "Solving homogeneous linear equations over GF(2) via block Wiedemann algorithm",
+      "authors": [
+        "Don Coppersmith"
+      ],
+      "year": 1994,
+      "venue": "Mathematics of Computation 62(205), 333-350",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.2307/2153413"
+      },
+      "locators": [
+        {
+          "location": "Sections 2-5 (pp. 335-347)",
+          "claim": "Generalizes Wiedemann's algorithm to m x n block projections X^T A^k Y of length N/m + N/n + O(1), reducing Krylov sequence depth by a factor of block size at the cost of matrix Pad\u00e9 / approximant basis recovery."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse"
+      ],
+      "relevance": "Foundation of all modern block-Krylov sparse linear solvers (Kaltofen 1995, Villard 1997, EGGSV 2006/2007, Casacuberta-Kyng 2022) and Zhang's Section 17 block-Toeplitz approximant generalized inverse.",
+      "limitations": "Total sequential work over a general black-box matrix A with matvec cost mu = O(N) remains Omega(N * mu) = Omega(N^2) because K = O(N/B) steps each apply A to B vectors.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "kaltofen1995analysis",
+      "title": "Analysis of Coppersmith's block Wiedemann algorithm for the parallel solution of sparse linear systems",
+      "authors": [
+        "Erich Kaltofen"
+      ],
+      "year": 1995,
+      "venue": "Mathematics of Computation 64(210), 777-806",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1090/S0025-5718-1995-1287668-3"
+      },
+      "locators": [
+        {
+          "location": "Theorems 1-3 (pp. 784-798)",
+          "claim": "Provides the first rigorous probabilistic analysis of Coppersmith's block Wiedemann algorithm over arbitrary finite fields via matrix generating-polynomial recovery and Schur-complement rank bounds."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse"
+      ],
+      "relevance": "Establishes rigorous failure-probability bounds for Las Vegas block-Krylov solvers over finite fields and links matrix Pad\u00e9 approximation directly to sparse linear-system solving.",
+      "limitations": "Requires large field size (or extension field) for high-probability non-degeneracy and retains Omega(N^2) sequential work for O(N)-cost matvecs.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "villard1997further",
+      "title": "Further analysis of Coppersmith's block Wiedemann algorithm for the solution of sparse linear systems",
+      "authors": [
+        "Gilles Villard"
+      ],
+      "year": 1997,
+      "venue": "Proceedings of ISSAC 1997, ACM, 32-39",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1145/258726.258741"
+      },
+      "locators": [
+        {
+          "location": "Theorems 2.3 & 3.1 (pp. 34-37)",
+          "claim": "Tightens the degree bounds and invariant-factor recovery conditions for Coppersmith's block Wiedemann algorithm, proving exact conditions under which block projections preserve full Smith/Frobenius structure."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse"
+      ],
+      "relevance": "Sharpens block-Wiedemann invariant-factor theory and directly connects block Krylov projections to Smith Normal Form structure (cf. our SNF negative result and multi-row coprime-ideal embeddings).",
+      "limitations": "Still bound by the sequential Omega(N^2) Krylov work floor for general O(N)-matvec matrices.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "storjohann2005shifted",
+      "title": "The shifted number system for fast linear algebra on integer matrices",
+      "authors": [
+        "Arne Storjohann"
+      ],
+      "year": 2005,
+      "venue": "Journal of Complexity 21(4), 609-650",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1016/j.jco.2005.04.002"
+      },
+      "locators": [
+        {
+          "location": "Sections 3-7 (pp. 616-642)",
+          "claim": "Introduces the shifted number system and high-order p-adic lifting, solving N x N dense integer linear systems and computing determinants in O~(N^omega log ||A||) bit operations via Las Vegas doubling."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "blocked-carry-tables-and-tensor-power-jumps",
+        "streamed-b-stored-r-gap-a-binary-jumps"
+      ],
+      "relevance": "Direct classical ancestor of high-order / multi-bit binary-jump lifting (`B_hi`, centered carry tables, and Newton doubling in S), and benchmark reference for exact integer linear algebra.",
+      "limitations": "For a general N x N matrix A, high-order lifting stores dense N x N residues (O~(N^2) = O~(n^8) space, O~(N^omega) > O~(n^9.48) bit time), failing to beat (8, 4) unless A lies in an O(N)-dimensional algebra or N << n^4.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "eberly2006sparse",
+      "title": "Solving sparse rational linear systems",
+      "authors": [
+        "Wayne Eberly",
+        "Mark Giesbrecht",
+        "Pascal Giorgi",
+        "Arne Storjohann",
+        "Gilles Villard"
+      ],
+      "year": 2006,
+      "venue": "Proceedings of ISSAC 2006, ACM, 63-70 (arXiv:cs/0603082)",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1145/1145768.1145785",
+        "arxiv": "cs/0603082"
+      },
+      "locators": [
+        {
+          "location": "Sections 2-4 (pp. 64-69)",
+          "claim": "Combines block-Krylov Hankel projections with p-adic lifting to solve sparse N x N rational linear systems in sub-cubic bit complexity O~(N^(2.5)) (for O~(N)-sparse matrices), outperforming dense O~(N^(omega+1)) lifting."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse"
+      ],
+      "relevance": "Bridges sparse black-box block Krylov with Dixon/Storjohann p-adic lifting over Q, establishing the exact state-of-the-art black-box rational solver baseline.",
+      "limitations": "Bit complexity O~(N^2.5) = O~(n^10) on N = q^2 = n^4 (when full N-bit output height is materialized) cannot beat Zhang's (8, 4) Las Vegas baseline (which only needs n = N^(1/4) bits of output mod L via 1-bit Dixon).",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "eberly2007faster",
+      "title": "Faster inversion and other black box matrix computations using efficient block projections",
+      "authors": [
+        "Wayne Eberly",
+        "Mark Giesbrecht",
+        "Pascal Giorgi",
+        "Arne Storjohann",
+        "Gilles Villard"
+      ],
+      "year": 2007,
+      "venue": "Proceedings of ISSAC 2007, ACM, 143-150 (arXiv:cs/0701188)",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1145/1277548.1277569",
+        "arxiv": "cs/0701188"
+      },
+      "locators": [
+        {
+          "location": "Sections 2-4 (pp. 144-149)",
+          "claim": "Inverts an N x N sparse black-box matrix over a finite field faster than dense matrix multiplication O(N^omega) by decomposing A^(-1) into block-Krylov matrices and low-displacement-rank block-Hankel inverses."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse"
+      ],
+      "relevance": "Introduced the block-Krylov + block-Hankel inversion decomposition later improved by Peng-Vempala (2021) and Casacuberta-Kyng (2022), and directly parallels Zhang's Section 17 block-Toeplitz generalized inverse.",
+      "limitations": "Explicit inversion over F_2 still requires Omega(N^2) = Omega(n^8) bits of output and > N^2.21 operations, lying strictly above the Las Vegas frontier (6.589, 6) to (8, 4).",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "peng2021solving",
+      "title": "Solving sparse linear systems faster than matrix multiplication",
+      "authors": [
+        "Richard Peng",
+        "Santosh Vempala"
+      ],
+      "year": 2021,
+      "venue": "Proceedings of SODA 2021, SIAM, 504-521 (arXiv:2007.10254)",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1137/1.9781611976465.31",
+        "arxiv": "2007.10254"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1.1 & Section 2 (arXiv:2007.10254)",
+          "claim": "Solves O~(N)-sparse, poly(N)-conditioned linear systems over R in O(N^2.331645) bit operations (strictly beating O(N^omega) for all omega > 2) via randomized block Krylov and recursive low-displacement-rank Hankel solvers."
+        }
+      ],
+      "transfer_status": "context-only",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse"
+      ],
+      "relevance": "Milestone showing general sparse linear systems beat dense FMM O(N^omega), while simultaneously confirming that general black-box sparse solvers remain strictly above O(N^2) = O(n^8) on Zhang's N = q^2 system.",
+      "limitations": "Formulated over R (numerical conditioning) with exponent 2.331645 > 2 (translating to T > 9.32 > 8 at N = n^4).",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "casacuberta2022faster",
+      "title": "Faster sparse matrix inversion and rank computation in finite fields",
+      "authors": [
+        "Silvia Casacuberta",
+        "Rasmus Kyng"
+      ],
+      "year": 2022,
+      "venue": "13th Innovations in Theoretical Computer Science Conference (ITCS 2022), arXiv:2106.09830",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "arxiv": "2106.09830"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1.1 & Sections 3-5 (arXiv:2106.09830)",
+          "claim": "Computes explicit inverse, rank, and nullspace of an O~(N)-sparse N x N matrix over a finite field in O(N^2.2131) expected field operations by pairing EGGSV block-Krylov decomposition with fast rectangular FMM low-displacement-rank block-Hankel inversion."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "block-toeplitz-approximant-generalized-inverse"
+      ],
+      "relevance": "Best known general black-box sparse finite-field matrix inversion and nullspace algorithm; establishes our sharp quantitative Black-Box Sparse Quadratic Wall (N^2.2131 = n^8.8524 > 8 > 6.589 at N = q^2 = n^4).",
+      "limitations": "Exponent 2.2131 > 2 yields T = 8.8524 > 8 even over F_2 at N = n^4, and explicit inverse storage exceeds S = 8.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "bini1980relations",
+      "title": "Relations between exact and approximate bilinear algorithms. Applications",
+      "authors": [
+        "Dario Bini"
+      ],
+      "year": 1980,
+      "venue": "Calcolo 17(1), 87-97",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1007/BF02575865"
+      },
+      "locators": [
+        {
+          "location": "Theorem 2.5 & Section 3 (pp. 90-95)",
+          "claim": "Proves that any approximate (border-rank) bilinear algorithm of degree d and rank r converts to an exact bilinear algorithm of rank at most (d+1) r (and via tensor powers yields identical asymptotic exponent), enabling exact rational FMM formulas over Q."
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "two-extraction-folded-wronskian-projector"
+      ],
+      "relevance": "Deployed directly in Lemma 1.1 of our staged deterministic (31/3, 25/3) proof to convert border-rank square (VW12) and rectangular (Le Gall 2012 Table 1) FMM decompositions into exact rational bilinear formulas with bounded denominators coprime to L.",
+      "limitations": "Converting border rank to exact rank introduces a polynomial factor (d+1) per tensor power that vanishes only asymptotically.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "alder1981algorithmic",
+      "title": "On the algorithmic complexity of associative algebras",
+      "authors": [
+        "Antonio Alder",
+        "Volker Strassen"
+      ],
+      "year": 1981,
+      "venue": "Theoretical Computer Science 15(2), 201-211",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1016/0304-3975(81)90117-7"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1 (pp. 202-206)",
+          "claim": "Proves that the bilinear rank R(A) of multiplication in any finite-dimensional associative algebra A over a field satisfies R(A) >= 2 dim(A) - t, where t is the number of maximal two-sided ideals of A."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "blocked-carry-tables-and-tensor-power-jumps"
+      ],
+      "relevance": "Establishes the fundamental bilinear-complexity theory of finite-dimensional commutative algebras such as Zhang's returning-operator algebra S ~= Q x K_72 (t = 2, dim = 73 -> R(S) >= 144, achievable via FFT/evaluation only over splitting fields, not directly in an arbitrary coordinate basis).",
+      "limitations": "Characterizes abstract bilinear rank over a field without accounting for fixed-tape bit-length, denominator clearing c_B, or explicit F_q^2-indexed polynomial-indicator evaluation.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "strassen1988asymptotic",
+      "title": "The asymptotic spectrum of tensors",
+      "authors": [
+        "Volker Strassen"
+      ],
+      "year": 1988,
+      "venue": "Journal fur die reine und angewandte Mathematik (Crelle) 384, 102-152",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1515/crll.1988.384.102"
+      },
+      "locators": [
+        {
+          "location": "Sections 3-5 (pp. 122-148)",
+          "claim": "Introduces the asymptotic spectrum of tensors and establishes the generic asymptotic rank bound R~(T) <= N^((2/3) omega) for generic N x N x N tensors via 3-way matrix-multiplication reduction."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "blocked-carry-tables-and-tensor-power-jumps",
+        "streamed-b-stored-r-gap-a-binary-jumps"
+      ],
+      "relevance": "Exact theoretical source of our verified Obstruction 2A barrier: every generic k-block contraction of 2-input lem:coded reduces to the 3-block simplex and hits Strassen's bound tau = (4/3) omega <= 19/6 (VW12), proving why generic FMM cannot beat (7, 5) or (6.589, 6) without Streamed-B/Stored-R or structured tensors.",
+      "limitations": "Beating (2/3) omega for generic N x N x N tensors remains a major open problem in algebraic complexity.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "legall2018improved",
+      "title": "Improved rectangular matrix multiplication using powers of the Coppersmith-Winograd tensor",
+      "authors": [
+        "Francois Le Gall",
+        "Florent Urrutia"
+      ],
+      "year": 2018,
+      "venue": "Proceedings of SODA 2018, SIAM, 1029-1046 (arXiv:1708.05622)",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1137/1.9781611975031.67",
+        "arxiv": "1708.05622"
+      },
+      "locators": [
+        {
+          "location": "Theorem 1 & Table 1 (arXiv:1708.05622)",
+          "claim": "Raises the dual rectangular matrix multiplication exponent to alpha > 0.31389 (in particular alpha >= 31/100) and tightens omega(1, 1, k) across all k in (0, 1] using fourth powers of the Coppersmith-Winograd tensor."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "two-extraction-folded-wronskian-projector"
+      ],
+      "relevance": "Tightens classical rectangular matrix multiplication bounds used in deterministic Regime-2 displacement products, Casacuberta-Kyng (2022), and Streamed-B/Stored-R Pass-1/Phase-4a convex tradeoffs.",
+      "limitations": "Like FOCS 2012, fixed-tape uniformity requires Bini conversion and bounded-length rational formula enumeration with denominators coprime to L.",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "alman2025asymmetry",
+      "title": "More asymmetry yields faster matrix multiplication",
+      "authors": [
+        "Josh Alman",
+        "Ran Duan",
+        "Virginia Vassilevska Williams",
+        "Yinzhan Xu",
+        "Zixuan Xu",
+        "Renfei Zhou"
+      ],
+      "year": 2025,
+      "venue": "Proceedings of SODA 2025, SIAM, 2005-2039 (arXiv:2404.16349)",
+      "domain": "linear-algebra",
+      "identifiers": {
+        "doi": "10.1137/1.9781611978322.63",
+        "arxiv": "2404.16349"
+      },
+      "locators": [
+        {
+          "location": "Theorems 1.1 & 1.2 (arXiv:2404.16349)",
+          "claim": "Refines the asymmetric laser method on higher powers of the Coppersmith-Winograd tensor to achieve peer-reviewed omega < 2.371339 and improved rectangular exponents omega(1, 1, k) and dual exponent alpha > 0.321334."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "two-extraction-folded-wronskian-projector",
+        "streamed-b-stored-r-gap-a-binary-jumps"
+      ],
+      "relevance": "Current peer-reviewed state of the art for classical square and rectangular matrix multiplication (independent of the unrefereed Oct-2026 AVZ preprint), tightening both deterministic Wronskian schedules and Streamed-B/Stored-R Gap A exponents.",
+      "limitations": "Improves omega only in the third decimal place relative to VW12 (2.371339 vs 2.3727); cannot cross Strassen's generic-block barrier for Gap B (which requires omega < 2.059).",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "id": "kedlaya2011fast",
+      "title": "Fast polynomial factorization and modular composition",
+      "authors": [
+        "Kiran S. Kedlaya",
+        "Christopher Umans"
+      ],
+      "year": 2011,
+      "venue": "SIAM Journal on Computing 40(6), 1767-1802",
+      "domain": "arithmetic",
+      "identifiers": {
+        "doi": "10.1137/08073408X"
+      },
+      "locators": [
+        {
+          "location": "Theorems 1.1 & 5.1 (pp. 1768-1790)",
+          "claim": "Achieves near-linear time d^(1+o(1)) (log q)^(1+o(1)) for modular composition and multipoint evaluation of multivariate polynomials over finite fields via multimodular lifting and Kronecker substitution."
+        }
+      ],
+      "transfer_status": "context-only",
+      "concepts": [
+        "folded-polynomial-indicator-and-2adic-las-vegas"
+      ],
+      "relevance": "Establishes the fundamental multimodular multivariate multipoint-evaluation paradigm over finite fields, relevant both to fast polynomial arithmetic in F_{q^d} and to evaluating high-degree algebraic/Frobenius maps without matrix multiplication.",
+      "limitations": "Large constant factors and memory overhead for multivariate tables; does not directly reduce the dimension N = q^2 of Zhang's linear system.",
+      "verified_at": "2026-12-22"
+    }
+  ]
+}
